@@ -21,6 +21,9 @@
       <data name="Expiration" xml:space="preserve">
     <value>انتهاء الصلاحية</value>
   </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>الاسم المميز</value>
+  </data>
   <data name="Key Name" xml:space="preserve">
     <value>اسم المفتاح</value>
   </data>

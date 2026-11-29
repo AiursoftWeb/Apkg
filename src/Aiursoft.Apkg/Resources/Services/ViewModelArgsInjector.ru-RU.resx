@@ -87,6 +87,9 @@
   <data name="Confirm Unlist" xml:space="preserve">
     <value>Подтвердить снятие со списка</value>
   </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>Создать API-ключ</value>
+  </data>
   <data name="Create Certificate" xml:space="preserve">
     <value>Создать сертификат</value>
   </data>
@@ -122,6 +125,9 @@
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Редактировать</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>Редактировать ключ API</value>
   </data>
   <data name="Edit Mirror" xml:space="preserve">
     <value>Редактировать зеркало</value>
@@ -245,6 +251,9 @@
   </data>
   <data name="Repository Packages" xml:space="preserve">
     <value>Пакеты репозитория</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>Отозвать ключ API</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>Детали роли</value>

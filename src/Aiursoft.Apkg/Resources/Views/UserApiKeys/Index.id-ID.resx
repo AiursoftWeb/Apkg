@@ -18,35 +18,149 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Actions" xml:space="preserve">
+      <data name="API Keys" xml:space="preserve">
+    <value>Kunci API</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>Kunci API dicabut.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>Kunci API diperbarui.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Navigasi kunci API</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
     <value>Aksi</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Kunci Aktif</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Semua</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>Apakah Anda yakin ingin menghapus kunci API ini?</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Hapus Filter</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Urutan Kolom</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Buat Kunci Baru</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Buat Kunci Pertama Anda</value>
+  </data>
+  <data name="Create a personal API key to publish .apkg packages using your account permissions." xml:space="preserve">
+    <value>Buat kunci API pribadi untuk menerbitkan paket .apkg menggunakan izin akun Anda.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Buat kunci terpisah untuk setiap mesin atau pipeline dan lakukan rotasi secara berkala. Anda dapat menyesuaikan waktu kedaluwarsa kunci mana pun (hingga 100 tahun) tanpa mengubah rahasia.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Dibuat</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Kedaluwarsa</value>
   </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>Kunci Kedaluwarsa</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Kedaluwarsa</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Segera Kedaluwarsa</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Akan Kedaluwarsa Tercepat</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filter berdasarkan status</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>Kunci</value>
   </data>
+  <data name="Last Published Package" xml:space="preserve">
+    <value>Paket Terbit Terakhir</value>
+  </data>
   <data name="Last Used" xml:space="preserve">
     <value>Terakhir Digunakan</value>
+  </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Kelola kredensial penerbitan, pantau penggunaan, dan kendalikan kedaluwarsa kunci.</value>
   </data>
   <data name="Manage your API keys for uploading packages" xml:space="preserve">
     <value>Kelola kunci API Anda untuk mengunggah paket</value>
   </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Panggilan Terbanyak</value>
+  </data>
   <data name="Name" xml:space="preserve">
     <value>Nama</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Nama / Kunci</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>Tidak pernah</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Terbaru Dulu</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Berikutnya</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Tidak ada kunci API yang cocok dengan filter Anda saat ini.</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Tidak ada masa berlaku</value>
+  </data>
+  <data name="No publications recorded" xml:space="preserve">
+    <value>Tidak ada publikasi yang tercatat</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Sebelumnya</value>
+  </data>
+  <data name="Publications" xml:space="preserve">
+    <value>Publikasi</value>
+  </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Paket yang Dipublikasikan</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Baru Saja Digunakan</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>Cabut</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Cari kunci API</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Cari nama atau paket...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Urutkan kunci API</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Kedaluwarsa</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total Panggilan</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Gunakan</value>
@@ -56,6 +170,9 @@
   </data>
   <data name="Your API Keys" xml:space="preserve">
     <value>Kunci API Anda</value>
+  </data>
+  <data name="Your first release starts here" xml:space="preserve">
+    <value>Rilis pertama Anda dimulai di sini</value>
   </data>
 
 </root>

@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>Componente APT, por ejemplo</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>Activa</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Volver a las claves API</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>Volver a la lista</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>Crea archivos .apkg de múltiples arquitecturas y publícalos con un solo comando.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>Código</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>Copiado.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>Error al copiar. Copie el comando seleccionado manualmente.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Descripción</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Editar</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Expirada</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Expira</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Cerca de expirar</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>Campo del formulario</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>Flujo de trabajo completo: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Instale la CLI con: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>Instale la CLI de apkg</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>Clave API no válida o ausente.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefijo de la clave</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Último uso</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>Significado</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>Falta el archivo, faltan parámetros o el formato .deb no es válido.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nunca</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Sin caducidad</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>Identificador numérico del repositorio de destino (obligatorio).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>Cadena de consulta</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>Sustituya YOUR_API_KEY por su clave guardada.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>Repositorio no encontrado.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Mostrado una vez</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Guarde la clave como un secreto de CI enmascarado en lugar de enviarla al control de versiones.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Guarde este secreto en su gestor de contraseñas o en el almacén de secretos de CI.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>El archivo .deb (multipart/form-data, obligatorio).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>Subir un paquete .apkg (recomendado)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Uso</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Uso en CI / Variables de entorno</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>Utilice la CLI &lt;code&gt;apkg&lt;/code&gt; para crear y publicar paquetes .apkg. La herramienta apkg se encarga de la generación de manifiestos, compilaciones multiarquitectura y cargas con un solo comando.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>Utilice esta clave de API para cargar paquetes de forma programática. La URL base es:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>Utilice esta clave para autenticar apkg CLI o las tuberías CI al subir paquetes.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>Uso de la clave API</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>Dónde</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Tu nueva clave API</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>Tu cuenta no tiene permiso para subir a este repositorio.</value>

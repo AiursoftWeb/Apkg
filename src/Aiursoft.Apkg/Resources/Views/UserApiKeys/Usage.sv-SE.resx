@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>APT-komponent, t.ex.</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Tillbaka till API-nycklar</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>Tillbaka till listan</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>Bygg arkiv i .apkg-format för flera arkitekturer och publicera dem med ett enda kommando.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>Kod</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>Kopierad.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopiera</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>Kopiering misslyckades. Kopiera det valda kommandot manuellt.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Beskrivning</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Redigera</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Utgången</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Går ut</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Går ut snart</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>Formulär fält</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>Komplett arbetsflöde: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Installera CLI:et med: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>Installera apkg CLI</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>Ogiltig eller saknad API-nyckel.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Nyckelprefix</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Senast använd</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>Betydelse</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>Saknad fil, saknade parametrar eller ogiltigt .deb-format.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Aldrig</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Ingen utgång</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>Numeriskt ID för målförrådet (krävs).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>Frågesträng</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>Ersätt YOUR_API_KEY med din sparade nyckel.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>Förvaringen hittades inte.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Visas en gång</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Spara nyckeln som en maskerad CI-hemlighet istället för att committa den till källkodshanteringen.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Spara denna hemlighet i din lösenordsförvaltare eller CI-sekretvalv.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>.deb-filen (multipart/form-data, obligatorisk).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>Ladda upp ett .apkg-paket (Rekommenderas)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Användning</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Användning i CI / miljövariabler</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>Använd &lt;code&gt;apkg&lt;/code&gt;-CLI:et för att bygga och pusha .apkg-paket. apkg-verktyget hanterar manifestgenerering, flermiljöbyggen och uppladdning med ett kommando.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>Använd denna API-nyckel för att ladda upp paket programmatiskt. Den bas-URL som används är:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>Använd denna nyckel för att autentisera apkg CLI eller CI-pipelines när du laddar upp paket.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>Använda API-nyckel</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>Var</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Din nya API-nyckel</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>Ditt konto har inte behörighet att ladda upp till detta arkiv.</value>

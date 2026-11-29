@@ -33,8 +33,14 @@
   <data name="10 Years" xml:space="preserve">
     <value>10 Χρόνια</value>
   </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 Χρόνια</value>
+  </data>
   <data name="A label to help you identify where this key is used." xml:space="preserve">
     <value>Μια ετικέτα που θα σας βοηθήσει να εντοπίσετε πού χρησιμοποιείται αυτό το κλειδί.</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Ένα όνομα για να σας βοηθήσει να εντοπίσετε πού χρησιμοποιείται αυτό το κλειδί.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
@@ -50,6 +56,12 @@
   </data>
   <data name="Generate Key" xml:space="preserve">
     <value>Δημιουργία Κλειδιού</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>Δημιουργήστε ένα προσωπικό διαπιστευτήριο για τη δημοσίευση πακέτων με τα δικαιώματα του λογαριασμού σας.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Τα κλειδιά λήγουν αυτόματα (μέγιστο 100 έτη). Μπορείτε να ρυθμίσετε τον χρόνο λήξης αργότερα χωρίς να περιστρέψετε το κλειδί.</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>Ποτέ</value>

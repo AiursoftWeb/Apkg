@@ -33,8 +33,14 @@
   <data name="10 Years" xml:space="preserve">
     <value>10 років</value>
   </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 років</value>
+  </data>
   <data name="A label to help you identify where this key is used." xml:space="preserve">
     <value>Мітка, яка допоможе вам визначити, де використовується цей ключ.</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Назва, яка допоможе вам визначити, де використовується цей ключ.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Скасувати</value>
@@ -50,6 +56,12 @@
   </data>
   <data name="Generate Key" xml:space="preserve">
     <value>Згенерувати ключ</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>Створіть особисті облікові дані для публікації пакетів з правами вашого облікового запису.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Ключі закінчуються автоматично (максимум 100 років). Ви можете пізніше змінити час закінчення дії без обертання ключа.</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>Ніколи</value>

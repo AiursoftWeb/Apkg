@@ -87,6 +87,9 @@
   <data name="Confirm Unlist" xml:space="preserve">
     <value>अनलिस्ट पुष्टि करें</value>
   </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>API की बनाएं</value>
+  </data>
   <data name="Create Certificate" xml:space="preserve">
     <value>प्रमाणपत्र बनाएं</value>
   </data>
@@ -122,6 +125,9 @@
   </data>
   <data name="Edit" xml:space="preserve">
     <value>संपादित करें</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>API कुंजी संपादित करें</value>
   </data>
   <data name="Edit Mirror" xml:space="preserve">
     <value>दर्पण संपादित करें</value>
@@ -245,6 +251,9 @@
   </data>
   <data name="Repository Packages" xml:space="preserve">
     <value>रिपॉजिटरी पैकेज</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>API कुंजी रद्द करें</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>भूमिका विवरण</value>

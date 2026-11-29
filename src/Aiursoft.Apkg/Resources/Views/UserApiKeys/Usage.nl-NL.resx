@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>APT-component, bijv.</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>Actief</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Terug naar API-sleutels</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>Terug naar lijst</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>Maak multi-architectuur .apkg-archieven en publiceer ze met één commando.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>Code</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>Gekopieerd.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopiëren</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>Kopiëren mislukt. Kopieer het geselecteerde commando handmatig.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Beschrijving</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Bewerken</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Verlopen</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Verloopt</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Binnenkort verlopen</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>Formulierfield</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>Volledige workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Installeer de CLI met: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>Installeer de apkg CLI</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>Ongeldige of ontbrekende API-sleutel.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Sleutelvooraansel</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Laatst gebruikt</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>Betekenis</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>Ontbrekend bestand, ontbrekende parameters of ongeldig .deb-formaat.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nooit</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Geen vervaldatum</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>Numerieke ID van de doelrepository (vereist).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>Querystring</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>Vervang YOUR_API_KEY door uw opgeslagen sleutel.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>Repository niet gevonden.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Eén keer weergegeven</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Sla de sleutel op als een gemaskeerd CI-geheim in plaats van deze toe te voegen aan de broncodebeheer.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Bewaar dit geheim in uw wachtwoordbeheerder of CI-secretskluis.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>Het .deb-bestand (multipart/form-data, verplicht).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>Upload een .apkg-pakket (aanbevolen)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Gebruik</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Gebruik in CI / Omgevingsvariabelen</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>Gebruik de &lt;code&gt;apkg&lt;/code&gt;-CLI om .apkg-pakketten te bouwen en te publiceren. De apkg-tool verzorgt het genereren van manifesten, builds voor meerdere architecturen en uploads met één commando.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>Gebruik deze API-sleutel om pakketten programmatisch te uploaden. De basis-URL is:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>Gebruik deze sleutel om de apkg CLI of CI-pipelines te authenticeren bij het uploaden van pakketten.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>API-sleutel gebruiken</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>Waar</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Uw nieuwe API-sleutel</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>Uw account heeft geen toestemming om naar deze repository te uploaden.</value>

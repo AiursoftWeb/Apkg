@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>Thành phần APT, ví dụ:</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>Hoạt động</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Quay lại API Keys</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>Quay lại danh sách</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>Xây dựng các tập tin .apkg đa kiến trúc và xuất bản chúng bằng một lệnh.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>Mã</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>Đã sao chép.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Sao chép</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>Sao chép thất bại. Hãy sao chép thủ công lệnh đã chọn.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Mô tả</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Chỉnh sửa</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Đã hết hạn</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Hết hạn</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Sắp hết hạn</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>Trường biểu mẫu</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>Luồng làm việc đầy đủ: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Cài đặt CLI bằng lệnh: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>Cài đặt apkg CLI</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>Khóa API không hợp lệ hoặc bị thiếu.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Tiền tố khóa</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Lần sử dụng cuối</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>Ý nghĩa</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>Thiếu tệp, thiếu tham số hoặc định dạng .deb không hợp lệ.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Chưa bao giờ</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Không có hạn</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>Mã số định danh dạng số của kho lưu trữ mục tiêu (bắt buộc).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>Chuỗi truy vấn</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>Thay YOUR_API_KEY bằng khóa bạn đã lưu.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>Không tìm thấy kho lưu trữ.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Chỉ hiển thị một lần</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Lưu trữ khóa dưới dạng bí mật CI được che khuất thay vì cam kết nó vào hệ thống kiểm soát phiên bản.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Lưu bí mật này trong trình quản lý mật khẩu hoặc kho bí mật CI của bạn.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>File .deb (multipart/form-data, bắt buộc).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>Tải lên gói .apkg (Khuyến nghị)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Cách sử dụng</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Sử dụng trong CI / Biến môi trường</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>Sử dụng CLI &lt;code&gt;apkg&lt;/code&gt; để xây dựng và đẩy các gói .apkg. Công cụ apkg xử lý việc tạo manifest, xây dựng đa kiến trúc và tải lên bằng một lệnh duy nhất.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>Sử dụng khóa API này để tải lên các gói phần mềm một cách lập trình. URL cơ sở là:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>Sử dụng khóa này để xác thực apkg CLI hoặc các pipeline CI khi tải lên các gói.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>Sử dụng Khóa API</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>Nơi</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Chìa khóa API mới của bạn</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>Tài khoản của bạn không có quyền tải lên kho lưu trữ này.</value>

@@ -33,8 +33,14 @@
   <data name="10 Years" xml:space="preserve">
     <value>10 سنوات</value>
   </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 سنوات</value>
+  </data>
   <data name="A label to help you identify where this key is used." xml:space="preserve">
     <value>تسمية توضيحية تساعدك على تحديد مكان استخدام هذا المفتاح.</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>اسم يساعدك في تحديد مكان استخدام هذا المفتاح.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>إلغاء</value>
@@ -50,6 +56,12 @@
   </data>
   <data name="Generate Key" xml:space="preserve">
     <value>إنشاء المفتاح</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>أنشئ بيانات اعتماد شخصية لنشر الحزم باستخدام صلاحيات حسابك.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>تنتهي المفاتيح تلقائيًا (الحد الأقصى 100 سنة). يمكنك تعديل وقت الانتهاء لاحقًا دون تدوير المفتاح.</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>أبداً</value>

@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>Στοιχείο APT, π.χ.</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>Ενεργό</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Επιστροφή στις κλειδιά API</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>Επιστροφή στη λίστα</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>Δημιουργήστε αρχεία .apkg πολυτεχνολογίας και δημοσιεύστε τα με μία εντολή.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>Κώδικας</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>Αντιγράφηκε.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Αντιγραφή</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>Η αντιγραφή απέτυχε. Αντιγράψτε τη所选 εντολή χειροκίνητα.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Περιγραφή</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Επεξεργασία</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Ληγμένο</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Λήγει</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Λήγει σύντομα</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>Πεδίο φόρμας</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>Ολόκληρη η εργολεξία: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Εγκαταστήστε το CLI με: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>Εγκαταστήστε το apkg CLI</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>Μη έγκυρο ή απών κλειδί API.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Πρόθεσμα κλειδιού</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Τελευταία χρήση</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>Σημασία</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>Λείπει αρχείο, λείπουν παράμετροι ή μη έγκυρη μορφή .deb.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Ποτέ</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Χωρίς λήξη</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>Αριθμητικό αναγνωριστικό του στόχου αποθετηρίου (απαιτούμενο).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>Ερώτημα URL</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>Αντικαταστήστε το YOUR_API_KEY με το αποθηκευμένο σας κλειδί.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>Δεν βρέθηκε αποθετήριο.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Εμφάνιση μία φορά</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Αποθηκεύστε το κλειδί ως κρυφό μυστικό CI με μάσκα αντί να το υποβάλετε στον έλεγχο έκδοσης.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Αποθηκεύστε αυτό το απόρρητο στο διαχειριστή κωδικών πρόσβασης ή στο αποθετήριο απορρήτων CI.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>Το αρχείο .deb (multipart/form-data, υποχρεωτικό).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>Ανέβαστε ένα πακέτο .apkg (Συνιστάται)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Χρήση</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Χρήση σε CI / Μεταβλητές Περιβάλλοντος</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>Χρησιμοποιήστε το CLI &lt;code&gt;apkg&lt;/code&gt; για να δημιουργήσετε και να ανεβάσετε πακέτα .apkg. Το εργαλείο apkg διαχειρίζεται τη δημιουργία αρχείων metadata, τις συσχετίσεις πολλαπλών αρχιτεκτονικών και τις μεταφορτώσεις με μία εντολή.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>Χρησιμοποιήστε αυτό το API key για να ανεβάσετε πακέτα προγραμματιστικά. Η βασική διεύθυνση URL είναι:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>Χρησιμοποιήστε αυτόν τον κλειδί για να ελέγξετε την ταυτότητα του apkg CLI ή των γραμμών CI κατά την αποστολή πακέτων.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>Χρήση Κλειδιού API</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>Πού</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Ο νέος κλειδί API σας</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>Ο λογαριασμός σας δεν διαθέτει δικαίωμα για αποστολή σε αυτό το αποθετήριο.</value>

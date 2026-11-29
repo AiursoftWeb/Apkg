@@ -87,6 +87,9 @@
   <data name="Confirm Unlist" xml:space="preserve">
     <value>تأكيد إلغاء العرض</value>
   </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>إنشاء مفتاح API</value>
+  </data>
   <data name="Create Certificate" xml:space="preserve">
     <value>إنشاء شهادة</value>
   </data>
@@ -122,6 +125,9 @@
   </data>
   <data name="Edit" xml:space="preserve">
     <value>تعديل</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>تعديل مفتاح API</value>
   </data>
   <data name="Edit Mirror" xml:space="preserve">
     <value>تعديل المرآة</value>
@@ -245,6 +251,9 @@
   </data>
   <data name="Repository Packages" xml:space="preserve">
     <value>حزم المستودع</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>إلغاء مفتاح API</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>تفاصيل الدور</value>

@@ -87,6 +87,9 @@
   <data name="Confirm Unlist" xml:space="preserve">
     <value>Confirmă dezlistarea</value>
   </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>Creare cheie API</value>
+  </data>
   <data name="Create Certificate" xml:space="preserve">
     <value>Creează certificat</value>
   </data>
@@ -122,6 +125,9 @@
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Editare</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>Modificare cheie API</value>
   </data>
   <data name="Edit Mirror" xml:space="preserve">
     <value>Editare oglindă</value>
@@ -245,6 +251,9 @@
   </data>
   <data name="Repository Packages" xml:space="preserve">
     <value>Pachetele depozitului</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>Revocare cheie API</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>Detalii Rol</value>

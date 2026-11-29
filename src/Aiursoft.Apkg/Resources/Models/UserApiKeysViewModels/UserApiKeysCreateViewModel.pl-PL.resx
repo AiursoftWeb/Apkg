@@ -21,6 +21,9 @@
       <data name="Expiration" xml:space="preserve">
     <value>Wygaśnięcie</value>
   </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Przyjazna nazwa</value>
+  </data>
   <data name="Key Name" xml:space="preserve">
     <value>Nazwa klucza</value>
   </data>

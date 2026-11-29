@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>APT bileşeni, örn.</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>API Anahtarlarına Dön</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>Listeye Dön</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>Çoklu mimarili .apkg arşivleri oluşturun ve bunları tek bir komutla yayımlayın.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>Kod</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>Kopyalandı.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>Kopyalama başarısız oldu. Seçili komutu manuel olarak kopyalayın.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Açıklama</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Süresi Doldu</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Süresi Doluyor</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Yakında Süresi Dolacak</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>Form alanı</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>Tam iş akışı: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. CLI&apos;yi aşağıdaki komutla yükleyin: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>apkg CLI&apos;yi yükleyin</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>Geçersiz veya eksik API anahtarı.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Anahtar Öneki</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Son Kullanım</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>Anlam</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>Dosya eksik, parametreler eksik veya geçersiz .deb formatı.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Hiçbir zaman</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Süresiz</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>Hedef depo için sayısal kimlik (zorunlu).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>Sorgu dizesi</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>YOUR_API_KEY değerini kaydettiğiniz anahtarla değiştirin.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>Depo bulunamadı.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Bir Kez Gösterildi</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Anahtarı kaynak kontrolüne eklemek yerine maskelenmiş bir CI gizli değeri olarak saklayın.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Bu sırrı şifre yöneticinizde veya CI sırlar kasasında saklayın.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>.deb dosyası (multipart/form-data, zorunlu).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>Bir .apkg Paketi Yükleyin (Önerilen)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Kullanım</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>CI / Ortam Değişkenlerinde Kullanım</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>.apkg paketlerini oluşturmak ve göndermek için &lt;code&gt;apkg&lt;/code&gt; komut satırı arayüzünü (CLI) kullanın. apkg aracı, manifest oluşturma, çoklu mimari derlemeleri ve tek komutla yüklemeleri yönetir.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>Paketleri programlı olarak yüklemek için bu API anahtarını kullanın. Temel URL şudur:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>Paket yüklerken apkg CLI veya CI hatlarını kimlik doğrulamak için bu anahtarı kullanın.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>API Anahtarı Kullanımı</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>Nerede</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Yeni API Anahtarınız</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>Hesabınızda bu depoya yükleme izni bulunmuyor.</value>

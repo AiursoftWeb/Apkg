@@ -87,6 +87,9 @@
   <data name="Confirm Unlist" xml:space="preserve">
     <value>Listeden Çıkarmayı Onayla</value>
   </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>API Anahtarı Oluştur</value>
+  </data>
   <data name="Create Certificate" xml:space="preserve">
     <value>Sertifika Oluştur</value>
   </data>
@@ -122,6 +125,9 @@
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Düzenle</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>API Anahtarını Düzenle</value>
   </data>
   <data name="Edit Mirror" xml:space="preserve">
     <value>Aynayı Düzenle</value>
@@ -245,6 +251,9 @@
   </data>
   <data name="Repository Packages" xml:space="preserve">
     <value>Depo Paketleri</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>API Anahtarını İptal Et</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>Rol Detayları</value>

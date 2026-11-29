@@ -18,35 +18,149 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Actions" xml:space="preserve">
+      <data name="API Keys" xml:space="preserve">
+    <value>API-nøgler</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API-nøgle er ophævet.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API-nøgle opdateret.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API-nøgler paginering</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
     <value>Handlinger</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Aktive nøgler</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Alle</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>Er du sikker på, at du vil slette denne API-nøgle?</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Ryd filtre</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Luk</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Kolonne-sortering</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Opret ny nøgle</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Opret din første nøgle</value>
+  </data>
+  <data name="Create a personal API key to publish .apkg packages using your account permissions." xml:space="preserve">
+    <value>Opret en personlig API-nøgle til at publicere .apkg-pakker ved hjælp af dine konto tilladelser.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Opret separate nøgler pr. maskine eller pipeline og roter dem regelmæssigt. Du kan justere udløbstiden for enhver nøgle (op til 100 år) uden at ændre hemmeligheden.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Oprettet</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Rediger</value>
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Udløbet</value>
   </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>Udløbte nøgler</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Udløber</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Udløber snart</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Udløber først</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtrér efter status</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>Nøgle</value>
   </data>
+  <data name="Last Published Package" xml:space="preserve">
+    <value>Senest publiceret pakke</value>
+  </data>
   <data name="Last Used" xml:space="preserve">
     <value>Sidst brugt</value>
+  </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Administrér publiceringslegitimationer, overvåg brugen og styr nøgleudløb.</value>
   </data>
   <data name="Manage your API keys for uploading packages" xml:space="preserve">
     <value>Administrer dine API-nøgler til upload af pakker</value>
   </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Flest opkald</value>
+  </data>
   <data name="Name" xml:space="preserve">
     <value>Navn</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Navn / Nøgle</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>Aldrig</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Nyeste først</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Næste</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Ingen API-nøgler matcher dit nuværende filter.</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Udløber aldrig</value>
+  </data>
+  <data name="No publications recorded" xml:space="preserve">
+    <value>Ingen publikationer registreret</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Forrige</value>
+  </data>
+  <data name="Publications" xml:space="preserve">
+    <value>Publiceringer</value>
+  </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Publicerede pakker</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Nylig brugt</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>Opråb</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Søg API-nøgler</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Søg på navn eller pakke...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortér API-nøgler</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Udløber</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Sammenlagte opkald</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Brug</value>
@@ -56,6 +170,9 @@
   </data>
   <data name="Your API Keys" xml:space="preserve">
     <value>Dine API-nøgler</value>
+  </data>
+  <data name="Your first release starts here" xml:space="preserve">
+    <value>Din første udgivelse starter her</value>
   </data>
 
 </root>

@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>APT 組件，例如</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>啟用中</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>返回 API 金鑰</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>返回清單</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>以單一指令建置多架構 .apkg 存檔並發布。</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>代碼</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>已複製。</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>複製</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>複製失敗。請手動複製所選指令。</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>描述</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>編輯</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>已過期</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>到期</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>即將到期</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>表單欄位</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>完整工作流程：&lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;。使用以下指令安裝 CLI：&lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>安裝 apkg CLI</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>API 金鑰無效或缺失。</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>金鑰前綴</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>上次使用</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>含義</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>缺少檔案、缺少參數或 .deb 格式無效。</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>從未</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>無期限</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>目標儲存庫的數值 ID（必填）。</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>查詢字串</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>將 YOUR_API_KEY 替換為你儲存嘅金鑰。</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>找不到存儲庫。</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>僅顯示一次</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>請將金鑰儲存為已遮蓋的 CI 密鑰，而非將其提交至版本控制。</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>請將此機密儲存於您的密碼管理員或 CI 機密庫中。</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>.deb 檔案（multipart/form-data，必填）。</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>上傳 .apkg 套件（建議）</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>用量</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>喺 CI / 環境變數中使用</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>使用 &lt;code&gt;apkg&lt;/code&gt; CLI 來建立及推送 .apkg 套件。apkg 工具會處理 manifest 生成、多架構組建，以及單指令上傳。</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>請使用此 API 金鑰以程式化方式上傳套件。基本網址為：</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>使用此金鑰在上傳套件時對 apkg CLI 或 CI 管道進行身份驗證。</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>使用 API 金鑰</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>位置</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>你嘅新 API 金鑰</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>你的帳戶沒有權限上傳至此儲存庫。</value>

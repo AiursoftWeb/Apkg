@@ -33,8 +33,14 @@
   <data name="10 Years" xml:space="preserve">
     <value>10 ปี</value>
   </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 ปี</value>
+  </data>
   <data name="A label to help you identify where this key is used." xml:space="preserve">
     <value>ป้ายชื่อเพื่อช่วยระบุตำแหน่งที่ใช้คีย์นี้</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>ชื่อเพื่อช่วยให้คุณระบุได้ว่าคีย์นี้ถูกใช้ที่ไหน</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
@@ -50,6 +56,12 @@
   </data>
   <data name="Generate Key" xml:space="preserve">
     <value>สร้างคีย์</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>สร้างข้อมูลรับรองส่วนตัวสำหรับการเผยแพร่แพ็กเกจตามสิทธิ์บัญชีของคุณ</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>คีย์จะหมดอายุโดยอัตโนมัติ (สูงสุด 100 ปี) คุณสามารถปรับเวลาหมดอายุได้ในภายหลังโดยไม่ต้องหมุนคีย์</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>ไม่มีวันหมดอายุ</value>

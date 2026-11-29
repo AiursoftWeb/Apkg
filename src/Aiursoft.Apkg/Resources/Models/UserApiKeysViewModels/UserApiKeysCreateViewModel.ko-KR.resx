@@ -21,6 +21,9 @@
       <data name="Expiration" xml:space="preserve">
     <value>만료</value>
   </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>표시 이름</value>
+  </data>
   <data name="Key Name" xml:space="preserve">
     <value>키 이름</value>
   </data>

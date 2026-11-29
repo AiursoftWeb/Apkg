@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>APT コンポーネント（例：）</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>API キーに戻る</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>一覧に戻る</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>マルチアーキテクチャの .apkg アーカイブを構築し、1つのコマンドで公開します。</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>コード</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>コピーしました。</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>コピーに失敗しました。選択したコマンドを手動でコピーしてください。</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>説明</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>期限切れ</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>有効期限</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>まもなく期限切れ</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>フォームフィールド</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>完全なワークフロー: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;。CLI は次のコマンドでインストールします: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>apkg CLIをインストールする</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>APIキーが無効または不明です。</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>キープレフィックス</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>最終使用</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>意味</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>ファイルが見つからない、パラメータが不足している、または .deb フォーマットが無効です。</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>未使用</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>期限なし</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>ターゲットリポジトリの数値ID（必須）。</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>クエリ文字列</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>YOUR_API_KEY を保存したキーに置き換えてください。</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>リポジトリが見つかりません。</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>一度のみ表示</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>ソースコントロールにコミットするのではなく、マスク済みのCIシークレットとしてキーを保存してください。</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>この秘密鍵は、パスワードマネージャーまたはCIシークレット保管庫に保存してください。</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>.debファイル（multipart/form-data、必須）。</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>.apkg パッケージをアップロード（推奨）</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>使用量</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>CI / 環境変数での使用</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>&lt;code&gt;apkg&lt;/code&gt; CLIを使用して .apkg パッケージをビルドおよびプッシュします。apkg ツールはマニフェストの生成、マルチアーキテクチャビルド、ワンコマンドアップロードを処理します。</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>この API キーを使用してパッケージをプログラムでアップロードします。基本 URL は次のとおりです：</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>このキーを使用して、パッケージのアップロード時に apkg CLI または CI パイプラインの認証を行ってください。</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>APIキーの使用</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>場所</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>新しいAPIキー</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>このリポジトリへのアップロード権限がアカウントにありません。</value>

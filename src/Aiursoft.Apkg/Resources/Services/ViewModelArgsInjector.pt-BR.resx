@@ -87,6 +87,9 @@
   <data name="Confirm Unlist" xml:space="preserve">
     <value>Confirmar Exclusão do Catálogo</value>
   </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>Criar Chave de API</value>
+  </data>
   <data name="Create Certificate" xml:space="preserve">
     <value>Criar Certificado</value>
   </data>
@@ -122,6 +125,9 @@
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Editar</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>Editar Chave de API</value>
   </data>
   <data name="Edit Mirror" xml:space="preserve">
     <value>Editar Espelho</value>
@@ -245,6 +251,9 @@
   </data>
   <data name="Repository Packages" xml:space="preserve">
     <value>Pacotes do Repositório</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>Revogar Chave de API</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>Detalhes da Função</value>

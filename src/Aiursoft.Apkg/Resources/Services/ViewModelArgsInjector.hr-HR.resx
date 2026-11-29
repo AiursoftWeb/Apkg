@@ -78,6 +78,9 @@
   <data name="Confirm Unlist" xml:space="preserve">
     <value>Potvrdi uklanjanje s popisa</value>
   </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>Kreiraj API ključ</value>
+  </data>
   <data name="Create Certificate" xml:space="preserve">
     <value>Kreiranje certifikata</value>
   </data>
@@ -113,6 +116,9 @@
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Uredi</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>Uredi API ključ</value>
   </data>
   <data name="Edit Mirror" xml:space="preserve">
     <value>Uredi ogledalo</value>
@@ -236,6 +242,9 @@
   </data>
   <data name="Repository Packages" xml:space="preserve">
     <value>Paketi repozitorija</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>Opozovi API ključ</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>Detalji uloge</value>

@@ -90,6 +90,9 @@
   <data name="Confirm Unlist" xml:space="preserve">
     <value>Confirmer la désinscription</value>
   </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>Créer une clé API</value>
+  </data>
   <data name="Create Certificate" xml:space="preserve">
     <value>Créer un certificat</value>
   </data>
@@ -125,6 +128,9 @@
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Modifier</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>Modifier la clé API</value>
   </data>
   <data name="Edit Mirror" xml:space="preserve">
     <value>Modifier le miroir</value>
@@ -248,6 +254,9 @@
   </data>
   <data name="Repository Packages" xml:space="preserve">
     <value>Paquets du dépôt</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>Révoquer la clé API</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>Détails du rôle</value>

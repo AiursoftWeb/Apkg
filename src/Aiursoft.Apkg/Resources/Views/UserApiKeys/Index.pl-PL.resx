@@ -18,35 +18,149 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Actions" xml:space="preserve">
+      <data name="API Keys" xml:space="preserve">
+    <value>Klucze API</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>Klucz API odwołany.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>Klucz API zaktualizowany.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Paginacja kluczy API</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
     <value>Akcje</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktywna</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Aktywne klucze</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Wszystkie</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>Czy na pewno chcesz usunąć ten klucz API?</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Wyczyść filtry</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zamknij</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sortowanie kolumny</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Utwórz nowy klucz</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Utwórz swój pierwszy klucz</value>
+  </data>
+  <data name="Create a personal API key to publish .apkg packages using your account permissions." xml:space="preserve">
+    <value>Utwórz osobisty klucz API, aby publikować pakiety .apkg za pomocą uprawnień swojego konta.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Twórz osobne klucze dla każdego komputera lub potoku i regularnie je rotuj. Możesz zmienić czas wygaśnięcia dowolnego klucza (do 100 lat) bez zmiany sekretu.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Utworzono</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edytuj</value>
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Wygasł</value>
   </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>Wygasłe klucze</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Wygasa</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Wkrótce wygasa</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Najwcześniej wygasające</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtruj według statusu</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>Klucz</value>
   </data>
+  <data name="Last Published Package" xml:space="preserve">
+    <value>Ostatnio opublikowany pakiet</value>
+  </data>
   <data name="Last Used" xml:space="preserve">
     <value>Ostatnio użyty</value>
+  </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Zarządzaj poświadczeniami publikacji, monitoruj użycie i kontroluj wygasanie kluczy.</value>
   </data>
   <data name="Manage your API keys for uploading packages" xml:space="preserve">
     <value>Zarządzaj kluczami API do przesyłania pakietów</value>
   </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Najwięcej wywołań</value>
+  </data>
   <data name="Name" xml:space="preserve">
     <value>Nazwa</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Nazwa / Klucz</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>Nigdy</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Najnowsze najpierw</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Następny</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Brak kluczy API odpowiadających bieżącemu filtrowi.</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Bez wygasania</value>
+  </data>
+  <data name="No publications recorded" xml:space="preserve">
+    <value>Brak zarejestrowanych publikacji</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Poprzednia</value>
+  </data>
+  <data name="Publications" xml:space="preserve">
+    <value>Publikacje</value>
+  </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Opublikowane pakiety</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Ostatnio używane</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>Cofnij</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Szukaj kluczy API</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Szukaj nazwy lub pakietu...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortuj klucze API</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Wygasa</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Łączna liczba wywołań</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Użyj</value>
@@ -56,6 +170,9 @@
   </data>
   <data name="Your API Keys" xml:space="preserve">
     <value>Twoje klucze API</value>
+  </data>
+  <data name="Your first release starts here" xml:space="preserve">
+    <value>Twoja pierwsza publikacja zaczyna się tutaj</value>
   </data>
 
 </root>

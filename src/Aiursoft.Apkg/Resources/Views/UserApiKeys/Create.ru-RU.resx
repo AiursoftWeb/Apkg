@@ -33,8 +33,14 @@
   <data name="10 Years" xml:space="preserve">
     <value>10 лет</value>
   </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 лет</value>
+  </data>
   <data name="A label to help you identify where this key is used." xml:space="preserve">
     <value>Метка, помогающая определить, где используется этот ключ.</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Название, помогающее определить, где используется этот ключ.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Отмена</value>
@@ -50,6 +56,12 @@
   </data>
   <data name="Generate Key" xml:space="preserve">
     <value>Сгенерировать ключ</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>Создайте личное удостоверение для публикации пакетов с правами вашего аккаунта.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Ключи истекают автоматически (максимум 100 лет). Вы можете изменить срок действия позже, не заменяя ключ.</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>Никогда</value>
