@@ -98,6 +98,11 @@ public class ApiPackagesApkgUploadTests : TestBase
 
         Assert.AreEqual(HttpStatusCode.BadRequest, response.StatusCode,
             "Uploading with no file attached must return 400.");
+
+        var keyHash = ApiKeyAuthenticationHandler.ComputeSha256Hex(rawKey);
+        var keyRecord = await _db.UserApiKeys.AsNoTracking().SingleAsync(k => k.KeyHash == keyHash);
+        Assert.AreEqual(1L, keyRecord.TotalUses);
+        Assert.IsNotNull(keyRecord.LastUsedAt);
     }
 
     [TestMethod]

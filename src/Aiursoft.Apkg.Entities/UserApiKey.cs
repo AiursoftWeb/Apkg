@@ -17,15 +17,15 @@ namespace Aiursoft.Apkg.Entities;
 ///   <item>User creates a key via Web UI (POST). Raw key returned once in response.</item>
 ///   <item>Client sends raw key in <c>Authorization</c> header of <c>apkg push</c>.</item>
 ///   <item>Server hashes the incoming key and compares against stored KeyHash.</item>
-///   <item>LastUsedAt is updated on each successful authentication.</item>
+///   <item>LastUsedAt and TotalUses are updated on each successful authentication, and publication stats are updated on successful pushes.</item>
 /// </list>
 ///
 /// <para><b>Lifecycle:</b></para>
 /// <list type="number">
 ///   <item><b>Created</b>: Raw key generated, SHA-256 hashed, hash + prefix stored.</item>
-///   <item><b>Active</b>: Used via Authorization header. LastUsedAt tracks usage.</item>
+///   <item><b>Active</b>: Used via Authorization header. LastUsedAt and TotalUses track usage.</item>
 ///   <item><b>Expired</b>: ExpiresAt passes → IsExpired = true → authentication rejected.
-///   Null ExpiresAt means the key never expires.</item>
+///   Null ExpiresAt means the key never expires (legacy rows only; new/edited keys cap at 100 years).</item>
 ///   <item><b>Revoked</b>: Deleted by user or admin from the DB.</item>
 /// </list>
 ///
@@ -88,9 +88,28 @@ public class UserApiKey
     public DateTime? LastUsedAt { get; set; }
 
     /// <summary>
-    /// When this key expires. Null means it never expires.
+    /// When this key expires. Null means it never expires (legacy rows only).
     /// </summary>
     public DateTime? ExpiresAt { get; set; }
 
-    public bool IsExpired => ExpiresAt.HasValue && ExpiresAt.Value < DateTime.UtcNow;
+    /// <summary>
+    /// Successful authentications recorded since usage tracking was introduced.
+    /// </summary>
+    public long TotalUses { get; set; }
+
+    /// <summary>
+    /// Successful package push operations authenticated by this key.
+    /// </summary>
+    public long PublishedPackagesCount { get; set; }
+
+    public DateTime? LastPublishedAt { get; set; }
+
+    [MaxLength(214)]
+    public string? LastPublishedPackage { get; set; }
+
+    [MaxLength(128)]
+    public string? LastPublishedVersion { get; set; }
+
+    [NotMapped]
+    public bool IsExpired => ExpiresAt.HasValue && ExpiresAt.Value <= DateTime.UtcNow;
 }

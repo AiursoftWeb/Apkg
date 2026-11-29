@@ -5,14 +5,17 @@ namespace Aiursoft.Apkg.Models.UserApiKeysViewModels;
 
 public class UserApiKeysCreateViewModel : UiStackLayoutViewModel
 {
+    public const int MaxExpirationDays = 36500;
+
     [Required]
     [MaxLength(100)]
-    [Display(Name = "Key Name")]
-    public string Name { get; set; } = "";
+    [Display(Name = "Friendly Name")]
+    public string Name { get; set; } = string.Empty;
 
     /// <summary>
-    /// How many days until the key expires. 0 = never expires.
+    /// How many days until the key expires (1 day to 100 years).
     /// </summary>
+    [Range(1, MaxExpirationDays)]
     [Display(Name = "Expiration")]
     public int ExpirationDays { get; set; } = 365;
 }

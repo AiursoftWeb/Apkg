@@ -4,6 +4,8 @@ using System.Security.Claims;
 using Aiursoft.Apkg.Entities;
 using Aiursoft.Apkg.Sdk.Models;
 using Aiursoft.Apkg.Sdk.Services;
+using System.Globalization;
+using Aiursoft.Apkg.Services.Authentication;
 using Aiursoft.Apkg.Services.FileStorage;
 using Microsoft.EntityFrameworkCore;
 using ManifestAppStreamApplication = Aiursoft.Apkg.Sdk.Models.ApkgAppStreamApplication;
@@ -303,6 +305,8 @@ public class ApkgUploadProcessor(
                     revisionRecord.AppStreamApplications.Add(application);
                 }
 
+                await RecordApiKeyPublicationAsync(user, existingPackage.Name, summary.Uploaded[0].Version);
+
                 if (summary.Errors.Count > 0 && !skipDuplicate)
                 {
                     await db.SaveChangesAsync();
@@ -500,5 +504,21 @@ public class ApkgUploadProcessor(
     internal static bool ArchitectureMatches(string repoArchitecture, string entryArchitecture)
     {
         return RepositoryTargetService.ArchitectureMatches(repoArchitecture, entryArchitecture);
+    }
+
+    private async Task RecordApiKeyPublicationAsync(ClaimsPrincipal user, string packageName, string? version)
+    {
+        var keyIdRaw = user.FindFirstValue(ApiKeyAuthenticationHandler.ApiKeyIdClaimType);
+        if (!int.TryParse(keyIdRaw, NumberStyles.Integer, CultureInfo.InvariantCulture, out var apiKeyId))
+            return;
+
+        var apiKey = await db.UserApiKeys.FirstOrDefaultAsync(k => k.Id == apiKeyId);
+        if (apiKey == null)
+            return;
+
+        apiKey.PublishedPackagesCount++;
+        apiKey.LastPublishedAt = DateTime.UtcNow;
+        apiKey.LastPublishedPackage = packageName.Length > 214 ? packageName[..214] : packageName;
+        apiKey.LastPublishedVersion = version is { Length: > 128 } ? version[..128] : version;
     }
 }
