@@ -1,49 +1,196 @@
 @model Aiursoft.Apkg.Models.UserApiKeysViewModels.UsageViewModel
+@{
+    var now = DateTime.UtcNow;
+    var isExpired = Model.Key.ExpiresAt.HasValue && Model.Key.ExpiresAt <= now;
+    var isExpiringSoon = !isExpired && Model.Key.ExpiresAt.HasValue && Model.Key.ExpiresAt <= now.AddDays(14);
+}
 
 <div class="container-fluid p-0">
-    <div class="row mb-3">
-        <div class="col-auto">
-            <h1 class="h3 mb-3">@Localizer["API Key Usage Guide"]</h1>
+    <div class="row mb-3 align-items-center g-2">
+        <div class="col">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                <h1 class="h3 mb-0 text-break">@Model.Key.Name</h1>
+                @if (isExpired)
+                {
+                    <span class="badge bg-danger">@Localizer["Expired"]</span>
+                }
+                else if (isExpiringSoon)
+                {
+                    <span class="badge bg-warning text-dark">@Localizer["Expiring Soon"]</span>
+                }
+                else
+                {
+                    <span class="badge bg-success">@Localizer["Active"]</span>
+                }
+            </div>
+            <p class="text-muted mb-0">
+                @Localizer["Use this key to authenticate apkg CLI or CI pipelines when uploading packages."]
+            </p>
         </div>
-        <div class="col-auto ms-auto text-end">
-            <a asp-action="Index" class="btn btn-secondary">
-                <i class="align-middle me-1" data-lucide="arrow-left"></i>
-                @Localizer["Back to List"]
+        <div class="col-auto d-flex flex-wrap gap-2">
+            <a asp-action="Edit" asp-route-id="@Model.Key.Id" class="btn btn-outline-secondary">
+                <i class="align-middle me-1" data-lucide="edit" aria-hidden="true"></i>
+                @Localizer["Edit"]
+            </a>
+            <a asp-action="Index" class="btn btn-outline-secondary">
+                <i class="align-middle me-1" data-lucide="arrow-left" aria-hidden="true"></i>
+                @Localizer["Back to API Keys"]
             </a>
         </div>
     </div>
 
     @if (Model.RawKey != null)
     {
-        <div class="alert alert-success alert-dismissible" role="alert">
-            <div class="alert-message">
-                <h4 class="alert-heading">@Localizer["API Key Created!"]</h4>
-                <p>@Localizer["Please copy your new API key now. You won't be able to see it again!"]</p>
-                <hr>
-                <p class="mb-0">
-                    <code>@Model.RawKey</code>
-                </p>
+        <div class="alert alert-success" role="status">
+            <div class="alert-icon">
+                <i data-lucide="check-circle" aria-hidden="true"></i>
             </div>
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            <div class="alert-message">
+                <strong>@Localizer["API Key Created!"]</strong>
+                @Localizer["Please copy your new API key now. You won't be able to see it again!"]
+            </div>
+        </div>
+
+        <div class="card border-success mb-3">
+            <div class="card-header d-flex align-items-center justify-content-between gap-2">
+                <h5 class="card-title mb-0">@Localizer["Your New API Key"]</h5>
+                <span class="badge bg-success">@Localizer["Shown Once"]</span>
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center gap-2">
+                    <span class="small text-muted">@Localizer["Store this secret in your password manager or CI secrets vault."]</span>
+                    <button type="button" class="btn btn-sm btn-success flex-shrink-0" id="copy-new-api-key">
+                        <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                        @Localizer["Copy"]
+                    </button>
+                </div>
+                <pre class="bg-body-tertiary text-body border rounded p-3 mt-2 mb-0"><code id="new-api-key" tabindex="-1">@Model.RawKey</code></pre>
+                <p id="new-api-key-copy-status" class="small text-muted mb-0 mt-1" role="status"></p>
+            </div>
         </div>
     }
 
-    <div class="card">
-        <div class="card-header">
-            <h5 class="card-title mb-0">@Localizer["Using API Key"]: <strong>@Model.KeyName</strong> (<code>@Model.KeyDisplay</code>)</h5>
-        </div>
+    <div class="card mb-3">
         <div class="card-body">
-            <p>@Localizer["Use this API key to upload packages programmatically. The base URL is:"] <code>@Model.BaseUrl</code></p>
+            <div class="row g-3 small">
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Key Prefix"]</div>
+                    <code>@(Model.Key.KeyPrefix)&#8230;</code>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Expires"]</div>
+                    @if (Model.Key.ExpiresAt.HasValue)
+                    {
+                        <label class="mb-0" data-utc-time="@Model.Key.ExpiresAt.Value.ToHtmlDateTime()"></label>
+                    }
+                    else
+                    {
+                        <span>@Localizer["No expiration"]</span>
+                    }
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Last Used"]</div>
+                    @if (Model.Key.LastUsedAt.HasValue)
+                    {
+                        <label class="mb-0" data-utc-time="@Model.Key.LastUsedAt.Value.ToHtmlDateTime()"></label>
+                    }
+                    else
+                    {
+                        <span class="text-muted">@Localizer["Never"]</span>
+                    }
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Usage"]</div>
+                    <div class="fw-semibold">
+                        @string.Format(Localizer["{0} calls"].Value, Model.Key.TotalUses.ToString("N0"))
+                        &middot;
+                        @string.Format(Localizer["{0} publications"].Value, Model.Key.PublishedPackagesCount.ToString("N0"))
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-            <h4 class="mt-4">@Localizer["1. Upload an .apkg Package (Recommended)"]</h4>
-            <p>@Localizer["Use the <code>apkg</code> CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads."]</p>
-            <pre class="bg-dark text-light p-3 rounded"><code>apkg push ./bin/my-package.1.0.0.apkg \
+    <div class="row g-3">
+        <div class="col-12">
+            <div class="card mb-0">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">@Localizer["Upload an .apkg Package (Recommended)"]</h5>
+                </div>
+                <div class="card-body">
+                    <p class="text-muted mb-2">@Localizer["Replace YOUR_API_KEY with your saved key."]</p>
+                    <div data-command-block>
+                        <div class="d-flex justify-content-end">
+                            <button type="button" class="btn btn-sm btn-outline-secondary" data-copy-command>
+                                <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                                @Localizer["Copy"]
+                            </button>
+                        </div>
+                        <pre class="bg-body-tertiary text-body border rounded p-3 mt-2 mb-0" tabindex="-1"><code>apkg push ./bin/my-package.1.0.0.apkg \
   --source @Model.BaseUrl \
-  --api-key @(Model.RawKey ?? Model.KeyDisplay)</code></pre>
-            <p class="text-muted mt-2">
-                <i data-lucide="info" class="me-1"></i>
-                @Localizer["Full workflow: <code>apkg new</code> → <code>apkg add</code> → <code>apkg publish</code> → <code>apkg push</code>. Install the CLI with: <code>dotnet tool install -g Aiursoft.Apkg.Client</code>"]
-            </p>
+  --api-key YOUR_API_KEY</code></pre>
+                        <p class="small text-muted mb-0 mt-1" data-copy-status role="status"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card h-100 mb-0">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">@Localizer["Use in CI / Environment Variables"]</h5>
+                </div>
+                <div class="card-body">
+                    <p class="text-muted mb-2">@Localizer["Store the key as a masked CI secret instead of committing it to source control."]</p>
+                    <div data-command-block>
+                        <div class="d-flex justify-content-end">
+                            <button type="button" class="btn btn-sm btn-outline-secondary" data-copy-command>
+                                <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                                @Localizer["Copy"]
+                            </button>
+                        </div>
+                        <pre class="bg-body-tertiary text-body border rounded p-3 mt-2 mb-0" tabindex="-1"><code>export APKG_API_KEY="YOUR_API_KEY"
+apkg push ./bin/*.apkg --source @Model.BaseUrl --api-key "$APKG_API_KEY"</code></pre>
+                        <p class="small text-muted mb-0 mt-1" data-copy-status role="status"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card h-100 mb-0">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">@Localizer["Install the apkg CLI"]</h5>
+                </div>
+                <div class="card-body">
+                    <p class="text-muted mb-2">@Localizer["Build multi-architecture .apkg archives and publish them in one command."]</p>
+                    <div data-command-block>
+                        <div class="d-flex justify-content-end">
+                            <button type="button" class="btn btn-sm btn-outline-secondary" data-copy-command>
+                                <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                                @Localizer["Copy"]
+                            </button>
+                        </div>
+                        <pre class="bg-body-tertiary text-body border rounded p-3 mt-2 mb-0" tabindex="-1"><code>dotnet tool install -g Aiursoft.Apkg.Client</code></pre>
+                        <p class="small text-muted mb-0 mt-1" data-copy-status role="status"></p>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 </div>
+
+<div id="api-key-copy-loc" hidden>
+    <span data-key="copied">@Localizer["Copied."]</span>
+    <span data-key="copy-failed">@Localizer["Copy failed. Copy the selected command manually."]</span>
+</div>
+<div id="repository-copy-messages" hidden>
+    <span data-key="copied">@Localizer["Copied."]</span>
+    <span data-key="failed">@Localizer["Copy failed. Copy the selected command manually."]</span>
+</div>
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/scripts/api-keys.js" asp-append-version="true"></script>
+    <script src="~/scripts/repository-command-copy.js" asp-append-version="true"></script>
+}

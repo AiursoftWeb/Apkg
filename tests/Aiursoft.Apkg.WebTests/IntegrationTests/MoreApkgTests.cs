@@ -67,9 +67,26 @@ public class MoreApkgTests : TestBase
         var createGetResp = await Http.GetAsync("/UserApiKeys/Create");
         Assert.AreEqual(HttpStatusCode.OK, createGetResp.StatusCode);
 
+        // Missing name should return validation errors (200 OK).
         var invalidKey = await PostForm("/UserApiKeys/Create", new Dictionary<string, string>());
         Assert.AreEqual(HttpStatusCode.OK, invalidKey.StatusCode);
 
+        // ExpirationDays = 0 (never) and > 36500 (>100 years) must be rejected.
+        var zeroExp = await PostForm("/UserApiKeys/Create", new Dictionary<string, string>
+        {
+            { "Name", "Never Key" },
+            { "ExpirationDays", "0" }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, zeroExp.StatusCode);
+
+        var over100Years = await PostForm("/UserApiKeys/Create", new Dictionary<string, string>
+        {
+            { "Name", "Too Long Key" },
+            { "ExpirationDays", "36501" }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, over100Years.StatusCode);
+
+        // Valid creation (30 days)
         var createPostResp = await PostForm("/UserApiKeys/Create", new Dictionary<string, string>
         {
             { "Name", "Test Api Key" },
@@ -83,16 +100,70 @@ public class MoreApkgTests : TestBase
             var db = scope.ServiceProvider.GetRequiredService<ApkgDbContext>();
             var key = await db.UserApiKeys.OrderByDescending(k => k.CreatedAt).FirstAsync();
             keyId = key.Id;
+            Assert.IsNotNull(key.ExpiresAt);
         }
 
+        // First visit to Usage shows the one-time raw key; second visit hides it.
         var usageResp = await Http.GetAsync($"/UserApiKeys/Usage/{keyId}");
         Assert.AreEqual(HttpStatusCode.OK, usageResp.StatusCode);
+        var usageHtml1 = await usageResp.Content.ReadAsStringAsync();
+        StringAssert.Contains(usageHtml1, "id=\"new-api-key\"");
+
+        var usageRevisitResp = await Http.GetAsync($"/UserApiKeys/Usage/{keyId}");
+        Assert.AreEqual(HttpStatusCode.OK, usageRevisitResp.StatusCode);
+        var usageHtml2 = await usageRevisitResp.Content.ReadAsStringAsync();
+        Assert.IsFalse(usageHtml2.Contains("id=\"new-api-key\"", StringComparison.Ordinal));
+
+        // Edit GET + validation rejection (> 100 years) + valid Edit POST
+        var editGetResp = await Http.GetAsync($"/UserApiKeys/Edit/{keyId}");
+        Assert.AreEqual(HttpStatusCode.OK, editGetResp.StatusCode);
+
+        var editTooFarResp = await PostForm($"/UserApiKeys/Edit/{keyId}", new Dictionary<string, string>
+        {
+            { "Name", "Renamed Key" },
+            { "ExpiresAt", DateTime.UtcNow.AddDays(36505).ToString("O") }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, editTooFarResp.StatusCode);
+
+        var targetExpires = DateTime.UtcNow.AddDays(365);
+        var editPostResp = await PostForm($"/UserApiKeys/Edit/{keyId}", new Dictionary<string, string>
+        {
+            { "Name", "Renamed Api Key" },
+            { "ExpiresAt", targetExpires.ToString("O") }
+        });
+        Assert.AreEqual(HttpStatusCode.Found, editPostResp.StatusCode);
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<ApkgDbContext>();
+            var updated = await db.UserApiKeys.FindAsync(keyId);
+            Assert.IsNotNull(updated);
+            Assert.AreEqual("Renamed Api Key", updated.Name);
+        }
+
+        // Index renders the updated key, KPI cards, sortable headers, and pagination container
+        var indexAfterEdit = await Http.GetAsync("/UserApiKeys");
+        Assert.AreEqual(HttpStatusCode.OK, indexAfterEdit.StatusCode);
+        var indexHtml = await indexAfterEdit.Content.ReadAsStringAsync();
+        StringAssert.Contains(indexHtml, "Renamed Api Key");
+        StringAssert.Contains(indexHtml, "data-page-size=\"50\"");
+        StringAssert.Contains(indexHtml, "data-sort-key=\"name\"");
+
+        // Delete GET confirmation page + POST revoke
+        var deleteGetResp = await Http.GetAsync($"/UserApiKeys/Delete/{keyId}");
+        Assert.AreEqual(HttpStatusCode.OK, deleteGetResp.StatusCode);
 
         var deleteResp = await PostForm($"/UserApiKeys/Delete/{keyId}", new Dictionary<string, string>());
         Assert.AreEqual(HttpStatusCode.Found, deleteResp.StatusCode);
 
         var notFoundUsage = await Http.GetAsync("/UserApiKeys/Usage/999999");
         Assert.AreEqual(HttpStatusCode.NotFound, notFoundUsage.StatusCode);
+
+        var notFoundEdit = await Http.GetAsync("/UserApiKeys/Edit/999999");
+        Assert.AreEqual(HttpStatusCode.NotFound, notFoundEdit.StatusCode);
+
+        var notFoundDeleteGet = await Http.GetAsync("/UserApiKeys/Delete/999999");
+        Assert.AreEqual(HttpStatusCode.NotFound, notFoundDeleteGet.StatusCode);
 
         var notFoundDelete = await PostForm("/UserApiKeys/Delete/999999", new Dictionary<string, string>());
         Assert.AreEqual(HttpStatusCode.NotFound, notFoundDelete.StatusCode);

@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Security.Claims;
 using System.Text;
 using System.Text.Encodings.Web;
@@ -22,6 +23,7 @@ public class ApiKeyAuthenticationHandler(
     : AuthenticationHandler<AuthenticationSchemeOptions>(options, loggerFactory, encoder)
 {
     public const string SchemeName = "ApiKey";
+    public const string ApiKeyIdClaimType = "apkg:api_key_id";
 
     protected override async Task<AuthenticateResult> HandleAuthenticateAsync()
     {
@@ -48,16 +50,19 @@ public class ApiKeyAuthenticationHandler(
         if (apiKey.IsExpired)
             return AuthenticateResult.Fail("API key has expired.");
 
-        // Update last-used timestamp (fire-and-forget style; non-critical)
+        // Update usage telemetry on each successful authentication.
         apiKey.LastUsedAt = DateTime.UtcNow;
+        apiKey.TotalUses++;
         await db.SaveChangesAsync();
 
         // Build the full ClaimsPrincipal using the same factory as cookie auth,
         // so all role-based permission claims are included.
         var principal = await claimsPrincipalFactory.CreateAsync(apiKey.User);
 
-        // Wrap the identity with the ApiKey scheme name so ASP.NET Core knows how it was authenticated.
+        // Wrap the identity with the ApiKey scheme name so ASP.NET Core knows how it was authenticated,
+        // and carry the key ID so downstream upload handlers can attribute package publications.
         var identity = new ClaimsIdentity(principal.Claims, SchemeName);
+        identity.AddClaim(new Claim(ApiKeyIdClaimType, apiKey.Id.ToString(CultureInfo.InvariantCulture)));
         var ticket = new AuthenticationTicket(new ClaimsPrincipal(identity), SchemeName);
         return AuthenticateResult.Success(ticket);
     }
