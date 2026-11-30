@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>Komponen APT, mis.</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Kembali ke API Keys</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>Kembali ke Daftar</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>Bangun arsip .apkg multi-arsitektur dan terbitkan semuanya dalam satu perintah.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>Kode</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>Disalin.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Salin</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>Gagal menyalin. Salin perintah yang dipilih secara manual.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Deskripsi</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Ubah</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Kedaluwarsa</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Kedaluwarsa</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Segera Kedaluwarsa</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>Bidang formulir</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>Alur kerja lengkap: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Instal CLI dengan: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>Instal CLI apkg</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>Kunci API tidak valid atau tidak ada.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Awal Kunci</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Terakhir Dipakai</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>Arti</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>File tidak ditemukan, parameter tidak lengkap, atau format .deb tidak valid.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Tidak Pernah</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Tanpa kedaluwarsa</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>ID numerik dari repositori target (wajib diisi).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>String kueri</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>Ganti YOUR_API_KEY dengan kunci yang Anda simpan.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>Repositori tidak ditemukan.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Ditampilkan Sekali</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Simpan kunci sebagai rahasia CI yang disembunyikan (masked) alih-alih mengomitmennya ke kontrol sumber.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Simpan rahasia ini di pengelola kata sandi atau brankas rahasia CI Anda.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>File .deb (multipart/form-data, wajib).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>Unggah Paket .apkg (Disarankan)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Penggunaan</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Gunakan di CI / Variabel Lingkungan</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>Gunakan CLI &lt;code&gt;apkg&lt;/code&gt; untuk membuat dan mengunggah paket .apkg. Alat apkg menangani pembuatan manifest, pembuatan paket multi-arsitektur, dan unggahan satu perintah.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>Gunakan kunci API ini untuk mengunggah paket secara terprogram. URL dasar adalah:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>Gunakan kunci ini untuk mengautentikasi CLI apkg atau pipeline CI saat mengunggah paket.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>Menggunakan Kunci API</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>Di mana</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Kunci API Baru Anda</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>Akun Anda tidak memiliki izin untuk mengunggah ke repositori ini.</value>

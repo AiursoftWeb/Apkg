@@ -33,8 +33,14 @@
   <data name="10 Years" xml:space="preserve">
     <value>10 Ani</value>
   </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 de ani</value>
+  </data>
   <data name="A label to help you identify where this key is used." xml:space="preserve">
     <value>Un etichetă care vă ajută să identificați unde este utilizată această cheie.</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Un nume care vă ajută să identificați unde este utilizată această cheie.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Anulează</value>
@@ -50,6 +56,12 @@
   </data>
   <data name="Generate Key" xml:space="preserve">
     <value>Generează cheie</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>Generați o acreditare personală pentru publicarea pachetelor cu permisiunile contului dumneavoastră.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Cheile expiră automat (maximum 100 de ani). Puteți ajusta data de expirare ulterior, fără a roti cheia.</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>Niciodată</value>

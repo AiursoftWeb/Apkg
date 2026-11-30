@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>مكون APT، على سبيل المثال</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>العودة إلى مفاتيح API</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>العودة إلى القائمة</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>أنشئ أرشيفات .apkg متعددة البنى المعمارية وانشرها بأمر واحد.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>الرمز البرمجي</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>تم النسخ.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>نسخ</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>فشل النسخ. انسخ الأمر المحدد يدويًا.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>الوصف</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>تعديل</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>منتهي الصلاحية</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>ينتهي</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>قريب الانتهاء</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>حقل النموذج</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>سير العمل الكامل: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. قم بتثبيت واجهة سطر الأوامر باستخدام: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>تثبيت سطر أوامر apkg</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>مفتاح API غير صالح أو مفقود.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>بادئة المفتاح</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>آخر استخدام</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>المعنى</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>ملف مفقود، أو معاملات مفقودة، أو تنسيق .deb غير صالح.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>أبدًا</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>بدون انتهاء</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>المعرّف الرقمي للمستودع المستهدف (مطلوب).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>سلسلة الاستعلام</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>استبدل YOUR_API_KEY بمفتاحك المحفوظ.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>لم يتم العثور على المستودع.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>تظهر مرة واحدة</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>احفظ المفتاح كسر مستتر في CI بدلاً من إدراجه في نظام التحكم بالمصادر.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>احفظ هذا السر في مدير كلمات المرور الخاص بك أو في مخزن أسرار CI.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>ملف .deb (multipart/form-data، مطلوب).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>رفع حزمة ‎.apkg (موصى به)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>الاستخدام</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>الاستخدام في CI / متغيرات البيئة</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>استخدم سطر الأوامر &lt;code&gt;apkg&lt;/code&gt; لإنشاء ورفع الحزم بصيغة .apkg. يقوم أداة apkg بمعالجة إنشاء الملفات الوصفية (manifest)، والتكوين متعدد المعالجات، والرفع بأمر واحد.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>استخدم مفتاح واجهة برمجة التطبيقات هذا لتحميل الحزم برمجياً. عنوان URL الأساسي هو:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>استخدم هذا المفتاح للمصادقة مع apkg CLI أو خطوط CI عند رفع الحزم.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>استخدام مفتاح API</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>المكان</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>مفتاح API الجديد الخاص بك</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>لا يمتلك حسابك الإذن بتحميل الملفات إلى هذا المستودع.</value>

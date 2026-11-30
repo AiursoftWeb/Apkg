@@ -18,35 +18,149 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Actions" xml:space="preserve">
+      <data name="API Keys" xml:space="preserve">
+    <value>คีย์ API</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>ยกเลิกคีย์ API แล้ว</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>อัปเดตคีย์ API แล้ว</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>การแบ่งหน้าของคีย์ API</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
     <value>การดำเนินการ</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>ใช้งานอยู่</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>คีย์ที่ใช้งานอยู่</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>ทั้งหมด</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>คุณแน่ใจหรือไม่ว่าต้องการลบคีย์ API นี้?</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>ล้างตัวกรอง</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>ปิด</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>การเรียงลำดับคอลัมน์</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>สร้างคีย์ใหม่</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>สร้างคีย์แรกของคุณ</value>
+  </data>
+  <data name="Create a personal API key to publish .apkg packages using your account permissions." xml:space="preserve">
+    <value>สร้างคีย์ API ส่วนตัวเพื่อเผยแพร่แพ็กเกจ .apkg โดยใช้สิทธิ์บัญชีของคุณ</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>สร้างคีย์แยกสำหรับแต่ละเครื่องหรือแต่ละ pipeline และหมุนเวียนคีย์เป็นประจำ คุณสามารถปรับเวลาหมดอายุของคีย์ใดก็ได้ (สูงสุด 100 ปี) โดยไม่ต้องเปลี่ยนค่า secret</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>สร้างเมื่อ</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>แก้ไข</value>
   </data>
   <data name="Expired" xml:space="preserve">
     <value>หมดอายุ</value>
   </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>คีย์ที่หมดอายุ</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>หมดอายุ</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>ใกล้หมดอายุ</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>ใกล้หมดอายุก่อน</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>กรองตามสถานะ</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>คีย์</value>
   </data>
+  <data name="Last Published Package" xml:space="preserve">
+    <value>แพ็กเกจที่เผยแพร่ล่าสุด</value>
+  </data>
   <data name="Last Used" xml:space="preserve">
     <value>ใช้ล่าสุด</value>
+  </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>จัดการข้อมูลรับรองการเผยแพร่ ติดตามการใช้งาน และควบคุมการหมดอายุของคีย์</value>
   </data>
   <data name="Manage your API keys for uploading packages" xml:space="preserve">
     <value>จัดการคีย์ API ของคุณสำหรับการอัปโหลดแพ็คเกจ</value>
   </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>เรียกใช้มากที่สุด</value>
+  </data>
   <data name="Name" xml:space="preserve">
     <value>ชื่อ</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>ชื่อ / คีย์</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>ไม่มีวันหมดอายุ</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>ใหม่ล่าสุดก่อน</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>ถัดไป</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>ไม่พบคีย์ API ที่ตรงกับตัวกรองปัจจุบันของคุณ</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>ไม่มีวันหมดอายุ</value>
+  </data>
+  <data name="No publications recorded" xml:space="preserve">
+    <value>ไม่มีการบันทึกการเผยแพร่</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>ก่อนหน้า</value>
+  </data>
+  <data name="Publications" xml:space="preserve">
+    <value>การเผยแพร่</value>
+  </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>แพ็กเกจที่เผยแพร่</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>ใช้งานล่าสุด</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>เพิกถอน</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>ค้นหา API keys</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>ค้นหาชื่อหรือแพ็กเกจ...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>เรียงลำดับคีย์ API</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>สถานะ / วันหมดอายุ</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>จำนวนการเรียกใช้ทั้งหมด</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>ใช้</value>
@@ -56,6 +170,9 @@
   </data>
   <data name="Your API Keys" xml:space="preserve">
     <value>คีย์ API ของคุณ</value>
+  </data>
+  <data name="Your first release starts here" xml:space="preserve">
+    <value>การเปิดตัวครั้งแรกของคุณเริ่มต้นที่นี่</value>
   </data>
 
 </root>

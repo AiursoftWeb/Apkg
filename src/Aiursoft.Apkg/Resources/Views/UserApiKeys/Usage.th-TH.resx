@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>ส่วนประกอบ APT เช่น</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>ใช้งานอยู่</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>กลับไปที่ API Keys</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>กลับไปยังรายการ</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>สร้างไฟล์ .apkg แบบหลายสถาปัตยกรรมและเผยแพร่ด้วยคำสั่งเดียว</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>รหัส</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>คัดลอกแล้ว</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>คัดลอก</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>การคัดลอกไม่สำเร็จ กรุณาคัดลอกคำสั่งที่เลือกด้วยตนเอง</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>คำอธิบาย</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>แก้ไข</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>กำลังจะหมดอายุ</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>ช่องกรอกข้อมูลแบบฟอร์ม</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>ขั้นตอนการทำงานทั้งหมด: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt; ติดตั้ง CLI ด้วยคำสั่ง: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>ติดตั้ง apkg CLI</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>คีย์ API ไม่ถูกต้องหรือไม่มีอยู่</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>คำนำหน้าคีย์</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>ครั้งล่าสุดที่ใช้</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>ความหมาย</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>ไม่พบไฟล์, ขาดพารามิเตอร์, หรือรูปแบบ .deb ไม่ถูกต้อง</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>ไม่เคย</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>ไม่มีวันหมดอายุ</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>รหัสตัวเลขของคลังเป้าหมาย (จำเป็น)</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>สตริงคำถาม</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>แทนที่ YOUR_API_KEY ด้วยคีย์ที่คุณบันทึกไว้</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>ไม่พบ Repository</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>แสดงเพียงครั้งเดียว</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>เก็บคีย์เป็นความลับแบบถูกปิดบังใน CI แทนที่จะคอมมิตเข้าสู่ระบบควบคุมเวอร์ชัน</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>เก็บความลับนี้ไว้ในโปรแกรมจัดการรหัสผ่านหรือคลังความลับ CI ของคุณ</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>ไฟล์ .deb (multipart/form-data, จำเป็น)</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>อัปโหลดแพ็กเกจ .apkg (แนะนำ)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>การใช้งาน</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>ใช้กับ CI / ตัวแปรสภาพแวดล้อม</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>ใช้ CLI ของ &lt;code&gt;apkg&lt;/code&gt; เพื่อสร้างและอัปโหลดแพ็กเกจ .apkg เครื่องมือ apkg จะจัดการการสร้าง manifest การสร้างสำหรับหลายสถาปัตยกรรม และการอัปโหลดด้วยคำสั่งเดียว</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>ใช้คีย์ API นี้เพื่ออัปโหลดแพ็คเกจด้วยโปรแกรม โดย URL ฐานคือ:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>ใช้คีย์นี้เพื่อตรวจสอบสิทธิ์ apkg CLI หรือ CI pipelines เมื่ออัปโหลดแพ็กเกจ</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>การใช้คีย์ API</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>ตำแหน่ง</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>คีย์ API ใหม่ของคุณ</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>บัญชีของคุณไม่มีสิทธิ์อัปโหลดไปยังที่เก็บนี้</value>

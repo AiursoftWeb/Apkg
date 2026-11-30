@@ -90,6 +90,9 @@
   <data name="Confirm Unlist" xml:space="preserve">
     <value>确认取消发布</value>
   </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>创建 API 密钥</value>
+  </data>
   <data name="Create Certificate" xml:space="preserve">
     <value>创建证书</value>
   </data>
@@ -125,6 +128,9 @@
   </data>
   <data name="Edit" xml:space="preserve">
     <value>编辑</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>编辑 API 密钥</value>
   </data>
   <data name="Edit Mirror" xml:space="preserve">
     <value>编辑镜像</value>
@@ -248,6 +254,9 @@
   </data>
   <data name="Repository Packages" xml:space="preserve">
     <value>仓库包</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>撤销 API 密钥</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>角色详情</value>

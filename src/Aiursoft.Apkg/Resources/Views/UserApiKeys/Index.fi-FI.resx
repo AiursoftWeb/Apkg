@@ -18,35 +18,149 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Actions" xml:space="preserve">
+      <data name="API Keys" xml:space="preserve">
+    <value>API-avaimet</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API-avain kumottu.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API-avain päivitetty.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API-avainten sivutus</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
     <value>Toiminnot</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiivinen</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Aktiiviset avaimet</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Kaikki</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>Haluatko varmasti poistaa tämän API-avaimen?</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Tyhjennä suodattimet</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Sulje</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sarakkeen järjestys</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>Luo uusi avain</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Luo ensimmäinen avain</value>
+  </data>
+  <data name="Create a personal API key to publish .apkg packages using your account permissions." xml:space="preserve">
+    <value>Luo henkilökohtainen API-avain .apkg-pakettien julkaisemiseen käyttäen tilisi oikeuksia.</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Luo erilliset avaimet kullekin koneelle tai putkistolle ja pyöritä niitä säännöllisesti. Voit säätää minkä tahansa avaimen vanhenemisaikaa (enintään 100 vuotta) muuttamatta salaisuutta.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Luotu</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Muokkaa</value>
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Vanhentunut</value>
   </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>Vanhentuneet avaimet</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Vanhenee</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Vanhentuu pian</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Päättyy ensin</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Suodata tilan mukaan</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>Avain</value>
   </data>
+  <data name="Last Published Package" xml:space="preserve">
+    <value>Viimeisin julkaistu paketti</value>
+  </data>
   <data name="Last Used" xml:space="preserve">
     <value>Viimeksi käytetty</value>
+  </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>Hallitse julkaisutunnuksia, seuraa käyttöä ja ohjaa avaimen vanhenemista.</value>
   </data>
   <data name="Manage your API keys for uploading packages" xml:space="preserve">
     <value>Hallitse API-avaimiasi pakettien lataamista varten</value>
   </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Eniten kutsuja</value>
+  </data>
   <data name="Name" xml:space="preserve">
     <value>Nimi</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Nimi / Avain</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>Ei koskaan</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Uusimmat ensin</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Seuraava</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Yhtään API-avainta ei vastaa nykyistä suodatinta.</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Ei vanhenemisaikaa</value>
+  </data>
+  <data name="No publications recorded" xml:space="preserve">
+    <value>Ei julkaisuja kirjattu</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Edellinen</value>
+  </data>
+  <data name="Publications" xml:space="preserve">
+    <value>Julkaisut</value>
+  </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>Julkistetut paketit</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Äskettäin käytetty</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>Kumoa</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Hae API-avaimia</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>Hae nimeä tai pakettia...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Lajittele API-avaimet</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Tila / Vanhentuu</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Yhteensä kutsuja</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Käytä</value>
@@ -56,6 +170,9 @@
   </data>
   <data name="Your API Keys" xml:space="preserve">
     <value>Sinun API-avaimesi</value>
+  </data>
+  <data name="Your first release starts here" xml:space="preserve">
+    <value>Ensimmäinen julkaisusi alkaa täältä</value>
   </data>
 
 </root>

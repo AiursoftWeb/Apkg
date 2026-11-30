@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>component APT, de ex.</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>Activă</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Înapoi la chei API</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>Înapoi la listă</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>Construie arhive .apkg multi-arhitectură și publică-le cu o singură comandă.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>Cod</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>Copiat.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copiază</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>Copierea a eșuat. Copiați comanda selectată manual.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Descriere</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Modificare</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Expirat</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Expiră</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Expiră în curând</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>Câmp formular</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>Fluxul complet de lucru: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Instalați CLI cu: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>Instalați CLI-ul apkg</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>Cheie API invalidă sau lipsă.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefix cheie</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Ultima utilizare</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>Semnificație</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>Lipsă fișier, parametri lipsă sau format .deb nevalid.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Niciodată</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Fără expirare</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>ID-ul numeric al depozitului țintă (obligatoriu).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>Șir de interogare</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>Înlocuiți YOUR_API_KEY cu cheia salvată.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>Depozit negăsit.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Afișată o singură dată</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Salvați cheia ca un secret CI mascat, în loc să o comiteți în controlul surselor.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Salvați această secretă în managerul de parole sau în seiful de secrete CI.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>Fișierul .deb (multipart/form-data, obligatoriu).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>Încărcați un pachet .apkg (Recomandat)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Utilizare</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Utilizare în CI / Variabile de mediu</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>Folosiți CLI-ul &lt;code&gt;apkg&lt;/code&gt; pentru a construi și a împinge pachetele .apkg. Unealta apkg gestionează generarea manifestului, construcția pentru mai multe arhitecturi și încărcarea într-un singur pas.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>Utilizați această cheie API pentru a încărca pachete programatic. URL-ul de bază este:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>Folosiți această cheie pentru a autentifica apkg CLI sau pipeline-urile CI la încărcarea pachetelor.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>Utilizarea cheii API</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>Unde</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Cheia dvs. API nouă</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>Contul dvs. nu are permisiunea de a încărca în acest depozit.</value>

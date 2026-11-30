@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>APT घटक, उदाहरण के लिए</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>सक्रिय</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>API कुंजियों पर वापस जाएँ</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>सूची पर वापस जाएं</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>मल्टी-आर्किटेक्चर .apkg आर्काइव बनाएं और एक ही कमांड में उन्हें प्रकाशित करें।</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>कोड</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>कॉपी हो गया।</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>कॉपी करें</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>कॉपी विफल रहा। चयनित कमांड को मैन्युअली कॉपी करें।</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>विवरण</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>संपादित करें</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>समाप्त</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>समाप्ति</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>जल्द समाप्त होने वाला</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>फ़ॉर्म फ़ील्ड</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>पूरा वर्कफ़्लो: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;। &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt; के साथ CLI इंस्टॉल करें।</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>apkg CLI इंस्टॉल करें</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>अमान्य या अनुपलब्ध API कुंजी।</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>की प्रीफिक्स</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>अंतिम उपयोग</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>अर्थ</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>फ़ाइल गायब, पैरामीटर गायब, या अमान्य .deb प्रारूप।</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>कभी नहीं</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>कोई समाप्ति नहीं</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>लक्ष्य रिपॉजिटरी की संख्यात्मक आईडी (आवश्यक)।</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>क्वेरी स्ट्रिंग</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>YOUR_API_KEY को अपने सहेजे गए कुंजी से बदलें।</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>भंडार नहीं मिला।</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>एक बार दिखाया गया</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>की को सोर्स कंट्रोल में कमिट करने के बजाय एक मास्क्ड CI सीक्रेट के रूप में स्टोर करें।</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>इस सीक्रेट को अपने पासवर्ड मैनेजर या CI सीक्रेट्स वॉल्ट में स्टोर करें।</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>.deb फ़ाइल (multipart/form-data, आवश्यक)।</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>एक .apkg पैकेज अपलोड करें (अनुशंसित)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>उपयोग</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>CI / पर्यावरण चरों में उपयोग करें</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>.apkg पैकेजों को बनाने और धक्का देने के लिए &lt;code&gt;apkg&lt;/code&gt; CLI का उपयोग करें। apkg टूल मैनिफेस्ट जनरेशन, मल्टी-आर्किटेक्चर बिल्ड्स, और एक-कमांड अपलोड्स को संभालता है।</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>पाकेजों को प्रोग्रामेटिक रूप से अपलोड करने के लिए इस API कुंजी का उपयोग करें। बेस URL है:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>पैकेज अपलोड करते समय apkg CLI या CI पाइपलाइन की प्रामाणिकता के लिए इस कुंजी का उपयोग करें।</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>एपीआई कुंजी का उपयोग</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>कहाँ</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>आपकी नई API कुंजी</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>आपके खाते में इस रिपॉजिटरी में अपलोड करने की अनुमति नहीं है।</value>

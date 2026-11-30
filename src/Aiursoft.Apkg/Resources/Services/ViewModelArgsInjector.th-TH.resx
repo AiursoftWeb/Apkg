@@ -90,6 +90,9 @@
   <data name="Confirm Unlist" xml:space="preserve">
     <value>ยืนยันการลบรายการ</value>
   </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>สร้างคีย์ API</value>
+  </data>
   <data name="Create Certificate" xml:space="preserve">
     <value>สร้างใบรับรอง</value>
   </data>
@@ -125,6 +128,9 @@
   </data>
   <data name="Edit" xml:space="preserve">
     <value>แก้ไข</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>แก้ไข API Key</value>
   </data>
   <data name="Edit Mirror" xml:space="preserve">
     <value>แก้ไขกระจก</value>
@@ -248,6 +254,9 @@
   </data>
   <data name="Repository Packages" xml:space="preserve">
     <value>แพ็กเกจของคลังเก็บข้อมูล</value>
+  </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>เพิกถอน API Key</value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>รายละเอียดบทบาท</value>

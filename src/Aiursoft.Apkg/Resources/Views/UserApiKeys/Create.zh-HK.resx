@@ -33,8 +33,14 @@
   <data name="10 Years" xml:space="preserve">
     <value>10年</value>
   </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 年</value>
+  </data>
   <data name="A label to help you identify where this key is used." xml:space="preserve">
     <value>用於標記此金鑰用途的標籤，以協助您識別。</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>一個名稱，幫助您識別此金鑰的使用位置。</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>取消</value>
@@ -50,6 +56,12 @@
   </data>
   <data name="Generate Key" xml:space="preserve">
     <value>產生金鑰</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>生成一個個人憑證，以使用您的帳戶權限發佈套件。</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>金鑰會自動過期（最長 100 年）。您可以稍後調整過期時間，而無需重新生成金鑰。</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>永不</value>

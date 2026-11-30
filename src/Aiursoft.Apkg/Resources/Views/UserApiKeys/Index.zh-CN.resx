@@ -18,35 +18,149 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Actions" xml:space="preserve">
+      <data name="API Keys" xml:space="preserve">
+    <value>API 密钥</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API 密钥已撤销。</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API 密钥已更新。</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API 密钥分页</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
     <value>操作</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>有效</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>有效密钥</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>全部</value>
   </data>
   <data name="Are you sure you want to delete this API key?" xml:space="preserve">
     <value>确定要删除此 API 密钥吗？</value>
   </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>清除筛选条件</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>列排序</value>
+  </data>
   <data name="Create New Key" xml:space="preserve">
     <value>创建新密钥</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>创建您的第一个密钥</value>
+  </data>
+  <data name="Create a personal API key to publish .apkg packages using your account permissions." xml:space="preserve">
+    <value>创建个人 API 密钥，使用您的账户权限发布 .apkg 包。</value>
+  </data>
+  <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>为每台机器或每个流水线创建独立的密钥，并定期轮换。您可以调整任意密钥的过期时间（最长可达 100 年），而无需更改密钥值。</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>创建于</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>编辑</value>
   </data>
   <data name="Expired" xml:space="preserve">
     <value>已过期</value>
   </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>已过期的密钥</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>过期时间</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>即将过期</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>即将到期</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>按状态筛选</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>密钥</value>
   </data>
+  <data name="Last Published Package" xml:space="preserve">
+    <value>最近发布的包</value>
+  </data>
   <data name="Last Used" xml:space="preserve">
     <value>最后使用</value>
+  </data>
+  <data name="Manage publishing credentials, monitor usage, and control key expiration." xml:space="preserve">
+    <value>管理发布凭据，监控使用情况，并控制密钥过期时间。</value>
   </data>
   <data name="Manage your API keys for uploading packages" xml:space="preserve">
     <value>管理用于上传软件包的 API 密钥</value>
   </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>调用次数最多</value>
+  </data>
   <data name="Name" xml:space="preserve">
     <value>名称</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>名称 / 密钥</value>
+  </data>
   <data name="Never" xml:space="preserve">
     <value>永不</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>最新优先</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>下一页</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>没有 API 密钥符合您当前的筛选条件。</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>无过期时间</value>
+  </data>
+  <data name="No publications recorded" xml:space="preserve">
+    <value>未记录任何发布</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>上一页</value>
+  </data>
+  <data name="Publications" xml:space="preserve">
+    <value>发布</value>
+  </data>
+  <data name="Published Packages" xml:space="preserve">
+    <value>已发布的包</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>最近使用</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>撤销</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>搜索 API 密钥</value>
+  </data>
+  <data name="Search name or package..." xml:space="preserve">
+    <value>搜索名称或软件包...</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>排序 API 密钥</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>状态 / 过期时间</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>总调用次数</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>使用</value>
@@ -56,6 +170,9 @@
   </data>
   <data name="Your API Keys" xml:space="preserve">
     <value>您的 API 密钥</value>
+  </data>
+  <data name="Your first release starts here" xml:space="preserve">
+    <value>您的首次发布从这里开始</value>
   </data>
 
 </root>

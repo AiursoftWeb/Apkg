@@ -33,8 +33,14 @@
   <data name="10 Years" xml:space="preserve">
     <value>10 年</value>
   </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 年</value>
+  </data>
   <data name="A label to help you identify where this key is used." xml:space="preserve">
     <value>用于帮助您识别此密钥用途的标签。</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>用于帮助识别该密钥使用位置的名称。</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>取消</value>
@@ -50,6 +56,12 @@
   </data>
   <data name="Generate Key" xml:space="preserve">
     <value>生成密钥</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>生成一个个人凭证，用于以您的账户权限发布软件包。</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>密钥会自动过期（最长 100 年）。您可以稍后调整过期时间，而无需轮换密钥。</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>永不</value>

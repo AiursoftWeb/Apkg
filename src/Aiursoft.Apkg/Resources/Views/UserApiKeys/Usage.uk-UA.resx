@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>Компонент APT, наприклад</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>Активний</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Назад до API-ключів</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>Повернутися до списку</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>Створюйте мультиархітектурні .apkg-архіви та публікуйте їх однією командою.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>Код</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>Скопійовано.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Копіювати</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>Не вдалося скопіювати. Скопіюйте вибрану команду вручну.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Опис</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Редагувати</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Прострочено</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Діє до</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Скоро закінчиться</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>Поле форми</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>Повний робочий процес: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Встановіть інтерфейс командного рядка за допомогою: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>Встановіть CLI apkg</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>Недійсний або відсутній API-ключ.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Префікс ключа</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Останнє використання</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>Значення</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>Відсутній файл, відсутні параметри або недійсний формат .deb.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Ніколи</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Безстроково</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>Числовий ідентифікатор цільового сховища (обов’язково).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>Рядок запиту</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>Замініть YOUR_API_KEY на збережений вами ключ.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>Репозиторій не знайдено.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Показано один раз</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Зберігайте ключ як замаскований секрет CI, а не додавайте його до контролю версій.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Збережіть цей секрет у менеджері паролів або сховищі секретів CI.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>Файл .deb (multipart/form-data, обов’язковий).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>Завантажити пакет .apkg (рекомендовано)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Використання</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Використання в CI / змінних середовища</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>Використовуйте CLI &lt;code&gt;apkg&lt;/code&gt; для побудови та відправки пакетів .apkg. Інструмент apkg забезпечує генерацію маніфестів, побудову для кількох архітектур та завантаження однією командою.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>Використовуйте цей ключ API для програмної завантаження пакунків. Базовий URL-адреса:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>Використовуйте цей ключ для автентифікації apkg CLI або CI-конвеєрів під час завантаження пакетів.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>Використання API-ключа</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>Де</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Ваш новий API-ключ</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>Ваш обліковий запис не має дозволу на завантаження до цього репозиторію.</value>

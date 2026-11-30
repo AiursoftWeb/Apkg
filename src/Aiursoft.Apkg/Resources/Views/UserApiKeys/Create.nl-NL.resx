@@ -33,8 +33,14 @@
   <data name="10 Years" xml:space="preserve">
     <value>10 Jaar</value>
   </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 jaar</value>
+  </data>
   <data name="A label to help you identify where this key is used." xml:space="preserve">
     <value>Een label om te helpen identificeren waar deze sleutel wordt gebruikt.</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Een naam om u te helpen te identificeren waar deze sleutel wordt gebruikt.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Annuleren</value>
@@ -50,6 +56,12 @@
   </data>
   <data name="Generate Key" xml:space="preserve">
     <value>Sleutel genereren</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>Genereer een persoonlijke credentieel voor het publiceren van pakketten met de rechten van uw account.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Sleutels verlopen automatisch (maximaal 100 jaar). U kunt de vervaldatum later aanpassen zonder de sleutel te roteren.</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>Nooit</value>

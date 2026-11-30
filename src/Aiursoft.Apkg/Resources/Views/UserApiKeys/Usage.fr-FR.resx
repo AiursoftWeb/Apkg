@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>composant APT, par ex.</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>Actif</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Retour aux clés API</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>Retour à la liste</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>Créez des archives .apkg multi-architecture et publiez-les en une seule commande.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>Code</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>Copié.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copier</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>Échec de la copie. Copiez manuellement la commande sélectionnée.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Description</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Modifier</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Expiré</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Expire</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Expiring Soon</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>Champ de formulaire</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>Workflow complet : &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Installez le CLI avec : &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>Installer le CLI apkg</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>Clé API invalide ou manquante.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Préfixe de clé</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Dernière utilisation</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>Signification</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>Fichier manquant, paramètres manquants ou format .deb non valide.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Jamais</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Sans expiration</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>ID numérique du dépôt cible (obligatoire).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>Chaîne de requête</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>Remplacez YOUR_API_KEY par votre clé enregistrée.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>Dépôt introuvable.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Affiché une seule fois</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Stockez la clé en tant que secret CI masqué au lieu de l&apos;engager dans le contrôle de sources.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Conservez ce secret dans votre gestionnaire de mots de passe ou votre coffre de secrets CI.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>Le fichier .deb (multipart/form-data, requis).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>Téléverser un package .apkg (Recommandé)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Utilisation</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Utilisation dans CI / Variables d&apos;environnement</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>Utilisez l&apos;interface de ligne de commande (CLI) &lt;code&gt;apkg&lt;/code&gt; pour créer et publier des paquets .apkg. L&apos;outil apkg gère la génération des manifests, les constructions multi-architectures et les téléchargements en une seule commande.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>Utilisez cette clé API pour télécharger des packages de manière programmatique. L&apos;URL de base est :</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>Utilisez cette clé pour authentifier la CLI apkg ou les pipelines CI lors de la publication de paquets.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>Utilisation de la clé API</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>Où</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Votre nouvelle clé API</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>Votre compte n&apos;a pas la permission de télécharger vers ce dépôt.</value>

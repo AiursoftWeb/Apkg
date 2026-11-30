@@ -54,14 +54,44 @@
   <data name="APT component, e.g." xml:space="preserve">
     <value>APT-Komponente, z. B.</value>
   </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Zurück zu API-Keys</value>
+  </data>
   <data name="Back to List" xml:space="preserve">
     <value>Zurück zur Liste</value>
+  </data>
+  <data name="Build multi-architecture .apkg archives and publish them in one command." xml:space="preserve">
+    <value>Erstellen Sie Multi-Architektur-.apkg-Archive und veröffentlichen Sie sie mit einem einzigen Befehl.</value>
   </data>
   <data name="Code" xml:space="preserve">
     <value>Code</value>
   </data>
+  <data name="Copied." xml:space="preserve">
+    <value>Kopiert.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopieren</value>
+  </data>
+  <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
+    <value>Kopieren fehlgeschlagen. Kopieren Sie den ausgewählten Befehl manuell.</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Beschreibung</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Bearbeiten</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Abgelaufen</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Läuft ab</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Bald ablaufend</value>
   </data>
   <data name="Form field" xml:space="preserve">
     <value>Formularfeld</value>
@@ -69,14 +99,29 @@
   <data name="Full workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Install the CLI with: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;" xml:space="preserve">
     <value>Vollständiger Workflow: &lt;code&gt;apkg new&lt;/code&gt; → &lt;code&gt;apkg add&lt;/code&gt; → &lt;code&gt;apkg publish&lt;/code&gt; → &lt;code&gt;apkg push&lt;/code&gt;. Installieren Sie die CLI mit: &lt;code&gt;dotnet tool install -g Aiursoft.Apkg.Client&lt;/code&gt;</value>
   </data>
+  <data name="Install the apkg CLI" xml:space="preserve">
+    <value>apkg CLI installieren</value>
+  </data>
   <data name="Invalid or missing API key." xml:space="preserve">
     <value>Ungültiger oder fehlender API-Schlüssel.</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Schlüsselpräfix</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Zuletzt verwendet</value>
   </data>
   <data name="Meaning" xml:space="preserve">
     <value>Bedeutung</value>
   </data>
   <data name="Missing file, missing parameters, or invalid .deb format." xml:space="preserve">
     <value>Fehlende Datei, fehlende Parameter oder ungültiges .deb-Format.</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="No expiration" xml:space="preserve">
+    <value>Kein Ablaufdatum</value>
   </data>
   <data name="Numeric ID of the target repository (required)." xml:space="preserve">
     <value>Numerische ID des Ziel-Repositories (erforderlich).</value>
@@ -99,11 +144,32 @@
   <data name="Query string" xml:space="preserve">
     <value>Abfrageparameter</value>
   </data>
+  <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
+    <value>Ersetzen Sie YOUR_API_KEY durch Ihren gespeicherten Schlüssel.</value>
+  </data>
   <data name="Repository not found." xml:space="preserve">
     <value>Repository nicht gefunden.</value>
   </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Nur einmal angezeigt</value>
+  </data>
+  <data name="Store the key as a masked CI secret instead of committing it to source control." xml:space="preserve">
+    <value>Speichern Sie den Schlüssel als maskiertes CI-Geheimnis, anstatt ihn in die Quellcodeverwaltung einzuchecken.</value>
+  </data>
+  <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
+    <value>Speichern Sie dieses Geheimnis in Ihrem Passwortmanager oder CI-Secrets-Safe.</value>
+  </data>
   <data name="The .deb file (multipart/form-data, required)." xml:space="preserve">
     <value>Die .deb-Datei (multipart/form-data, erforderlich).</value>
+  </data>
+  <data name="Upload an .apkg Package (Recommended)" xml:space="preserve">
+    <value>.apkg-Paket hochladen (empfohlen)</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Nutzung</value>
+  </data>
+  <data name="Use in CI / Environment Variables" xml:space="preserve">
+    <value>Verwendung in CI / Umgebungsvariablen</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>Verwenden Sie die &lt;code&gt;apkg&lt;/code&gt;-CLI, um .apkg-Pakete zu erstellen und hochzuladen. Das apkg-Tool übernimmt die Manifestgenerierung, Build-Prozesse für mehrere Architekturen und das Hochladen mit einem einzigen Befehl.</value>
@@ -117,11 +183,17 @@
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>Verwenden Sie diesen API-Schlüssel, um Pakete programmatisch hochzuladen. Die Basis-URL ist:</value>
   </data>
+  <data name="Use this key to authenticate apkg CLI or CI pipelines when uploading packages." xml:space="preserve">
+    <value>Verwenden Sie diesen Schlüssel, um die apkg-CLI oder CI-Pipelines beim Hochladen von Paketen zu authentifizieren.</value>
+  </data>
   <data name="Using API Key" xml:space="preserve">
     <value>Verwendung des API-Schlüssels</value>
   </data>
   <data name="Where" xml:space="preserve">
     <value>Wo</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Ihr neuer API-Schlüssel</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>Ihr Konto hat keine Berechtigung, in dieses Repository hochzuladen.</value>

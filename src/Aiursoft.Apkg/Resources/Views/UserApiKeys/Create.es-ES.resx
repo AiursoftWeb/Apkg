@@ -33,8 +33,14 @@
   <data name="10 Years" xml:space="preserve">
     <value>10 años</value>
   </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 años</value>
+  </data>
   <data name="A label to help you identify where this key is used." xml:space="preserve">
     <value>Una etiqueta para ayudarte a identificar dónde se utiliza esta clave.</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Un nombre para ayudarte a identificar dónde se utiliza esta clave.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -50,6 +56,12 @@
   </data>
   <data name="Generate Key" xml:space="preserve">
     <value>Generar clave</value>
+  </data>
+  <data name="Generate a personal credential for publishing packages with your account permissions." xml:space="preserve">
+    <value>Genere una credencial personal para publicar paquetes con los permisos de su cuenta.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Las claves caducan automáticamente (máximo 100 años). Puede ajustar la fecha de caducidad más adelante sin rotar la clave.</value>
   </data>
   <data name="Never" xml:space="preserve">
     <value>Nunca</value>
