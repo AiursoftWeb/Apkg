@@ -1,5 +1,6 @@
 using System.Collections.Concurrent;
 using System.IO.Compression;
+using System.Net;
 using System.Text;
 using Aiursoft.Apkg.Sdk.Models;
 using Aiursoft.AptClient;
@@ -17,6 +18,9 @@ public class AptPackageIndexClient
     // Cache key: "{aptUrl}|{suite}|{component}|{binArch}"
     private readonly ConcurrentDictionary<string, Task<IReadOnlySet<string>>> _cache = new();
 
+    internal int MaxAttempts { get; set; } = 3;
+    internal TimeSpan RetryBaseDelay { get; set; } = TimeSpan.FromSeconds(2);
+
     public AptPackageIndexClient(HttpClient http)
     {
         _http = http;
@@ -33,11 +37,10 @@ public class AptPackageIndexClient
             if (target.Architecture == "all")
             {
                 // Architecture-independent packages are repeated in the native indexes.
-                using var release = await _http.GetAsync($"{suiteUrl}/Release");
-                if (release.StatusCode == System.Net.HttpStatusCode.NotFound)
+                var releaseBytes = await DownloadBytesWithRetryAsync($"{suiteUrl}/Release", allowNotFound: true, CancellationToken.None);
+                if (releaseBytes == null)
                     return false;
-                release.EnsureSuccessStatusCode();
-                await using var content = await release.Content.ReadAsStreamAsync();
+                using var content = new MemoryStream(releaseBytes);
                 var metadata = DebianPackageParser.Parse(content).FirstOrDefault();
                 if (metadata == null || !metadata.TryGetValue("Architectures", out var available))
                     return false;
@@ -50,11 +53,10 @@ public class AptPackageIndexClient
             {
                 var url = $"{suiteUrl}/{Uri.EscapeDataString(plan.Component)}"
                           + $"/binary-{Uri.EscapeDataString(architecture)}/Packages.gz";
-                using var response = await _http.GetAsync(url);
-                if (response.StatusCode == System.Net.HttpStatusCode.NotFound)
+                var indexBytes = await DownloadBytesWithRetryAsync(url, allowNotFound: true, CancellationToken.None);
+                if (indexBytes == null)
                     return false;
-                response.EnsureSuccessStatusCode();
-                await using var stream = await response.Content.ReadAsStreamAsync();
+                using var stream = new MemoryStream(indexBytes);
                 using var gzip = new GZipStream(stream, CompressionMode.Decompress);
                 if (!DebianPackageParser.Parse(gzip).Any(package =>
                         package.GetValueOrDefault("Package") == plan.Name
@@ -84,8 +86,20 @@ public class AptPackageIndexClient
         foreach (var binArch in new[] { "binary-all", $"binary-{arch}" })
         {
             var key = $"{aptServerUrl}|{suite}|{component}|{binArch}";
-            var packages = await _cache.GetOrAdd(key,
+            var task = _cache.GetOrAdd(key,
                 _ => FetchPackagesAsync(aptServerUrl, suite, component, binArch, ct));
+            IReadOnlySet<string> packages;
+            try
+            {
+                packages = await task;
+            }
+            catch
+            {
+                // Do not poison the cache with a transient failure.
+                _cache.TryRemove(new KeyValuePair<string, Task<IReadOnlySet<string>>>(key, task));
+                throw;
+            }
+
             foreach (var p in packages)
                 combined.Add(p);
         }
@@ -97,17 +111,59 @@ public class AptPackageIndexClient
         string aptServerUrl, string suite, string component, string binArch, CancellationToken ct)
     {
         var url = $"{aptServerUrl.TrimEnd('/')}/dists/{suite}/{component}/{binArch}/Packages.gz";
-        var response = await _http.GetAsync(url, ct);
+        var bytes = await DownloadBytesWithRetryAsync(url, allowNotFound: true, ct);
 
         // 404 means this arch/component combination simply doesn't exist on this mirror
         // (e.g. some mirrors omit binary-all since arch=all packages are already in binary-amd64).
         // Treat as empty rather than an error.
-        if (response.StatusCode == System.Net.HttpStatusCode.NotFound)
+        if (bytes == null)
             return new HashSet<string>();
 
-        response.EnsureSuccessStatusCode();
-        var bytes = await response.Content.ReadAsByteArrayAsync(ct);
         return ParsePackagesGz(bytes);
+    }
+
+    private async Task<byte[]?> DownloadBytesWithRetryAsync(string url, bool allowNotFound, CancellationToken ct)
+    {
+        var attempts = Math.Max(1, MaxAttempts);
+        for (var attempt = 1; attempt <= attempts; attempt++)
+        {
+            try
+            {
+                using var response = await _http.GetAsync(url, ct);
+                if (allowNotFound && response.StatusCode == HttpStatusCode.NotFound)
+                    return null;
+
+                response.EnsureSuccessStatusCode();
+                return await response.Content.ReadAsByteArrayAsync(ct);
+            }
+            catch (Exception ex) when (attempt < attempts && IsTransient(ex, ct))
+            {
+                if (RetryBaseDelay > TimeSpan.Zero)
+                {
+                    var factor = 1 << Math.Min(attempt - 1, 6);
+                    await Task.Delay(TimeSpan.FromMilliseconds(RetryBaseDelay.TotalMilliseconds * factor), ct);
+                }
+            }
+        }
+
+        throw new InvalidOperationException($"Unexpected retry loop exit for {url}.");
+    }
+
+    private static bool IsTransient(Exception ex, CancellationToken ct)
+    {
+        if (ct.IsCancellationRequested)
+            return false;
+
+        return ex switch
+        {
+            HttpRequestException httpEx => httpEx.StatusCode is null
+                || httpEx.StatusCode == HttpStatusCode.RequestTimeout
+                || httpEx.StatusCode == HttpStatusCode.TooManyRequests
+                || (int)httpEx.StatusCode >= 500,
+            TaskCanceledException => true,
+            IOException => true,
+            _ => false
+        };
     }
 
     private static IReadOnlySet<string> ParsePackagesGz(byte[] gzippedData)

@@ -1,3 +1,4 @@
+using System.Collections.Concurrent;
 using System.ComponentModel;
 using System.Diagnostics;
 using System.Runtime.InteropServices;
@@ -20,6 +21,13 @@ public class DebBuilder
     private readonly ILogger<DebBuilder> _logger;
     private readonly AppStreamMetadataService _appStreamMetadata;
     private readonly PackageFetchService _packageFetch;
+    private readonly ConcurrentDictionary<(string RepoUrl, string Suite, string KeyringPath), (UpstreamAptSource Repo, DateTimeOffset CachedAt)> _httpRepoCache = new();
+    private readonly ConcurrentDictionary<(string RepoUrl, string Suite, string Component, string Arch, string KeyringPath), (List<DebianPackage> Packages, DateTimeOffset CachedAt)> _httpIndexCache = new();
+    private static readonly TimeSpan UpstreamCacheTtl = TimeSpan.FromMinutes(5);
+
+    internal Func<HttpClient>? HttpClientFactory { get; set; }
+    internal int? UpstreamMaxAttempts { get; set; }
+    internal TimeSpan? UpstreamRetryBaseDelay { get; set; }
 
     public DebBuilder(ConditionEvaluator evaluator, ILogger<DebBuilder> logger)
         : this(evaluator, logger, new AppStreamMetadataService(NullLogger<AppStreamMetadataService>.Instance))
@@ -681,7 +689,8 @@ public class DebBuilder
             var downloadSource = new AptPackageSource(
                 metadata.HttpRepository!,
                 resolvedUpstreamComponent,
-                resolvedPackage.Architecture);
+                resolvedPackage.Architecture,
+                HttpClientFactory);
             await downloadSource.DownloadPackageAsync(resolvedPackage, destPath);
         }
 
@@ -725,6 +734,7 @@ public class DebBuilder
 
         string? localRepoPath = null;
         UpstreamAptSource? httpRepo = null;
+        HashSet<string>? supportedHttpFiles = null;
         if (repoUrl.StartsWith("file://", StringComparison.OrdinalIgnoreCase))
         {
             localRepoPath = repoUrl["file://".Length..].TrimStart('/');
@@ -733,8 +743,20 @@ public class DebBuilder
         }
         else
         {
-            httpRepo = new UpstreamAptSource(
-                repoUrl, suite, signedBy: keyringPath, allowInsecure: keyringPath == null);
+            httpRepo = GetOrCreateHttpRepo(repoUrl, suite, keyringPath);
+            try
+            {
+                await httpRepo.EnsureVerifiedAsync();
+                supportedHttpFiles = (await httpRepo.GetSupportedFilesAsync())
+                    .ToHashSet(StringComparer.OrdinalIgnoreCase);
+            }
+            catch (Exception ex) when (ex is not InvalidOperationException)
+            {
+                _httpRepoCache.TryRemove((repoUrl.TrimEnd('/'), suite, keyringPath ?? string.Empty), out _);
+                _logger.LogError(ex, "Failed to verify upstream APT repository {RepoUrl} suite {Suite}.", repoUrl, suite);
+                throw new InvalidOperationException(
+                    $"Failed to verify upstream APT repository {repoUrl} suite {suite}: {ex.Message}", ex);
+            }
         }
 
         var searchArches = upstreamArch == "all"
@@ -745,11 +767,19 @@ public class DebBuilder
 
         foreach (var searchArch in searchArches)
         {
+            if (httpRepo != null && supportedHttpFiles != null && !HasPackageIndex(supportedHttpFiles, component, searchArch))
+            {
+                _logger.LogDebug(
+                    "Skipping upstream arch={Arch} for {RepoUrl} {Suite}/{Component}: not listed in InRelease.",
+                    searchArch, repoUrl, suite, component);
+                continue;
+            }
+
             var candidates = localRepoPath != null
                 ? ReadLocalPackageCandidates(
                     localRepoPath, suite, component, searchArch, project.UpstreamPackage)
                 : await ReadHttpPackageCandidatesAsync(
-                    httpRepo!, component, searchArch, project.UpstreamPackage);
+                    httpRepo!, repoUrl, suite, component, searchArch, keyringPath, project.UpstreamPackage);
 
             if (candidates.Count == 0)
                 continue;
@@ -770,31 +800,82 @@ public class DebBuilder
             resolvedPackage, httpRepo, localRepoPath);
     }
 
+    private UpstreamAptSource GetOrCreateHttpRepo(string repoUrl, string suite, string? keyringPath)
+    {
+        var key = (repoUrl.TrimEnd('/'), suite, keyringPath ?? string.Empty);
+        var now = DateTimeOffset.UtcNow;
+        if (_httpRepoCache.TryGetValue(key, out var cached) && now - cached.CachedAt < UpstreamCacheTtl)
+            return cached.Repo;
+
+        var repo = new UpstreamAptSource(
+            repoUrl, suite, signedBy: keyringPath, allowInsecure: keyringPath == null,
+            httpClientFactory: HttpClientFactory);
+        if (UpstreamMaxAttempts.HasValue)
+            repo.MaxAttempts = UpstreamMaxAttempts.Value;
+        if (UpstreamRetryBaseDelay.HasValue)
+            repo.RetryBaseDelay = UpstreamRetryBaseDelay.Value;
+
+        _httpRepoCache[key] = (repo, now);
+        return repo;
+    }
+
+    private static bool HasPackageIndex(HashSet<string> supportedFiles, string component, string arch)
+    {
+        return supportedFiles.Contains($"{component}/binary-{arch}/Packages.xz")
+            || supportedFiles.Contains($"{component}/binary-{arch}/Packages.gz")
+            || supportedFiles.Contains($"{component}/binary-{arch}/Packages");
+    }
+
     private async Task<List<DebianPackage>> ReadHttpPackageCandidatesAsync(
         UpstreamAptSource repository,
+        string repoUrl,
+        string suite,
         string component,
         string arch,
+        string? keyringPath,
         string packageName)
     {
-        try
-        {
-            var source = new AptPackageSource(repository, component, arch);
-            var candidates = new List<DebianPackage>();
-            await foreach (var package in source.FetchPackagesAsync())
-            {
-                if (string.Equals(
-                        package.Package.Package, packageName,
-                        StringComparison.OrdinalIgnoreCase))
-                    candidates.Add(package.Package);
-            }
+        var cacheKey = (repoUrl.TrimEnd('/'), suite, component, arch, keyringPath ?? string.Empty);
+        var now = DateTimeOffset.UtcNow;
+        List<DebianPackage> allPackages;
 
-            return candidates;
-        }
-        catch (Exception ex) when (ex is not InvalidOperationException)
+        if (_httpIndexCache.TryGetValue(cacheKey, out var cached) && now - cached.CachedAt < UpstreamCacheTtl)
         {
-            _logger.LogDebug(ex, "Failed to fetch package index for arch={Arch}.", arch);
-            return [];
+            allPackages = cached.Packages;
         }
+        else
+        {
+            try
+            {
+                var source = new AptPackageSource(repository, component, arch, HttpClientFactory);
+                allPackages = new List<DebianPackage>();
+                await foreach (var package in source.FetchPackagesAsync())
+                {
+                    allPackages.Add(package.Package);
+                }
+
+                _httpIndexCache[cacheKey] = (allPackages, now);
+            }
+            catch (FileNotFoundException ex)
+            {
+                _logger.LogDebug(ex, "Package index not found for arch={Arch}.", arch);
+                return [];
+            }
+            catch (Exception ex) when (ex is not InvalidOperationException)
+            {
+                _logger.LogError(
+                    ex,
+                    "Failed to fetch upstream APT package index for '{Package}' ({Arch}) from {RepoUrl} {Suite}/{Component}.",
+                    packageName, arch, repository.BaseUrl, repository.Suite, component);
+                throw new InvalidOperationException(
+                    $"Failed to fetch upstream APT package index for '{packageName}' ({arch}) from {repository.BaseUrl} suite {repository.Suite} component {component}: {ex.Message}",
+                    ex);
+            }
+        }
+
+        return allPackages
+            .Where(p => string.Equals(p.Package, packageName, StringComparison.OrdinalIgnoreCase))
+            .ToList();
     }
 
     private List<DebianPackage> ReadLocalPackageCandidates(

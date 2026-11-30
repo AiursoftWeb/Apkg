@@ -1,5 +1,6 @@
-using System.Security.Cryptography;
 using System.Diagnostics.CodeAnalysis;
+using System.Net;
+using System.Security.Cryptography;
 
 namespace Aiursoft.AptClient;
 
@@ -10,13 +11,23 @@ public class UpstreamAptSource
     public string? SignedBy { get; }
     public bool AllowInsecure { get; }
 
+    /// <summary>
+    /// Total number of attempts for transient HTTP/timeout/IO failures (1 = no retries).
+    /// </summary>
+    public int MaxAttempts { get; set; } = 3;
+
+    /// <summary>
+    /// Initial backoff delay before retrying a transient failure (doubles per attempt).
+    /// </summary>
+    public TimeSpan RetryBaseDelay { get; set; } = TimeSpan.FromSeconds(2);
+
     private Dictionary<string, string>? _trustedHashes;
     private bool _isVerified;
+    private readonly SemaphoreSlim _verifyLock = new(1, 1);
 
     public string? VerificationLog { get; private set; }
 
     public string? ContentHash { get; private set; }
-
 
     public UpstreamAptSource(string baseUrl, string suite, string? signedBy, bool allowInsecure = false, Func<HttpClient>? httpClientFactory = null)
     {
@@ -32,64 +43,83 @@ public class UpstreamAptSource
 
     /// <summary>
     /// Ensures the repository metadata (InRelease) is downloaded and verified.
-    /// Uses a semaphore/lock internally if needed, but for simplicity we rely on Task await.
     /// </summary>
-    public async Task EnsureVerifiedAsync(Action<string, long>? progress = null)
+    public Task EnsureVerifiedAsync(Action<string, long>? progress = null)
+        => EnsureVerifiedCoreAsync(forceRefresh: false, progress);
+
+    private async Task EnsureVerifiedCoreAsync(bool forceRefresh, Action<string, long>? progress)
     {
-        if (_isVerified && _trustedHashes != null) return;
+        if (!forceRefresh && _isVerified && _trustedHashes != null) return;
 
-        var inReleaseUrl = $"{BaseUrl}dists/{Suite}/InRelease";
-        var releaseUrl = $"{BaseUrl}dists/{Suite}/Release";
-        using var client = _httpClientFactory();
-
-        // 1. Download InRelease or Release data
-        byte[] releaseBytes;
+        await _verifyLock.WaitAsync();
         try
         {
-            var response = await client.GetAsync(inReleaseUrl, HttpCompletionOption.ResponseHeadersRead);
-            if (!response.IsSuccessStatusCode)
+            if (!forceRefresh && _isVerified && _trustedHashes != null) return;
+
+            var inReleaseUrl = $"{BaseUrl}dists/{Suite}/InRelease";
+            var releaseUrl = $"{BaseUrl}dists/{Suite}/Release";
+
+            // 1. Download InRelease (fall back to Release only if InRelease is not found)
+            byte[] releaseBytes;
+            try
             {
-                response = await client.GetAsync(releaseUrl, HttpCompletionOption.ResponseHeadersRead);
+                var inReleaseBytes = await DownloadBytesWithRetryAsync(inReleaseUrl, progress, allowNotFound: true);
+                if (inReleaseBytes != null)
+                {
+                    releaseBytes = inReleaseBytes;
+                }
+                else
+                {
+                    releaseBytes = (await DownloadBytesWithRetryAsync(releaseUrl, progress, allowNotFound: false))!;
+                }
             }
-            response.EnsureSuccessStatusCode();
-            var length = response.Content.Headers.ContentLength ?? 0;
-            progress?.Invoke(inReleaseUrl, length);
-
-            releaseBytes = await response.Content.ReadAsByteArrayAsync();
-        }
-        catch (HttpRequestException ex)
-        {
-            throw new Exception($"Failed to download InRelease or Release for {Suite}", ex);
-        }
-
-        // 2. Verify Signature
-        ContentHash = BitConverter.ToString(SHA256.HashData(releaseBytes)).Replace("-", "").ToLowerInvariant();
-
-        if (AllowInsecure)
-        {
-            VerificationLog = "Verification skipped: AllowInsecure is true.";
-        }
-        else if (string.IsNullOrWhiteSpace(SignedBy))
-        {
-            throw new InvalidOperationException(
-                $"Mirror '{Suite}' requires a GPG key (SignedBy) because AllowInsecure is false. " +
-                "Either set a keyring path or enable AllowInsecure.");
-        }
-        else
-        {
-            var (isValid, log) = await AptGpgVerifier.VerifyInReleaseAsync(releaseBytes, SignedBy);
-            VerificationLog = log;
-            if (!isValid)
+            catch (HttpRequestException ex)
             {
-                throw new Exception($"GPG Verification failed for {Suite} using key {SignedBy}");
+                throw new Exception($"Failed to download InRelease or Release for {Suite}", ex);
             }
-        }
+            catch (TaskCanceledException ex)
+            {
+                throw new Exception($"Timed out downloading InRelease or Release for {Suite}", ex);
+            }
+            catch (IOException ex)
+            {
+                throw new Exception($"Failed to download InRelease or Release for {Suite}", ex);
+            }
 
-        // 3. Parse Hashes
-        // InRelease is UTF8 text signed.
-        var content = System.Text.Encoding.UTF8.GetString(releaseBytes);
-        _trustedHashes = DebianPackageParser.ParseInRelease(content);
-        _isVerified = true;
+            // 2. Verify Signature
+            var newContentHash = BitConverter.ToString(SHA256.HashData(releaseBytes)).Replace("-", "").ToLowerInvariant();
+
+            if (AllowInsecure)
+            {
+                VerificationLog = "Verification skipped: AllowInsecure is true.";
+            }
+            else if (string.IsNullOrWhiteSpace(SignedBy))
+            {
+                throw new InvalidOperationException(
+                    $"Mirror '{Suite}' requires a GPG key (SignedBy) because AllowInsecure is false. " +
+                    "Either set a keyring path or enable AllowInsecure.");
+            }
+            else
+            {
+                var (isValid, log) = await AptGpgVerifier.VerifyInReleaseAsync(releaseBytes, SignedBy);
+                VerificationLog = log;
+                if (!isValid)
+                {
+                    throw new Exception($"GPG Verification failed for {Suite} using key {SignedBy}");
+                }
+            }
+
+            // 3. Parse Hashes
+            // InRelease is UTF8 text signed.
+            var content = System.Text.Encoding.UTF8.GetString(releaseBytes);
+            _trustedHashes = DebianPackageParser.ParseInRelease(content);
+            ContentHash = newContentHash;
+            _isVerified = true;
+        }
+        finally
+        {
+            _verifyLock.Release();
+        }
     }
 
     public async Task<IEnumerable<string>> GetSupportedFilesAsync()
@@ -100,58 +130,128 @@ public class UpstreamAptSource
 
     /// <summary>
     /// Downloads a file that MUST exist in the trusted hash list.
+    /// Automatically retries transient network/timeout/5xx errors, and refreshes InRelease once
+    /// if a mirror updates metadata mid-fetch causing a transient hash mismatch.
     /// </summary>
-    public async Task<Stream> GetValidatedStreamAsync(string relativePath, Action<string, long>? progress = null)
+    public Task<Stream> GetValidatedStreamAsync(string relativePath, Action<string, long>? progress = null)
+        => GetValidatedStreamAsync(relativePath, progress, maxAttemptsOverride: null);
+
+    internal async Task<Stream> GetValidatedStreamAsync(string relativePath, Action<string, long>? progress, int? maxAttemptsOverride)
     {
         // Ensure verification
         if (!_isVerified) await EnsureVerifiedAsync(progress);
 
-        // relativePath is like "main/binary-amd64/Packages.gz"
-        // We check if it is in the trusted hashes
+        for (var hashAttempt = 0; hashAttempt < 2; hashAttempt++)
+        {
+            var expectedHash = ResolveExpectedHash(relativePath);
+            var url = $"{BaseUrl}dists/{Suite}/{relativePath}";
+            var data = (await DownloadBytesWithRetryAsync(url, progress, allowNotFound: false, maxAttemptsOverride))!;
+
+            if (expectedHash == null)
+            {
+                return new MemoryStream(data);
+            }
+
+            using var hasher = AptChecksum.FromDigest(expectedHash).CreateHasher();
+            var actualHashBytes = hasher.ComputeHash(data);
+            var actualHash = BitConverter.ToString(actualHashBytes).Replace("-", "").ToLowerInvariant();
+
+            if (string.Equals(actualHash, expectedHash, StringComparison.OrdinalIgnoreCase))
+            {
+                return new MemoryStream(data);
+            }
+
+            if (hashAttempt == 0)
+            {
+                var previousReleaseHash = ContentHash;
+                await EnsureVerifiedCoreAsync(forceRefresh: true, progress);
+                if (!string.Equals(ContentHash, previousReleaseHash, StringComparison.OrdinalIgnoreCase))
+                {
+                    // Mirror rotated InRelease while we were fetching the index; retry once with refreshed hashes.
+                    continue;
+                }
+            }
+
+            throw new Exception($"Hash mismatch for {url}.\nExpected: {expectedHash}\nActual:   {actualHash}");
+        }
+
+        throw new InvalidOperationException($"Unexpected validation loop exit for {relativePath}.");
+    }
+
+    private string? ResolveExpectedHash(string relativePath)
+    {
         if (_trustedHashes == null || !_trustedHashes.TryGetValue(relativePath, out var expectedHash))
         {
-            // If validation is required (SignedBy is set), we SHOULD expect a hash.
-            // If SignedBy is null, maybe we are looser?
             if (!string.IsNullOrWhiteSpace(SignedBy))
             {
                 throw new Exception($"File {relativePath} is not listed in InRelease checksums! Cannot trust it.");
             }
-            expectedHash = null;
+            return null;
         }
 
-        var url = $"{BaseUrl}dists/{Suite}/{relativePath}";
-        using var client = _httpClientFactory();
+        return expectedHash;
+    }
 
-        // Download
-        var response = await client.GetAsync(url, HttpCompletionOption.ResponseHeadersRead);
-        response.EnsureSuccessStatusCode();
-        var totalBytes = response.Content.Headers.ContentLength ?? 0;
-        progress?.Invoke(url, totalBytes);
-
-        if (expectedHash == null)
+    private async Task<byte[]?> DownloadBytesWithRetryAsync(
+        string url,
+        Action<string, long>? progress,
+        bool allowNotFound,
+        int? maxAttemptsOverride = null)
+    {
+        var attempts = Math.Max(1, maxAttemptsOverride ?? MaxAttempts);
+        for (var attempt = 1; attempt <= attempts; attempt++)
         {
-            var ms = new MemoryStream();
-            await response.Content.CopyToAsync(ms);
-            ms.Position = 0;
-            return ms;
+            try
+            {
+                using var client = _httpClientFactory();
+                using var response = await client.GetAsync(url, HttpCompletionOption.ResponseHeadersRead);
+                if (allowNotFound && response.StatusCode == HttpStatusCode.NotFound)
+                {
+                    return null;
+                }
+
+                response.EnsureSuccessStatusCode();
+                var totalBytes = response.Content.Headers.ContentLength ?? 0;
+                progress?.Invoke(url, totalBytes);
+                return await response.Content.ReadAsByteArrayAsync();
+            }
+            catch (Exception ex) when (attempt < attempts && IsTransientException(ex))
+            {
+                await DelayBeforeRetryAsync(attempt);
+            }
         }
 
-        // Validate Hash (Must read all bytes)
-        // For optimization, we can stream and hash, but that requires a CryptoStream wrapper that doesn't just calculate on write but on read.
-        // Or simpler: download to memory (if size reasonable) or temp file.
-        // Packages.gz can be 10MB+. Memory is fine for modern machines.
-        var data = await response.Content.ReadAsByteArrayAsync();
+        throw new InvalidOperationException($"Unexpected retry loop exit for {url}.");
+    }
 
-        using var hasher = AptChecksum.FromDigest(expectedHash).CreateHasher();
-        var actualHashBytes = hasher.ComputeHash(data);
-        var actualHash = BitConverter.ToString(actualHashBytes).Replace("-", "").ToLowerInvariant();
-
-        if (!string.Equals(actualHash, expectedHash, StringComparison.OrdinalIgnoreCase))
+    internal Task DelayBeforeRetryAsync(int attempt)
+    {
+        if (RetryBaseDelay <= TimeSpan.Zero)
         {
-            throw new Exception($"Hash mismatch for {url}.\nExpected: {expectedHash}\nActual:   {actualHash}");
+            return Task.CompletedTask;
         }
 
-        return new MemoryStream(data);
+        var factor = 1 << Math.Min(attempt - 1, 6);
+        var delay = TimeSpan.FromMilliseconds(RetryBaseDelay.TotalMilliseconds * factor);
+        return Task.Delay(delay);
+    }
+
+    internal static bool IsTransientException(Exception ex)
+    {
+        return ex switch
+        {
+            HttpRequestException httpEx => httpEx.StatusCode is null || IsTransientStatusCode(httpEx.StatusCode.Value),
+            TaskCanceledException => true,
+            IOException => true,
+            _ => false
+        };
+    }
+
+    internal static bool IsTransientStatusCode(HttpStatusCode statusCode)
+    {
+        return statusCode == HttpStatusCode.RequestTimeout
+            || statusCode == HttpStatusCode.TooManyRequests
+            || (int)statusCode >= 500;
     }
 
     [ExcludeFromCodeCoverage]
