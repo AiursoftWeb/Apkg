@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>مصدر المرآة</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>لا شيء</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>الإعداد بخط واحد (غير موقع):</value>
   </data>

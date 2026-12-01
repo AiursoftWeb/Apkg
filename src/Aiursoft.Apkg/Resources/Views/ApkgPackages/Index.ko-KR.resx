@@ -51,6 +51,9 @@
   <data name="Distro" xml:space="preserve">
     <value>디스트로</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>라이브</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>내 패키지 (APKG)</value>
   </data>
@@ -69,8 +72,17 @@
   <data name="Relist" xml:space="preserve">
     <value>다시 등록</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>서명 중</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>상태</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>대체됨</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>동기화 중</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>이 작업은 패키지 패밀리 전체를 영구적으로 삭제합니다</value>
@@ -80,6 +92,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>제출 취소</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>상장폐지됨</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>공개 해제 중</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>미게재</value>

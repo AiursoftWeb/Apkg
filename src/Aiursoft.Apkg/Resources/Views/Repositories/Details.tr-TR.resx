@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Ayna Kaynağı</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Yok</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Tek Satır Kurulum (İmzasız):</value>
   </data>

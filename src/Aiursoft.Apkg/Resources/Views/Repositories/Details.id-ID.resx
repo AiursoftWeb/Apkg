@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Sumber Cermin</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Tidak ada</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Satu Baris Penyiapan (Tidak Ditandatangani):</value>
   </data>

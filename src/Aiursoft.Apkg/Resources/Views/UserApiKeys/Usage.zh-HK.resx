@@ -201,5 +201,11 @@
   <data name="required" xml:space="preserve">
     <value>必填</value>
   </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} 次呼叫</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} 個發布</value>
+  </data>
 
 </root>

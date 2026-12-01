@@ -201,5 +201,11 @@
   <data name="required" xml:space="preserve">
     <value>необхідний</value>
   </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} викликів</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} публікацій</value>
+  </data>
 
 </root>

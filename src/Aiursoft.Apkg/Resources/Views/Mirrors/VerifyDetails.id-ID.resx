@@ -60,6 +60,9 @@
   <data name="No verification log available. Has the sync job run yet?" xml:space="preserve">
     <value>Tidak ada log verifikasi yang tersedia. Apakah pekerjaan sinkronisasi sudah dijalankan?</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Tidak Ada</value>
+  </data>
   <data name="Passed" xml:space="preserve">
     <value>Lulus</value>
   </data>

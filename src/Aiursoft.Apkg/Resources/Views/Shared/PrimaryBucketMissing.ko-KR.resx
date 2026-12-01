@@ -39,6 +39,9 @@
   <data name="Repository not ready" xml:space="preserve">
     <value>저장소가 준비되지 않았습니다</value>
   </data>
+  <data name="The primary bucket for {0} has not been created yet." xml:space="preserve">
+    <value>{0}의 기본 버킷이 아직 생성되지 않았습니다.</value>
+  </data>
   <data name="What does this mean?" xml:space="preserve">
     <value>이게 무엇을 의미합니까?</value>
   </data>

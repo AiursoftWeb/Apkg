@@ -57,6 +57,9 @@
   <data name="Generated packages will be disabled." xml:space="preserve">
     <value>Generated packages will be disabled.</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>Live</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>My Packages (APKG)</value>
   </data>
@@ -75,8 +78,17 @@
   <data name="Relist" xml:space="preserve">
     <value>Relist</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>Signing</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>Superseded</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>Syncing</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>This will permanently delete the entire package family</value>
@@ -86,6 +98,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>Unlist</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Unlisted</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>Unlisting</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>Unpublished</value>

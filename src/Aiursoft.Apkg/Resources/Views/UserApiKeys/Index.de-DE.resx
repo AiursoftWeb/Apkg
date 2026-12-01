@@ -153,6 +153,9 @@
   <data name="Search name or package..." xml:space="preserve">
     <value>Name oder Paket suchen...</value>
   </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>Zeige {0}–{1} von {2}</value>
+  </data>
   <data name="Sort API keys" xml:space="preserve">
     <value>API-Schlüssel sortieren</value>
   </data>

@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>मिरर स्रोत</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>कोई नहीं</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>एक-पंक्ति सेटअप (अहस्ताक्षरित):</value>
   </data>

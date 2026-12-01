@@ -60,6 +60,9 @@
   <data name="No verification log available. Has the sync job run yet?" xml:space="preserve">
     <value>Doğrulama günlüğü bulunamadı. Eşitleme işi henüz çalıştı mı?</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Yok</value>
+  </data>
   <data name="Passed" xml:space="preserve">
     <value>Geçti</value>
   </data>

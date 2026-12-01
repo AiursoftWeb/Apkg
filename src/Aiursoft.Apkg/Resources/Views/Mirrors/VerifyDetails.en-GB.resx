@@ -60,6 +60,9 @@
   <data name="No verification log available. Has the sync job run yet?" xml:space="preserve">
     <value>No verification log available. Has the sync job run yet?</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>None</value>
+  </data>
   <data name="Passed" xml:space="preserve">
     <value>Passed</value>
   </data>

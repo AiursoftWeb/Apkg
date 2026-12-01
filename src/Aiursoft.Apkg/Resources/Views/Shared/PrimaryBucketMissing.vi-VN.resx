@@ -39,6 +39,9 @@
   <data name="Repository not ready" xml:space="preserve">
     <value>Kho lưu trữ chưa sẵn sàng</value>
   </data>
+  <data name="The primary bucket for {0} has not been created yet." xml:space="preserve">
+    <value>Thùng chứa chính cho {0} vẫn chưa được tạo.</value>
+  </data>
   <data name="What does this mean?" xml:space="preserve">
     <value>Điều này có nghĩa là gì?</value>
   </data>

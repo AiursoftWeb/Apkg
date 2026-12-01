@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Mirrorbron</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Geen</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Eén-regelsinstallatie (ongeverifieerd):</value>
   </data>

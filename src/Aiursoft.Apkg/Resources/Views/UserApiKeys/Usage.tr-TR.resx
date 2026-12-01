@@ -201,5 +201,11 @@
   <data name="required" xml:space="preserve">
     <value>gerekli</value>
   </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} çağrı</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} yayını</value>
+  </data>
 
 </root>

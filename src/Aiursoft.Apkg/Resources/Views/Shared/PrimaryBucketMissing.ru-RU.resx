@@ -39,6 +39,9 @@
   <data name="Repository not ready" xml:space="preserve">
     <value>Репозиторий не готов</value>
   </data>
+  <data name="The primary bucket for {0} has not been created yet." xml:space="preserve">
+    <value>Основное хранилище для {0} ещё не было создано.</value>
+  </data>
   <data name="What does this mean?" xml:space="preserve">
     <value>Что это означает?</value>
   </data>

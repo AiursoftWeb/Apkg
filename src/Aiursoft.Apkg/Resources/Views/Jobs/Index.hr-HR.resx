@@ -30,6 +30,9 @@
   <data name="Cancelled" xml:space="preserve">
     <value>Otkazano</value>
   </data>
+  <data name="Every {0}, first run in {1}" xml:space="preserve">
+    <value>Svaki {0}, prvo izvršenje za {1}</value>
+  </data>
   <data name="Failed" xml:space="preserve">
     <value>Neuspjelo</value>
   </data>

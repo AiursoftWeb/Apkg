@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Πηγή Καθρέφτη</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Κανένα</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Ρύθμιση μιας γραμμής (Μη υπογεγραμμένη):</value>
   </data>

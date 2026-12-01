@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Sursa de replicare</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Niciunul</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Configurare pe o singură linie (Nesemnată):</value>
   </data>

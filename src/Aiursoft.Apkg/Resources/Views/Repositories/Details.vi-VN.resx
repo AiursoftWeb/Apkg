@@ -90,6 +90,9 @@
   <data name="No certificate associated with this repository. Signing is disabled." xml:space="preserve">
     <value>Không có chứng chỉ nào liên kết với kho lưu trữ này. Việc ký đã bị vô hiệu hóa.</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Không có</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Thiết lập một dòng (Không ký số):</value>
   </data>

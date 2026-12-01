@@ -57,6 +57,9 @@
   <data name="Generated packages will be disabled." xml:space="preserve">
     <value>生成的包将被禁用。</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>已上线</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>我的软件包 (APKG)</value>
   </data>
@@ -75,8 +78,17 @@
   <data name="Relist" xml:space="preserve">
     <value>重新上架</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>正在签名</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>状态</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>已取代</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>同步中</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>此操作将永久删除整个包系列</value>
@@ -86,6 +98,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>取消列出</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>已下架</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>正在取消列表</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>未发布</value>

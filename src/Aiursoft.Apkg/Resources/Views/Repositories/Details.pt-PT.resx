@@ -90,6 +90,9 @@
   <data name="No certificate associated with this repository. Signing is disabled." xml:space="preserve">
     <value>Nenhum certificado associado a este repositório. A assinatura está desativada.</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Nenhum</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Configuração em uma linha (Sem assinatura):</value>
   </data>

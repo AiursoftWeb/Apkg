@@ -60,6 +60,9 @@
   <data name="No verification log available. Has the sync job run yet?" xml:space="preserve">
     <value>لا يوجد سجل تحقق. هل تم تشغيل مهمة المزامنة بعد؟</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>لا شيء</value>
+  </data>
   <data name="Passed" xml:space="preserve">
     <value>نجح</value>
   </data>

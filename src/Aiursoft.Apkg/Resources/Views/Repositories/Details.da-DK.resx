@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Spejl-kilde</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Ingen</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Én-linjes opsætning (usigneret):</value>
   </data>

@@ -51,6 +51,9 @@
   <data name="Distro" xml:space="preserve">
     <value>Phiên bản</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>Đang hoạt động</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>Gói của tôi (APKG)</value>
   </data>
@@ -69,8 +72,17 @@
   <data name="Relist" xml:space="preserve">
     <value>Đăng lại</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>Đang ký</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Trạng thái</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>Đã bị thay thế</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>Đang đồng bộ</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>Hành động này sẽ xóa vĩnh viễn toàn bộ họ gói.</value>
@@ -80,6 +92,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>Bỏ đăng</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Đã bỏ niêm yết</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>Đang bỏ danh sách</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>Chưa công bố</value>

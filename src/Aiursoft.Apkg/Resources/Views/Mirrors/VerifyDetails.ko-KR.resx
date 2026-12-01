@@ -60,6 +60,9 @@
   <data name="No verification log available. Has the sync job run yet?" xml:space="preserve">
     <value>확인 로그가 없습니다. 동기화 작업이 아직 실행되지 않았나요?</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>없음</value>
+  </data>
   <data name="Passed" xml:space="preserve">
     <value>성공</value>
   </data>

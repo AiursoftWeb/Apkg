@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Джерело дзеркала</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Немає</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Однорядкова установка (без підпису):</value>
   </data>

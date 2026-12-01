@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Sorgente mirror</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Nessuno</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Configurazione in una riga (non firmata):</value>
   </data>

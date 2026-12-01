@@ -51,6 +51,9 @@
   <data name="Distro" xml:space="preserve">
     <value>Κατανομή</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>Ενεργό</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>Τα Πακέτα μου (APKG)</value>
   </data>
@@ -69,8 +72,17 @@
   <data name="Relist" xml:space="preserve">
     <value>Επαναποστολή</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>Υπογραφή</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Κατάσταση</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>Αντικαταστάθηκε</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>Συγχρονισμός</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>Αυτό θα διαγράψει οριστικά όλη την οικογένεια πακέτων</value>
@@ -80,6 +92,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>Αφαιρέστε από τη λίστα</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Εκτός καταλόγου</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>Αφαίρεση από τη λίστα</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>Μη δημοσιευμένο</value>

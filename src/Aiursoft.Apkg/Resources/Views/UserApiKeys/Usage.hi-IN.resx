@@ -201,5 +201,11 @@
   <data name="required" xml:space="preserve">
     <value>आवश्यक</value>
   </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} कॉल</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} प्रकाशित</value>
+  </data>
 
 </root>

@@ -60,6 +60,9 @@
   <data name="No verification log available. Has the sync job run yet?" xml:space="preserve">
     <value>検証ログがありません。同期ジョブは実行されましたか？</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>なし</value>
+  </data>
   <data name="Passed" xml:space="preserve">
     <value>合格</value>
   </data>

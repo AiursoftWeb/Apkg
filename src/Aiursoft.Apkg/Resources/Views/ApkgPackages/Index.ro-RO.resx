@@ -51,6 +51,9 @@
   <data name="Distro" xml:space="preserve">
     <value>Distribuție</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>Activ</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>Pachetele mele (APKG)</value>
   </data>
@@ -69,8 +72,17 @@
   <data name="Relist" xml:space="preserve">
     <value>Reluare listare</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>Semnare</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Stare</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>Înlocuit</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>Sincronizare</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>Această acțiune va șterge definitiv întreaga familie de pachete</value>
@@ -80,6 +92,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>Dezarhivează</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Nelistat</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>Delistare</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>Nepublicat</value>

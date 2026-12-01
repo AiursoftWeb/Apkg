@@ -51,6 +51,9 @@
   <data name="Distro" xml:space="preserve">
     <value>Дистрибутив</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>Активний</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>Мої пакети (APKG)</value>
   </data>
@@ -69,8 +72,17 @@
   <data name="Relist" xml:space="preserve">
     <value>Повторно опублікувати</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>Підписання</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Стан</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>Замінений</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>Синхронізація</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>Це призведе до остаточного видалення всієї родини пакетів</value>
@@ -80,6 +92,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>Приховати</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Не перелічено</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>Зняття з переліку</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>Неопубліковані</value>
