@@ -60,6 +60,9 @@
   <data name="No verification log available. Has the sync job run yet?" xml:space="preserve">
     <value>Nu există jurnal de verificare. S-a executat deja job-ul de sincronizare?</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Niciunul</value>
+  </data>
   <data name="Passed" xml:space="preserve">
     <value>Trecut</value>
   </data>

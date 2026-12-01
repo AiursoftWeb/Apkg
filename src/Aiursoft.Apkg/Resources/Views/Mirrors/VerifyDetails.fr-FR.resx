@@ -60,6 +60,9 @@
   <data name="No verification log available. Has the sync job run yet?" xml:space="preserve">
     <value>Aucun journal de vérification disponible. La tâche de synchronisation a-t-elle déjà été exécutée ?</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Aucune</value>
+  </data>
   <data name="Passed" xml:space="preserve">
     <value>Réussi</value>
   </data>

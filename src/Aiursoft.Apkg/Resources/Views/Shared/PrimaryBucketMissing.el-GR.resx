@@ -39,6 +39,9 @@
   <data name="Repository not ready" xml:space="preserve">
     <value>Το αποθετήριο δεν είναι έτοιμο</value>
   </data>
+  <data name="The primary bucket for {0} has not been created yet." xml:space="preserve">
+    <value>Το κύριο bucket για {0} δεν έχει δημιουργηθεί ακόμα.</value>
+  </data>
   <data name="What does this mean?" xml:space="preserve">
     <value>Τι σημαίνει αυτό;</value>
   </data>

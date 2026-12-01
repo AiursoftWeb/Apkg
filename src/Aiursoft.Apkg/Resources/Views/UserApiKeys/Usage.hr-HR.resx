@@ -117,5 +117,11 @@
   <data name="Your New API Key" xml:space="preserve">
     <value>Vaš novi API ključ</value>
   </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} poziva</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} objava</value>
+  </data>
 
 </root>

@@ -51,6 +51,9 @@
   <data name="Distro" xml:space="preserve">
     <value>वितरण</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>लाइव</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>मेरे पैकेज (APKG)</value>
   </data>
@@ -69,8 +72,17 @@
   <data name="Relist" xml:space="preserve">
     <value>पुनः सूचीबद्ध करें</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>साइन करने की प्रक्रिया</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>स्थिति</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>बदल दिया गया</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>सिंक हो रहा है</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>इससे संपूर्ण पैकेज फ़ैमिली स्थायी रूप से हटा दी जाएगी।</value>
@@ -80,6 +92,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>अनलिस्ट करें</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>अनलिस्टेड</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>अनलिस्टिंग</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>प्रकाशित नहीं</value>

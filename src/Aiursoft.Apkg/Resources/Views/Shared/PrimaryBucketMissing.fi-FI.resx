@@ -39,6 +39,9 @@
   <data name="Repository not ready" xml:space="preserve">
     <value>Varasto ei ole valmis</value>
   </data>
+  <data name="The primary bucket for {0} has not been created yet." xml:space="preserve">
+    <value>{0}:n ensisijainen säilö ei ole vielä luotu.</value>
+  </data>
   <data name="What does this mean?" xml:space="preserve">
     <value>Mitä tämä tarkoittaa?</value>
   </data>

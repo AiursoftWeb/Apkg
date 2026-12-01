@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Origem do Espelho</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Nenhum</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Configuração em uma linha (sem assinatura):</value>
   </data>

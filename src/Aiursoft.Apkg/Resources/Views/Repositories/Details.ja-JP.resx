@@ -90,6 +90,9 @@
   <data name="No certificate associated with this repository. Signing is disabled." xml:space="preserve">
     <value>このリポジトリには証明書が関連付けられていません。署名は無効です。</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>なし</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>1行セットアップ（署名なし）:</value>
   </data>

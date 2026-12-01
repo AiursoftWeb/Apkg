@@ -51,6 +51,9 @@
   <data name="Distro" xml:space="preserve">
     <value>التوزيع</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>نشط</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>حزمي (APKG)</value>
   </data>
@@ -69,8 +72,17 @@
   <data name="Relist" xml:space="preserve">
     <value>إعادة إدراج</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>التوقيع</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>الحالة</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>محلولة</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>جارٍ المزامنة</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>سيؤدي هذا إلى حذف مجموعة الحزم بالكامل بشكل دائم</value>
@@ -80,6 +92,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>إلغاء النشر</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>غير مدرج</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>جارٍ إلغاء الإدراج</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>غير منشور</value>

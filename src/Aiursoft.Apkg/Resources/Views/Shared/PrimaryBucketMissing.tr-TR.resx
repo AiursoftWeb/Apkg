@@ -39,6 +39,9 @@
   <data name="Repository not ready" xml:space="preserve">
     <value>Depo hazır değil</value>
   </data>
+  <data name="The primary bucket for {0} has not been created yet." xml:space="preserve">
+    <value>{0} için birincil kova henüz oluşturulmadı.</value>
+  </data>
   <data name="What does this mean?" xml:space="preserve">
     <value>Bu ne anlama geliyor?</value>
   </data>

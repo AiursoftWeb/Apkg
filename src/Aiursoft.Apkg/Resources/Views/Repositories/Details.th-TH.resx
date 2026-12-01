@@ -90,6 +90,9 @@
   <data name="No certificate associated with this repository. Signing is disabled." xml:space="preserve">
     <value>ไม่มีใบรับรองที่เกี่ยวข้องกับที่เก็บข้อมูลนี้ การลงนามถูกปิดใช้งาน</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>ไม่มี</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>การติดตั้งแบบบรรทัดเดียว (ไม่มีลายเซ็น):</value>
   </data>

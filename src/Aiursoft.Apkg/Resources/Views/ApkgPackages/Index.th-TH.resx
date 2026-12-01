@@ -51,6 +51,9 @@
   <data name="Distro" xml:space="preserve">
     <value>ดิสโทร</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>ใช้งานแล้ว</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>แพ็กเกจของฉัน (APKG)</value>
   </data>
@@ -69,8 +72,17 @@
   <data name="Relist" xml:space="preserve">
     <value>นำกลับมาแสดงอีกครั้ง</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>กำลังลงนาม</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>สถานะ</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>ถูกแทนที่</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>กำลังซิงค์</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>การดำเนินการนี้จะลบครอบครัวแพ็กเกจทั้งหมดอย่างถาวร</value>
@@ -80,6 +92,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>ยกเลิกการจัดรายการ</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>ไม่แสดงรายการ</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>กำลังถอดรายการ</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>ไม่เผยแพร่</value>

@@ -201,5 +201,11 @@
   <data name="required" xml:space="preserve">
     <value>obligatorio</value>
   </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} llamadas</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} publicaciones</value>
+  </data>
 
 </root>

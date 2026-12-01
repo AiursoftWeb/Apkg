@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Źródło lustrzane</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Brak</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Konfiguracja w jednym wierszu (bez podpisu):</value>
   </data>

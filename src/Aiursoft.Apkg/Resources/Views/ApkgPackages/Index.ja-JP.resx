@@ -51,6 +51,9 @@
   <data name="Distro" xml:space="preserve">
     <value>ディストロ</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>公開中</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>マイパッケージ (APKG)</value>
   </data>
@@ -69,8 +72,17 @@
   <data name="Relist" xml:space="preserve">
     <value>再公開</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>署名中</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>ステータス</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>置き換え済み</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>同期中</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>これにより、パッケージファミリー全体が完全に削除されます。</value>
@@ -80,6 +92,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>リストから削除</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>非公開</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>非公開処理中</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>未公開</value>

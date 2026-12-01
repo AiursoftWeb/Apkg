@@ -201,5 +201,11 @@
   <data name="required" xml:space="preserve">
     <value>مطلوب</value>
   </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} استدعاءات</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} منشورات</value>
+  </data>
 
 </root>

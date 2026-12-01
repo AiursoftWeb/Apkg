@@ -201,5 +201,11 @@
   <data name="required" xml:space="preserve">
     <value>必需</value>
   </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0} 次调用</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0} 次发布</value>
+  </data>
 
 </root>

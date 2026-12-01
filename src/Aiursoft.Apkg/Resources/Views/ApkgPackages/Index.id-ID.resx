@@ -51,6 +51,9 @@
   <data name="Distro" xml:space="preserve">
     <value>Distro</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>Paket Saya (APKG)</value>
   </data>
@@ -69,8 +72,17 @@
   <data name="Relist" xml:space="preserve">
     <value>Daftar Ulang</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>Penandatanganan</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>Digantikan</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>Sinkronisasi</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>Ini akan menghapus seluruh keluarga paket secara permanen</value>
@@ -80,6 +92,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>Nonaktifkan Daftar</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Tidak Terdaftar</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>Sedang Dilepas</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>Tidak Dipublikasikan</value>

@@ -51,6 +51,9 @@
   <data name="Distro" xml:space="preserve">
     <value>Dystrybucja</value>
   </data>
+  <data name="Live" xml:space="preserve">
+    <value>Aktywna</value>
+  </data>
   <data name="My Packages (APKG)" xml:space="preserve">
     <value>Moje pakiety (APKG)</value>
   </data>
@@ -69,8 +72,17 @@
   <data name="Relist" xml:space="preserve">
     <value>Przywróć do oferty</value>
   </data>
+  <data name="Signing" xml:space="preserve">
+    <value>Podpisywanie</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
+  </data>
+  <data name="Superseded" xml:space="preserve">
+    <value>Przestarzały</value>
+  </data>
+  <data name="Syncing" xml:space="preserve">
+    <value>Synchronizowanie</value>
   </data>
   <data name="This will permanently delete the entire package family" xml:space="preserve">
     <value>Spowoduje to trwałe usunięcie całej rodziny pakietów</value>
@@ -80,6 +92,12 @@
   </data>
   <data name="Unlist" xml:space="preserve">
     <value>Usuń z listy</value>
+  </data>
+  <data name="Unlisted" xml:space="preserve">
+    <value>Nieskatalogowany</value>
+  </data>
+  <data name="Unlisting" xml:space="preserve">
+    <value>Odlistowanie</value>
   </data>
   <data name="Unpublished" xml:space="preserve">
     <value>Nieopublikowane</value>

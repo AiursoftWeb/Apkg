@@ -87,6 +87,9 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Peililähde</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Ei mitään</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Yhden rivin asennus (allekirjoittamaton):</value>
   </data>

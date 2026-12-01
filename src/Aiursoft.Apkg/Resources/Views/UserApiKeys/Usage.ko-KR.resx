@@ -201,5 +201,11 @@
   <data name="required" xml:space="preserve">
     <value>필수</value>
   </data>
+  <data name="{0} calls" xml:space="preserve">
+    <value>{0}회 호출</value>
+  </data>
+  <data name="{0} publications" xml:space="preserve">
+    <value>{0}개 게시됨</value>
+  </data>
 
 </root>

@@ -153,6 +153,9 @@
   <data name="Search name or package..." xml:space="preserve">
     <value>Αναζήτηση ονόματος ή πακέτου...</value>
   </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>Εμφάνιση {0}-{1} από {2}</value>
+  </data>
   <data name="Sort API keys" xml:space="preserve">
     <value>Ταξινόμηση κλειδιών API</value>
   </data>

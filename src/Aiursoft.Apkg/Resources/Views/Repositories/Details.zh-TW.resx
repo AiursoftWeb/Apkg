@@ -90,6 +90,9 @@
   <data name="No certificate associated with this repository. Signing is disabled." xml:space="preserve">
     <value>此儲存庫未關聯憑證。已停用簽章。</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>無</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>一行式設定（未簽署）：</value>
   </data>

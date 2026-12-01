@@ -90,6 +90,9 @@
   <data name="No certificate associated with this repository. Signing is disabled." xml:space="preserve">
     <value>이 저장소에는 인증서가 연결되어 있지 않습니다. 서명이 비활성화되었습니다.</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>없음</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>일괄 설정 (서명 없음):</value>
   </data>

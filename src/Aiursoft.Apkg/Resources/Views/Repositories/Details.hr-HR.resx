@@ -54,11 +54,17 @@
   <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
     <value>Kopiranje nije uspjelo. Ručno kopirajte odabranu naredbu.</value>
   </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Onemogućeno</value>
+  </data>
   <data name="Distro" xml:space="preserve">
     <value>Distro</value>
   </data>
   <data name="Don&apos;t have &lt;code&gt;apkg&lt;/code&gt;?" xml:space="preserve">
     <value>Nemate &lt;code&gt;apkg&lt;/code&gt;?</value>
+  </data>
+  <data name="Enabled" xml:space="preserve">
+    <value>Omogućeno</value>
   </data>
   <data name="GPG Signing" xml:space="preserve">
     <value>GPG potpisivanje</value>
@@ -78,11 +84,17 @@
   <data name="Mirror Source" xml:space="preserve">
     <value>Izvor zrcala</value>
   </data>
+  <data name="None" xml:space="preserve">
+    <value>Nijedan</value>
+  </data>
   <data name="One-line Setup (Unsigned):" xml:space="preserve">
     <value>Postavljanje u jednom retku (nepotpisano):</value>
   </data>
   <data name="One-line Setup:" xml:space="preserve">
     <value>Postavljanje u jednom retku:</value>
+  </data>
+  <data name="Open to all" xml:space="preserve">
+    <value>Otvoreno za sve</value>
   </data>
   <data name="Packages" xml:space="preserve">
     <value>Paketi</value>
@@ -92,6 +104,9 @@
   </data>
   <data name="Repository Details" xml:space="preserve">
     <value>Detalji repozitorija</value>
+  </data>
+  <data name="Restricted" xml:space="preserve">
+    <value>Ograničeno</value>
   </data>
   <data name="Run the &lt;code&gt;sudo apkg add-source&lt;/code&gt; command on the right to configure this repo, then use &lt;code&gt;sudo apt install&lt;/code&gt; as usual." xml:space="preserve">
     <value>Pokrenite &lt;code&gt;sudo apkg add-source&lt;/code&gt; naredbu na desnoj strani za konfiguriranje ovog repozitorija, a zatim koristite &lt;code&gt;sudo apt install&lt;/code&gt; kao i obično.</value>
