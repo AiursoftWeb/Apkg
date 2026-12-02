@@ -91,13 +91,13 @@
                 @{
                     var relations = new[]
                     {
-                        ("Depends",   pkg.Depends,   "badge-subtle-primary"),
-                        ("Recommends",pkg.Recommends, "badge-subtle-info"),
-                        ("Suggests",  pkg.Suggests,  "badge-subtle-secondary"),
-                        ("Conflicts", pkg.Conflicts, "badge-subtle-danger"),
-                        ("Breaks",    pkg.Breaks,    "badge-subtle-danger"),
-                        ("Replaces",  pkg.Replaces,  "badge-subtle-warning"),
-                        ("Provides",  pkg.Provides,  "badge-subtle-success"),
+                        (Localizer["Depends"].Value,    pkg.Depends,    "badge-subtle-primary"),
+                        (Localizer["Recommends"].Value, pkg.Recommends, "badge-subtle-info"),
+                        (Localizer["Suggests"].Value,   pkg.Suggests,   "badge-subtle-secondary"),
+                        (Localizer["Conflicts"].Value,  pkg.Conflicts,  "badge-subtle-danger"),
+                        (Localizer["Breaks"].Value,     pkg.Breaks,     "badge-subtle-danger"),
+                        (Localizer["Replaces"].Value,   pkg.Replaces,   "badge-subtle-warning"),
+                        (Localizer["Provides"].Value,   pkg.Provides,   "badge-subtle-success"),
                     };
                     bool anyRelation = false;
                 }
@@ -106,7 +106,7 @@
                     if (!string.IsNullOrWhiteSpace(value))
                     {
                         anyRelation = true;
-                        <h6 class="mt-2 mb-1">@Localizer[label]</h6>
+                        <h6 class="mt-2 mb-1">@label</h6>
                         <div class="d-flex flex-wrap gap-1 mb-2">
                             @foreach (var alts in SplitDepEntries(value))
                             {
