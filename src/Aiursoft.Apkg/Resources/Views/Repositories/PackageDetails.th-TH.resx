@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>ย้อนกลับ</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>ขัดแย้ง</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>รายงานข้อบกพร่อง</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>ส่วนประกอบ</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>ขัดแย้ง</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>ขึ้นอยู่กับ</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>คำอธิบาย</value>
@@ -108,8 +117,17 @@
   <data name="Priority" xml:space="preserve">
     <value>ลำดับความสำคัญ</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>ให้</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>แนะนำ</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>ความสัมพันธ์</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>แทนที่</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>การพึ่งพาอาศัยแบบย้อนกลับ</value>
@@ -143,6 +161,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>สถานะที่จัดเก็บ</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>แนะนำ</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>URL ต้นทาง</value>

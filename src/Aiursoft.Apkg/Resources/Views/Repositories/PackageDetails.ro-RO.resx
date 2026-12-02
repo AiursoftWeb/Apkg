@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>Înapoi</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>Întreruperi</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>Bug-uri</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>Component</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>Conflicte</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>Dependențe</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Descriere</value>
@@ -108,8 +117,17 @@
   <data name="Priority" xml:space="preserve">
     <value>Prioritate</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>Furnizează</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>Recomandări</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>Relații</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>Înlocuiește</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>Dependențe inverse</value>
@@ -143,6 +161,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>Starea stocării</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>Sugere</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>URL sursă</value>

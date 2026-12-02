@@ -27,13 +27,22 @@
   <data name="Back" xml:space="preserve">
     <value>Zurück</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>Störungen</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>Fehler</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>Komponente</value>
   </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>Konflikte</value>
+  </data>
   <data name="Dependencies" xml:space="preserve">
+    <value>Abhängigkeiten</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
     <value>Abhängigkeiten</value>
   </data>
   <data name="Description" xml:space="preserve">
@@ -99,8 +108,17 @@
   <data name="Priority" xml:space="preserve">
     <value>Priorität</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>Bereitstellt</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>Empfohlen</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>Beziehungen</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>Ersetzt</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>Umgekehrte Abhängigkeiten</value>
@@ -119,6 +137,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>Speicherstatus</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>Empfiehlt</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>Upstream-URL</value>

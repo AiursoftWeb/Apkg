@@ -231,6 +231,12 @@
   <data name="and run" xml:space="preserve">
     <value>して実行</value>
   </data>
+  <data name="result for" xml:space="preserve">
+    <value>「」の検索結果</value>
+  </data>
+  <data name="results for" xml:space="preserve">
+    <value>の検索結果</value>
+  </data>
   <data name="to get started." xml:space="preserve">
     <value>始めましょう。</value>
   </data>

@@ -231,6 +231,12 @@
   <data name="and run" xml:space="preserve">
     <value>et exécuter</value>
   </data>
+  <data name="result for" xml:space="preserve">
+    <value>résultat pour</value>
+  </data>
+  <data name="results for" xml:space="preserve">
+    <value>résultats pour</value>
+  </data>
   <data name="to get started." xml:space="preserve">
     <value>pour commencer.</value>
   </data>

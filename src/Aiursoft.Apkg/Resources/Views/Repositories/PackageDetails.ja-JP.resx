@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>戻る</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>壊す</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>バグ</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>コンポーネント</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>競合</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>依存関係</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>説明</value>
@@ -108,8 +117,17 @@
   <data name="Priority" xml:space="preserve">
     <value>優先度</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>提供</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>推奨</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>関係</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>置き換え</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>逆依存関係</value>
@@ -143,6 +161,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>ストレージ状態</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>推奨</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>アップストリーム URL</value>

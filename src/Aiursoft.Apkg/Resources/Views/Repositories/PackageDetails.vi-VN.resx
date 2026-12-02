@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>Quay lại</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>Phá vỡ</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>Lỗi</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>Thành phần</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>Xung đột</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>Phụ thuộc</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Mô tả</value>
@@ -108,8 +117,17 @@
   <data name="Priority" xml:space="preserve">
     <value>Ưu tiên</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>Cung cấp</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>Khuyến nghị</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>Mối quan hệ</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>Thay thế</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>Phụ thuộc ngược</value>
@@ -143,6 +161,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>Trạng thái Lưu trữ</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>Gợi ý</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>URL gốc</value>

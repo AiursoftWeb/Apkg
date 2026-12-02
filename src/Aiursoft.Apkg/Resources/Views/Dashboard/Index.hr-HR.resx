@@ -78,6 +78,12 @@
   <data name="and run" xml:space="preserve">
     <value>i pokrenite</value>
   </data>
+  <data name="result for" xml:space="preserve">
+    <value>rezultat za</value>
+  </data>
+  <data name="results for" xml:space="preserve">
+    <value>rezultata za</value>
+  </data>
   <data name="to get started." xml:space="preserve">
     <value>za početak.</value>
   </data>
