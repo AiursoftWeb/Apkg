@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>Natrag</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>Lomi</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>Greške</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>Komponenta</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>Konflikti</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>Ovisi o</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Opis</value>
@@ -93,8 +102,17 @@
   <data name="Priority" xml:space="preserve">
     <value>Prioritet</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>Osigurava</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>Preporučuje</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>Odnosi</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>Zamjenjuje</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>Ovrsne ovisnosti</value>
@@ -110,6 +128,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>Stanje pohrane</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>Predlaže</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>Gornji URL</value>

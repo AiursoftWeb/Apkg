@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>Geri</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>Bozar</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>Hatalar</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>Bileşen</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>Çakışmalar</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>Bağımlılıklar</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Açıklama</value>
@@ -108,8 +117,17 @@
   <data name="Priority" xml:space="preserve">
     <value>Öncelik</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>Sağlar</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>Önerir</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>İlişkiler</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>Yerine Geçer</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>Ters Bağımlılıklar</value>
@@ -143,6 +161,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>Depolama Durumu</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>Önerir</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>Üst URL</value>

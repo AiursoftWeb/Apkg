@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>Kembali</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>Menghancurkan</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>Laporan Bug</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>Komponen</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>Konflik</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>Dependensi</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Deskripsi</value>
@@ -93,8 +102,17 @@
   <data name="Priority" xml:space="preserve">
     <value>Prioritas</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>Menyediakan</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>Direkomendasikan</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>Relasi</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>Menggantikan</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>Depensi Balik</value>
@@ -110,6 +128,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>Status Penyimpanan</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>Menyarankan</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>URL Hulu</value>

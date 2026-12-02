@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>رجوع</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>يكسر</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>الأخطاء</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>المكون</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>التعارضات</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>يعتمد على</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>الوصف</value>
@@ -93,8 +102,17 @@
   <data name="Priority" xml:space="preserve">
     <value>الأولوية</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>يوفر</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>يوصى به</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>العلاقات</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>يستبدل</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>التبعيات العكسية</value>
@@ -110,6 +128,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>حالة التخزين</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>يُقترح</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>رابط المصدر</value>

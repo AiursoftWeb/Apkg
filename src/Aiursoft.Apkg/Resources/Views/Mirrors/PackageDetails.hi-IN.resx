@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>वापस</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>तोड़ता है</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>बग</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>घटक</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>विरोधाभास</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>निर्भरताएँ</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>विवरण</value>
@@ -93,8 +102,17 @@
   <data name="Priority" xml:space="preserve">
     <value>प्राथमिकता</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>प्रदान करता है</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>अनुशंसित</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>संबंध</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>प्रतिस्थापित करता है</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>व्युत्क्रम निर्भरताएं</value>
@@ -110,6 +128,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>स्टोरेज स्थिति</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>सुझाव</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>अपस्ट्रीम URL</value>

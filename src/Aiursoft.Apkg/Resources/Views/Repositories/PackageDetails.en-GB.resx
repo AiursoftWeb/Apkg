@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>Back</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>Breaks</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>Bugs</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>Component</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>Conflicts</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>Depends</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Description</value>
@@ -108,8 +117,17 @@
   <data name="Priority" xml:space="preserve">
     <value>Priority</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>Provides</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>Recommends</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>Relations</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>Replaces</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>Reverse Dependencies</value>
@@ -143,6 +161,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>Storage State</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>Suggests</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>Upstream URL</value>

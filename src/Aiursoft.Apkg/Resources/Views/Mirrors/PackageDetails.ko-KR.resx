@@ -27,14 +27,23 @@
   <data name="Back" xml:space="preserve">
     <value>뒤로</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>파괴</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>버그</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>구성 요소</value>
   </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>충돌</value>
+  </data>
   <data name="Dependencies" xml:space="preserve">
     <value>의존성</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>의존</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>설명</value>
@@ -99,8 +108,17 @@
   <data name="Priority" xml:space="preserve">
     <value>우선순위</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>제공</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>권장</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>연관성</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>대체</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>역방향 의존성</value>
@@ -119,6 +137,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>저장소 상태</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>권장</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>원본 URL</value>

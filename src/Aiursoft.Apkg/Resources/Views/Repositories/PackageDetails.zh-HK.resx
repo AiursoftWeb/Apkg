@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>返回</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>衝突</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>錯誤報告</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>組件</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>衝突</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>依賴</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>描述</value>
@@ -108,8 +117,17 @@
   <data name="Priority" xml:space="preserve">
     <value>優先級</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>提供</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>建議</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>關係</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>取代</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>反向依賴</value>
@@ -143,6 +161,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>儲存狀態</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>建議</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>上游網址</value>

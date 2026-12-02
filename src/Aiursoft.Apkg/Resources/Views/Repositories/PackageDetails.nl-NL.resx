@@ -27,11 +27,20 @@
   <data name="Back" xml:space="preserve">
     <value>Terug</value>
   </data>
+  <data name="Breaks" xml:space="preserve">
+    <value>Verbrekingen</value>
+  </data>
   <data name="Bugs" xml:space="preserve">
     <value>Fouten</value>
   </data>
   <data name="Component" xml:space="preserve">
     <value>Component</value>
+  </data>
+  <data name="Conflicts" xml:space="preserve">
+    <value>Conflicten</value>
+  </data>
+  <data name="Depends" xml:space="preserve">
+    <value>Hangt af van</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Beschrijving</value>
@@ -108,8 +117,17 @@
   <data name="Priority" xml:space="preserve">
     <value>Prioriteit</value>
   </data>
+  <data name="Provides" xml:space="preserve">
+    <value>Biedt</value>
+  </data>
+  <data name="Recommends" xml:space="preserve">
+    <value>Aanbevelingen</value>
+  </data>
   <data name="Relations" xml:space="preserve">
     <value>Relaties</value>
+  </data>
+  <data name="Replaces" xml:space="preserve">
+    <value>Vervangt</value>
   </data>
   <data name="Reverse Dependencies" xml:space="preserve">
     <value>Afhankelijke pakketten</value>
@@ -143,6 +161,9 @@
   </data>
   <data name="Storage State" xml:space="preserve">
     <value>Opslagstatus</value>
+  </data>
+  <data name="Suggests" xml:space="preserve">
+    <value>Suggereert</value>
   </data>
   <data name="Upstream URL" xml:space="preserve">
     <value>URL van upstream</value>
