@@ -26,7 +26,7 @@
 ```json
 // SQLite（默认，本地开发）:
 "DbType": "Sqlite",
-"DefaultConnection": "DataSource=app.db;Cache=Shared"
+"DefaultConnection": "DataSource=app.db"
 
 // MySQL（生产）:
 "DbType": "MySql",
