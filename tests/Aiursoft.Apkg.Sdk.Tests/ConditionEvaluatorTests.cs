@@ -274,4 +274,92 @@ public class ConditionEvaluatorTests
         var ctx = ConditionEvaluator.BuildContext("anduinos", "noble-addon", "all");
         Assert.IsFalse(_evaluator.Evaluate("'$(Suite)' == 'resolute-addon'", ctx));
     }
+
+    // ── Multi-clause chained and/or, precedence, and parentheses ──────────
+
+    [TestMethod]
+    public void Evaluate_ChainedOr_ThreeClauses_MatchesAnyClause()
+    {
+        const string condition =
+            "'$(Suite)' == 'noble-addon' Or '$(Suite)' == 'resolute-addon' Or '$(Suite)' == 'stonking-addon'";
+
+        Assert.IsTrue(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "noble-addon", "all")));
+        Assert.IsTrue(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "resolute-addon", "all")));
+        Assert.IsTrue(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "stonking-addon", "all")));
+        Assert.IsFalse(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "future-addon", "all")));
+    }
+
+    [TestMethod]
+    public void Evaluate_ChainedAnd_ThreeClauses_ExcludesAllThreeSuites()
+    {
+        const string condition =
+            "'$(Suite)' != 'noble-addon' And '$(Suite)' != 'resolute-addon' And '$(Suite)' != 'stonking-addon'";
+
+        Assert.IsFalse(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "noble-addon", "all")));
+        Assert.IsFalse(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "resolute-addon", "all")));
+        Assert.IsFalse(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "stonking-addon", "all")));
+        Assert.IsTrue(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "future-addon", "all")));
+    }
+
+    [TestMethod]
+    public void Evaluate_MixedPrecedence_AndBindsTighterThanOr()
+    {
+        // Equivalent to: (Suite == noble-addon) || (Suite == resolute-addon && Arch == amd64)
+        const string condition =
+            "'$(Suite)' == 'noble-addon' or '$(Suite)' == 'resolute-addon' and '$(Arch)' == 'amd64'";
+
+        Assert.IsTrue(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "noble-addon", "arm64")));
+        Assert.IsFalse(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "resolute-addon", "arm64")));
+        Assert.IsTrue(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "resolute-addon", "amd64")));
+        Assert.IsFalse(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "stonking-addon", "amd64")));
+    }
+
+    [TestMethod]
+    public void Evaluate_Parentheses_OverrideOperatorPrecedence()
+    {
+        const string condition =
+            "('$(Suite)' == 'noble-addon' or '$(Suite)' == 'resolute-addon') and '$(Arch)' == 'amd64'";
+
+        Assert.IsFalse(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "noble-addon", "arm64")));
+        Assert.IsTrue(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "noble-addon", "amd64")));
+        Assert.IsTrue(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "resolute-addon", "amd64")));
+        Assert.IsFalse(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "stonking-addon", "amd64")));
+    }
+
+    [TestMethod]
+    public void Evaluate_AdjacentParenthesizedGroups_WorkCorrectly()
+    {
+        const string condition =
+            "('$(Suite)' == 'noble-addon' or '$(Suite)' == 'resolute-addon') and ('$(Arch)' == 'amd64' or '$(Arch)' == 'arm64')";
+
+        Assert.IsTrue(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "resolute-addon", "arm64")));
+        Assert.IsFalse(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "resolute-addon", "riscv64")));
+        Assert.IsFalse(_evaluator.Evaluate(condition, ConditionEvaluator.BuildContext("anduinos", "stonking-addon", "amd64")));
+    }
+
+    [TestMethod]
+    public void Evaluate_DoubleQuotedOperatorKeyword_IsNotSplit()
+    {
+        var ctx = ConditionEvaluator.BuildContext("ubuntu", "foo or bar", "amd64");
+        Assert.IsTrue(_evaluator.Evaluate("\"$(Suite)\" == \"foo or bar\" and \"$(Arch)\" == \"amd64\"", ctx));
+    }
+
+    [TestMethod]
+    public void Evaluate_UnbalancedParentheses_Throws()
+    {
+        var ctx = ConditionEvaluator.BuildContext("anduinos", "noble-addon", "amd64");
+        try
+        {
+            _evaluator.Evaluate("('$(Suite)' == 'noble-addon' or '$(Suite)' == 'resolute-addon'", ctx);
+            Assert.Fail("Expected InvalidOperationException was not thrown.");
+        }
+        catch (InvalidOperationException) { /* expected */ }
+
+        try
+        {
+            _evaluator.Evaluate("'$(Suite)' == 'noble-addon' or '$(Suite)' == 'resolute-addon')", ctx);
+            Assert.Fail("Expected InvalidOperationException was not thrown.");
+        }
+        catch (InvalidOperationException) { /* expected */ }
+    }
 }
