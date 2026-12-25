@@ -55,7 +55,7 @@
     <value>تفعيل توقيع GPG</value>
   </data>
   <data name="If linked to a mirror, this repository will serve packages from that upstream source." xml:space="preserve">
-    <value>إذا تم ربطه بمرآة، ستقوم مستودع هذا بتقديم الحزم من ذلك المصدر الخارجي.</value>
+    <value>إذا تم ربطه بمرآة، سيقوم هذا المستودع بتقديم الحزم من ذلك المصدر الخارجي.</value>
   </data>
   <data name="If linked, this repository&apos;s Packages index is seeded from the mirror during every Repository Sync. ApkgDebPackages for the same package name and architecture override the mirror version." xml:space="preserve">
     <value>في حال وجود ربط، يتم تهيئة فهرس Packages الخاص بهذا المستوداع من المرآة أثناء كل مزامنة المستوداع. تتجاوز حزم ApkgDebPackages ذات نفس اسم الحزمة والهندسة المعمارية (Architecture) نسخة المرآة.</value>
@@ -73,7 +73,7 @@
     <value>اسم مجموعة APT (مثل jammy، stable).</value>
   </data>
   <data name="The GPG key used to sign the Release files of this repository." xml:space="preserve">
-    <value>مفتاح GPG المستخدم لتوقيع ملفات الإصدار الخاصة بمستودع هذا.</value>
+    <value>مفتاح GPG المستخدم لتوقيع ملفات الإصدار الخاصة بهذا المستودع.</value>
   </data>
   <data name="The URL prefix for this repository (e.g. &apos;ubuntu&apos;)." xml:space="preserve">
     <value>بادئة عنوان URL لهذا المستودع (على سبيل المثال: &apos;ubuntu&apos;).</value>

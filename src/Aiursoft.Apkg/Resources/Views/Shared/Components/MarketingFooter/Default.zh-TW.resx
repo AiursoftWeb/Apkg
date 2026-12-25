@@ -28,13 +28,13 @@
     <value>社群</value>
   </data>
   <data name="Contributions" xml:space="preserve">
-    <value>貢獻</value>
+    <value>參與貢獻</value>
   </data>
   <data name="Documentation" xml:space="preserve">
     <value>文件</value>
   </data>
   <data name="Get Started" xml:space="preserve">
-    <value>開始使用</value>
+    <value>快速入門</value>
   </data>
   <data name="Github" xml:space="preserve">
     <value>GitHub</value>
@@ -61,4 +61,13 @@
     <value>原始碼</value>
   </data>
 
+  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
+    <value>Apkg 是一款用於已簽署 Debian 儲存庫、上游鏡像與 &lt;code&gt;.apkg&lt;/code&gt; 發佈工作流程的 APT 儲存庫伺服器與打包工具鏈。</value>
+  </data>
+  <data name=".aosproj Format" xml:space="preserve">
+    <value>.aosproj 格式</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>授權條款</value>
+  </data>
 </root>

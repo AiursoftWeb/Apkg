@@ -49,10 +49,10 @@
     <value>Actif</value>
   </data>
   <data name="My Upload History" xml:space="preserve">
-    <value>Mon historique de téléchargements</value>
+    <value>Mon historique de téléversements</value>
   </data>
   <data name="No uploads yet." xml:space="preserve">
-    <value>Aucune téléchargement pour le moment.</value>
+    <value>Aucun téléversement pour le moment.</value>
   </data>
   <data name="Package" xml:space="preserve">
     <value>Paquet</value>
@@ -82,7 +82,7 @@
     <value>Non publié</value>
   </data>
   <data name="Upload History" xml:space="preserve">
-    <value>Historique des téléchargements</value>
+    <value>Historique des téléversements</value>
   </data>
   <data name="Uploaded" xml:space="preserve">
     <value>Téléchargé</value>

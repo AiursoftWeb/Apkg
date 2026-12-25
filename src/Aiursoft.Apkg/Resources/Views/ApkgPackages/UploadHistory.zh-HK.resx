@@ -40,7 +40,7 @@
     <value>套件庫</value>
   </data>
   <data name="Every &lt;code&gt;apkg push&lt;/code&gt; creates a revision record. This page lists every upload you have made, whether it created a new package family or added a version to an existing one." xml:space="preserve">
-    <value>每次 &lt;code&gt;apkg push&lt;/code&gt; 都會建立一份修訂紀錄。本頁列出您所有嘅上傳操作，無論係創建咗新嘅套件系列，定係為現有套件增加咗版本。</value>
+    <value>每次 &lt;code&gt;apkg push&lt;/code&gt; 都會建立一份修訂紀錄。本頁列出您所有的上傳操作，無論是建立了新的套件系列，還是為現有套件新增了版本。</value>
   </data>
   <data name="File" xml:space="preserve">
     <value>檔案</value>
@@ -49,7 +49,7 @@
     <value>已發佈</value>
   </data>
   <data name="My Upload History" xml:space="preserve">
-    <value>我嘅上載記錄</value>
+    <value>我的上載記錄</value>
   </data>
   <data name="No uploads yet." xml:space="preserve">
     <value>暫時無上載。</value>

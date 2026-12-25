@@ -22,19 +22,19 @@
     <value>Aiursoft</value>
   </data>
   <data name="Aiursoft Template - A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Aiursoft Template - 一個現代化、功能豐富且高度可擴展嘅基礎，為您嘅下一個網頁應用程式奠定根基。</value>
+    <value>Aiursoft Template - 現代化、功能豐富且高度可擴展的基礎架構，為您的下一個網頁應用程式奠定根基。</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>社群</value>
   </data>
   <data name="Contributions" xml:space="preserve">
-    <value>貢獻</value>
+    <value>參與貢獻</value>
   </data>
   <data name="Documentation" xml:space="preserve">
     <value>文件</value>
   </data>
   <data name="Get Started" xml:space="preserve">
-    <value>開始使用</value>
+    <value>快速開始</value>
   </data>
   <data name="Github" xml:space="preserve">
     <value>Github</value>
@@ -58,7 +58,16 @@
     <value>社交</value>
   </data>
   <data name="Source Code" xml:space="preserve">
-    <value>源代碼</value>
+    <value>原始碼</value>
   </data>
 
+  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
+    <value>Apkg 是一款用於已簽署 Debian 儲存庫、上游鏡像及 &lt;code&gt;.apkg&lt;/code&gt; 發佈工作流程的 APT 儲存庫伺服器與打包工具鏈。</value>
+  </data>
+  <data name=".aosproj Format" xml:space="preserve">
+    <value>.aosproj 格式</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>授權條款</value>
+  </data>
 </root>

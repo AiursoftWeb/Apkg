@@ -22,7 +22,7 @@
     <value>Поддержка &quot;Fire-and-forget&quot; для длительных задач (например, электронные письма или ИИ), с графическим интерфейсом для управления очередями, параллельной обработкой и отменой.</value>
   </data>
   <data name="&quot;Traditional Debian packaging scatters package definition across half a dozen files — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — each in its own arcane dialect. I designed &lt;code&gt;.aosproj&lt;/code&gt; to replace all of that with a single declarative manifest. Structured XML makes dependency graphs trivially parseable by both humans and CI machines. CI pipelines collapse to &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;. It turns Linux distribution packaging from a black art into standard software engineering.&quot;" xml:space="preserve">
-    <value>«Традиционная упаковка Debian размазывает определение пакета по полудюжине файлов — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — каждый на своем архаичном диалекте. Я создал &lt;code&gt;.aosproj&lt;/code&gt;, чтобы заменить всё это единым декларативным манифестом. Структурированный XML позволяет легко разбирать графы зависимостей как людям, так и CI-системам. Конвейеры CI сводятся к командам &lt;code&gt;apkg publish &amp;&amp; apkg push&lt;/code&gt;. Это превращает упаковку пакетов для дистрибутивов Linux из чёрного искусства в стандартную инженерную практику».»</value>
+    <value>«Традиционная упаковка Debian размазывает определение пакета по полудюжине файлов — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — каждый на своем архаичном диалекте. Я создал &lt;code&gt;.aosproj&lt;/code&gt;, чтобы заменить всё это единым декларативным манифестом. Структурированный XML позволяет легко разбирать графы зависимостей как людям, так и CI-системам. Конвейеры CI сводятся к командам &lt;code&gt;apkg publish &amp;&amp; apkg push&lt;/code&gt;. Это превращает упаковку пакетов для дистрибутивов Linux из чёрного искусства в стандартную инженерную практику»</value>
   </data>
   <data name=".NET Global Tool" xml:space="preserve">
     <value>Глобальное средство .NET</value>
@@ -634,7 +634,7 @@
     <value>Создание статических артефактов для nginx, caddy, rsync или CDN-распространения.</value>
   </data>
   <data name="Mirror sync, repository composition, signing, export, and garbage collection are split into independent jobs. Published clients keep reading the last signed primary bucket while new metadata is being prepared." xml:space="preserve">
-    <value>Синхронизация зеркал, составление репозитория, подписание, экспорт и сборка мусора разделены на независимые задачи. Опубликованные клиенты продолжают читать последний подписанный основной бакет, пока готовится новые метаданные.</value>
+    <value>Синхронизация зеркал, составление репозитория, подписание, экспорт и сборка мусора разделены на независимые задачи. Опубликованные клиенты продолжают читать последний подписанный основной бакет, пока готовятся новые метаданные.</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Модели проверяются на стороне клиента и сервера на основе аннотаций данных.</value>
@@ -760,7 +760,7 @@
     <value>Готовые конвейеры для dev/prod</value>
   </data>
   <data name="Production-hardened on the same infrastructure that powers AnduinOS package delivery. Battle-tested mirror ingestion, signing pipelines, and atomic snapshot promotion." xml:space="preserve">
-    <value>Опроверждено в боевых условиях на той же инфраструктуре, которая обеспечивает доставку пакетов AnduinOS. Отлаженные конвейеры импорта зеркал, цифрового подписывания и атомарного продвижения снапшотов.</value>
+    <value>Закалено в боевых условиях на той же инфраструктуре, которая обеспечивает доставку пакетов AnduinOS. Отлаженные конвейеры импорта зеркал, цифрового подписывания и атомарного продвижения снапшотов.</value>
   </data>
   <data name="Publish atomically." xml:space="preserve">
     <value>Публикуйте атомарно.</value>

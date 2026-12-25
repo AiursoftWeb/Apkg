@@ -64,7 +64,7 @@
     <value>Ungültige Anforderung</value>
   </data>
   <data name="Bucket History" xml:space="preserve">
-    <value>Eimer-Verlauf</value>
+    <value>Bucket-Verlauf</value>
   </data>
   <data name="Bucket Packages" xml:space="preserve">
     <value>Bucket-Pakete</value>

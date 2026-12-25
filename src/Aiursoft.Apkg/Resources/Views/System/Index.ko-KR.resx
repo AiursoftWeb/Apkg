@@ -193,7 +193,7 @@
     <value>스레드 수</value>
   </data>
   <data name="Uptime" xml:space="preserve">
-    <value>稼働 시간</value>
+    <value>가동 시간</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>사용자 이름</value>

@@ -52,7 +52,7 @@
     <value>อนุญาตให้อัปโหลด LocalPackages ไปยังคลังข้อมูลที่มี AllowAnyoneToUpload ปิดใช้งาน</value>
   </data>
   <data name="Allows viewing and modifying APT mirror repositories." xml:space="preserve">
-    <value>อนุญาตให้ดูและแก้ไขที่เก็บ_mirror_ APT</value>
+    <value>อนุญาตให้ดูและแก้ไขที่เก็บมิเรอร์ APT</value>
   </data>
   <data name="Allows viewing and modifying APT repositories." xml:space="preserve">
     <value>อนุญาตให้ดูและแก้ไขแหล่งข้อมูล APT</value>
@@ -106,7 +106,7 @@
     <value>จัดการการตั้งค่าทั่วโลก</value>
   </data>
   <data name="Manage Mirrors" xml:space="preserve">
-    <value>จัดการกระจก</value>
+    <value>จัดการมิเรอร์</value>
   </data>
   <data name="Manage Repositories" xml:space="preserve">
     <value>จัดการที่เก็บข้อมูล</value>

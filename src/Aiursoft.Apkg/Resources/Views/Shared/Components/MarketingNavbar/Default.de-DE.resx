@@ -37,4 +37,10 @@
     <value>Dashboard ausprobieren</value>
   </data>
 
+  <data name="Issues" xml:space="preserve">
+    <value>Probleme</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Dashboard</value>
+  </data>
 </root>

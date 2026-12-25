@@ -178,10 +178,10 @@
     <value>Поиск</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories</value>
+    <value>Поиск по &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; пакетам в &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; активных репозиториях</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository</value>
+    <value>Поиск по &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; пакетам в &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; активном репозитории</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>Поиск пакетов (например, curl, python3, vim…)</value>
@@ -244,4 +244,7 @@
     <value>‹ Назад</value>
   </data>
 
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>Добавьте репозиторий в ваш &lt;code&gt;sources.list&lt;/code&gt; и выполните &lt;code&gt;apt update&lt;/code&gt;, чтобы начать.</value>
+  </data>
 </root>

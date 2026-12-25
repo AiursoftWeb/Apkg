@@ -25,7 +25,7 @@
     <value>Αυτή η τοπική ώρα δεν υπάρχει λόγω της αλλαγής ώρας. Επιλέξτε άλλη ώρα.</value>
   </data>
   <data name="Times are in your device&apos;s time zone." xml:space="preserve">
-    <value>Οι ώρες είναι στην часовая ζώνη της συσκευής σας.</value>
+    <value>Οι ώρες είναι στη ζώνη ώρας της συσκευής σας.</value>
   </data>
 
 </root>

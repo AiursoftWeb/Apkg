@@ -166,7 +166,7 @@
     <value>जानकारी</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>आ interनल सर्वर त्रुटि</value>
+    <value>आंतरिक सर्वर त्रुटि</value>
   </data>
   <data name="Local Packages" xml:space="preserve">
     <value>स्थानीय पैकेज</value>
@@ -295,7 +295,7 @@
     <value>पैकेज अपलोड करें</value>
   </data>
   <data name="Upload apkg mixed package" xml:space="preserve">
-    <value>APPKG पैकेज अपलोड करें</value>
+    <value>APKG पैकेज अपलोड करें</value>
   </data>
   <data name="Upload deb package" xml:space="preserve">
     <value>Upload deb package</value>

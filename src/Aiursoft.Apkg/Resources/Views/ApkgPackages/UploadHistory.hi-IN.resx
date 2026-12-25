@@ -40,7 +40,7 @@
     <value>विस्त्रो</value>
   </data>
   <data name="Every &lt;code&gt;apkg push&lt;/code&gt; creates a revision record. This page lists every upload you have made, whether it created a new package family or added a version to an existing one." xml:space="preserve">
-    <value>हर `&lt;code&gt;apkg push&lt;/code&gt;` एक संस्करण रिकॉर्ड बनाता है। यह पेज आपकी किए गए हर अपलोड की सूची प्रदर्शित करता है, चाहे यह नया पैकेज फैमिली बनाता हो या मौजूदा में संस्करण जोड़ता हो।</value>
+    <value>हर &lt;code&gt;apkg push&lt;/code&gt; एक संस्करण रिकॉर्ड बनाता है। यह पेज आपकी किए गए हर अपलोड की सूची प्रदर्शित करता है, चाहे यह नया पैकेज फैमिली बनाता हो या मौजूदा में संस्करण जोड़ता हो।</value>
   </data>
   <data name="File" xml:space="preserve">
     <value>फ़ाइल</value>

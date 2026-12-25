@@ -163,7 +163,7 @@
     <value>Status / Ablaufdatum</value>
   </data>
   <data name="Total Calls" xml:space="preserve">
-    <value>Gesamtanrufe</value>
+    <value>Gesamtaufrufe</value>
   </data>
   <data name="Use" xml:space="preserve">
     <value>Verwenden</value>

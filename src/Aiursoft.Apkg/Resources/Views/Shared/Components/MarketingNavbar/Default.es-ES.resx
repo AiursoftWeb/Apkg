@@ -31,10 +31,16 @@
     <value>GitHub</value>
   </data>
   <data name="Source Code" xml:space="preserve">
-    <value>Código Fuente</value>
+    <value>Código fuente</value>
   </data>
   <data name="Try the dashboard" xml:space="preserve">
     <value>Probar el panel de control</value>
   </data>
 
+  <data name="Issues" xml:space="preserve">
+    <value>Incidencias</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Panel</value>
+  </data>
 </root>

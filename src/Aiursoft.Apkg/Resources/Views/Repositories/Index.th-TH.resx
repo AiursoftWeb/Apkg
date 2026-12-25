@@ -76,7 +76,7 @@
     <value>คลังสาธารณะ</value>
   </data>
   <data name="Secondary Bucket" xml:space="preserve">
-    <value>ถังสำรอง</value>
+    <value>บักเก็ตสำรอง</value>
   </data>
   <data name="Signature" xml:space="preserve">
     <value>ลายเซ็น</value>
@@ -109,4 +109,7 @@
     <value>ตรวจสอบว่าไฟล์ Release ของ repository มีการลงนามด้วย GPG หรือไม่ ไคลเอนต์ apt ที่กำหนดค่าด้วย &apos;signed-by=&apos; ใน sources.list จะปฏิเสธ repository ที่ไม่มีลายเซ็นหรือลงนามด้วยคีย์ที่ไม่ถูกต้อง</value>
   </data>
 
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>คุณแน่ใจหรือไม่ว่าต้องการลบคลัง &lt;strong&gt;{0}&lt;/strong&gt;?</value>
+  </data>
 </root>

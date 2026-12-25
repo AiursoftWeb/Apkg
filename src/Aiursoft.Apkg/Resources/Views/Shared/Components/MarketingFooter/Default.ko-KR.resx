@@ -28,7 +28,7 @@
     <value>커뮤니티</value>
   </data>
   <data name="Contributions" xml:space="preserve">
-    <value>기여</value>
+    <value>기여하기</value>
   </data>
   <data name="Documentation" xml:space="preserve">
     <value>문서</value>
@@ -49,7 +49,7 @@
     <value>프로젝트</value>
   </data>
   <data name="Report an Issue" xml:space="preserve">
-    <value>문제 신고</value>
+    <value>이슈 제보</value>
   </data>
   <data name="Resources" xml:space="preserve">
     <value>리소스</value>
@@ -61,4 +61,13 @@
     <value>소스 코드</value>
   </data>
 
+  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
+    <value>Apkg는 서명된 Debian 저장소, 업스트림 미러 및 &lt;code&gt;.apkg&lt;/code&gt; 배포 워크플로를 위한 APT 저장소 서버이자 패키징 툴체인입니다.</value>
+  </data>
+  <data name=".aosproj Format" xml:space="preserve">
+    <value>.aosproj 형식</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>라이선스</value>
+  </data>
 </root>

@@ -64,7 +64,7 @@
     <value>अपनी खाता अनुमतियों का उपयोग करके .apkg पैकेज प्रकाशित करने के लिए एक व्यक्तिगत API कुंजी बनाएं।</value>
   </data>
   <data name="Create separate keys per machine or pipeline and rotate them regularly. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
-    <value>प्रत्येक मशीन या पाइपलाइन के लिए अलग-अलग कुंजियाँ बनाएँ और उन्हें नियमित रूप से बदलें। आप किसी भी कुंजी की समाप्ति समय (100 वर्षों तक) को बदलने के बिना सीक्रेट को बदले बिना समायोजित कर सकते हैं।</value>
+    <value>प्रत्येक मशीन या पाइपलाइन के लिए अलग-अलग कुंजियाँ बनाएँ और उन्हें नियमित रूप से बदलें। आप किसी भी कुंजी की समाप्ति समय (100 वर्षों तक) सीक्रेट को बदले बिना समायोजित कर सकते हैं।</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>निर्मित</value>

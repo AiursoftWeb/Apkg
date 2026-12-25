@@ -28,7 +28,7 @@
     <value>Разрешает назначение или снятие ролей для любого пользователя.</value>
   </data>
   <data name="Allows auditing the repository snapshot history and disk usage." xml:space="preserve">
-    <value>Позволяет просматривать историю снимков репозитория и использовать дисковое пространство.</value>
+    <value>Позволяет просматривать историю снимков репозитория и статистику использования дискового пространства.</value>
   </data>
   <data name="Allows generating and managing GPG signing certificates." xml:space="preserve">
     <value>Позволяет создавать и управлять сертификатами подписи GPG.</value>

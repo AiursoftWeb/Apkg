@@ -127,7 +127,7 @@
     <value>لوحة تحكم APKG التي تعرض إدارة مستودع الحزم</value>
   </data>
   <data name="Apkg sits between upstream archives, package developers, and client machines. It turns mirror metadata and uploaded overrides into signed, stable repository snapshots." xml:space="preserve">
-    <value>تقع Apkg بين الأرشيفات الأصلية، ومطوري الحزم، وأجهزة العميل. وتقوم بتحويل بيانات التعريف الخاصة بالمرآة والتOverrides المرفوعة إلى صور ثابتة وموقعة للمستودعات.</value>
+    <value>تقع Apkg بين الأرشيفات الأصلية، ومطوري الحزم، وأجهزة العميل. وتقوم بتحويل بيانات التعريف الخاصة بالمرآة والتجاوزات المرفوعة إلى صور ثابتة وموقعة للمستودعات.</value>
   </data>
   <data name="Architecture Philosophy" xml:space="preserve">
     <value>فلسفة الهندسة المعمارية</value>
@@ -193,7 +193,7 @@
     <value>تصفح الحزم</value>
   </data>
   <data name="Build" xml:space="preserve">
-    <value>بناءً</value>
+    <value>بناء</value>
   </data>
   <data name="Build &amp; Pipeline" xml:space="preserve">
     <value>التجميع وخط الأنابيب</value>
@@ -331,7 +331,7 @@
     <value>قاعدة بيانات SQLite افتراضية، لا حاجة إلى تهيئة</value>
   </data>
   <data name="Describe packages once in a declarative &lt;code&gt;.aosproj&lt;/code&gt; file. No fragile post-install scripts, no per-distro boilerplate — just files, folders, dependencies, and services." xml:space="preserve">
-    <value>اكتب وصف الحزم مرة واحدة في ملف `&lt;code&gt;.aosproj&lt;/code&gt;` إعلاني. بدون نصوص ما بعد التثبيت الهشة، وبدون قوالب نمطية خاصة بكل توزيعة - فقط ملفات، ومجلدات، وتبعيات، وخدمات.</value>
+    <value>اكتب وصف الحزم مرة واحدة في ملف &lt;code&gt;.aosproj&lt;/code&gt; إعلاني. بدون نصوص ما بعد التثبيت الهشة، وبدون قوالب نمطية خاصة بكل توزيعة - فقط ملفات، ومجلدات، وتبعيات، وخدمات.</value>
   </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>مصمم للجميع، من المبتدئين إلى الخبراء.</value>
@@ -352,7 +352,7 @@
     <value>تجربة المطور</value>
   </data>
   <data name="Developers describe package contents once, build Debian artifacts locally or in CI, push a &lt;code&gt;.apkg&lt;/code&gt; bundle, and let the server route packages into the right repositories." xml:space="preserve">
-    <value>يصف المطورون محتويات الحزم مرة واحدة، ويبuildوا مخرجات Debian محلياً أو في بيئة CI، ويرفعون حزمة &lt;code&gt;.apkg&lt;/code&gt;، ثم يسمعون للخادم توجيه الحزم إلى المستودعات الصحيحة.</value>
+    <value>يصف المطورون محتويات الحزم مرة واحدة، ويبنون مخرجات Debian محلياً أو في بيئة CI، ويرفعون حزمة &lt;code&gt;.apkg&lt;/code&gt;، ثم يسمحون للخادم بتوجيه الحزم إلى المستودعات الصحيحة.</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
     <value>صفحة المناقشات</value>
@@ -556,7 +556,7 @@
     <value>إذا كنت قد كتبت ملف &lt;code&gt;.csproj&lt;/code&gt;، فأنت تعرف بالفعل ملف &lt;code&gt;.aosproj&lt;/code&gt;. يعتمد على XML، ويدعم الأدوات، ومتكامل مع سطر أوامر Apkg CLI للفحص، والتجميع، والنشر.</value>
   </data>
   <data name="Imperative &lt;code&gt;debian/rules&lt;/code&gt; and dh macros. Mastering Debian packaging takes months of learning arcane shell scripts." xml:space="preserve">
-    <value>أوامر &lt;code&gt;debian/rules&lt;/code&gt; ووحيدات &lt;code&gt;dh&lt;/code&gt;. يستغرق إتقان حزم Debian شهورًا من تعلم نصوص shell المعقدة.</value>
+    <value>أوامر &lt;code&gt;debian/rules&lt;/code&gt; ووحدات ماكرو dh. يستغرق إتقان حزم Debian شهورًا من تعلم نصوص shell المعقدة.</value>
   </data>
   <data name="Included" xml:space="preserve">
     <value>مُضمن</value>
@@ -760,10 +760,10 @@
     <value>خطوط أنابيب مُعدّة مسبقًا للتطوير والإنتاج</value>
   </data>
   <data name="Production-hardened on the same infrastructure that powers AnduinOS package delivery. Battle-tested mirror ingestion, signing pipelines, and atomic snapshot promotion." xml:space="preserve">
-    <value>مختبَّرة في بيئات الإنتاج على نفس البنية التحتية التي تدير توزيع حزم AnduinOS. وتم اختباره ميدانياً في عمليات استيراد المرايا، وسلاسل التوقيع، وترقية اللحظات atomية.</value>
+    <value>مختبَّرة في بيئات الإنتاج على نفس البنية التحتية التي تدير توزيع حزم AnduinOS. وتم اختباره ميدانياً في عمليات استيراد المرايا، وسلاسل التوقيع، وترقية اللحظات ذرية.</value>
   </data>
   <data name="Publish atomically." xml:space="preserve">
-    <value>انشر الذرات.</value>
+    <value>انشر بشكل ذري.</value>
   </data>
   <data name="Publish from any machine with the .NET tool." xml:space="preserve">
     <value>انشر من أي جهاز باستخدام أداة .NET.</value>
@@ -853,7 +853,7 @@
     <value>نشر حزم Debian على نطاق واسع.</value>
   </data>
   <data name="Sign pending buckets and promote them to primary." xml:space="preserve">
-    <value>وقع الجردات المعلقة وقم بترقيتها إلى الجردات الرئيسية.</value>
+    <value>وقّع الدلاء المعلقة وقم بترقيتها إلى دلاء أساسية.</value>
   </data>
   <data name="Signed APT hosting" xml:space="preserve">
     <value>استضافة مستودعات APT الموقعة</value>
@@ -943,7 +943,7 @@
     <value>القائد التقني</value>
   </data>
   <data name="The Apkg CLI handles project creation, linting, package builds, bundle publishing, server uploads, local unpacking, and APT source configuration." xml:space="preserve">
-    <value>يتولى موجه أوامر Apkg CLI إدارة إنشاء المشاريع، والتدقيق اللغوي (Linting)، وبناء الحزم، ونشر المجموعات، والتحميل على الخوادم، وإلغاء الحزم محلياً، وتكوين مصادر APT.</value>
+    <value>يتولى موجه أوامر Apkg CLI إدارة إنشاء المشاريع، والتدقيق اللغوي (Linting)، وبناء الحزم، ونشر المجموعات، والتحميل على الخوادم، وفك ضغط الحزم محلياً، وتكوين مصادر APT.</value>
   </data>
   <data name="The Philosophy" xml:space="preserve">
     <value>الفلسفة</value>

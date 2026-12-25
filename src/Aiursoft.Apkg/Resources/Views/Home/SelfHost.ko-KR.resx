@@ -25,7 +25,7 @@
     <value>Apkg</value>
   </data>
   <data name="Apkg is an APT repository server and Debian package publishing platform. Host it when you need signed repository snapshots, upstream Ubuntu mirror ingestion, API-key package publishing, and browser-based operations for repositories, certificates, users, roles, and jobs." xml:space="preserve">
-    <value>Apkg은 APT 리포지토리 서버이자 Debian 패키지 배포 플랫폼입니다. 서명된 리포지토리 스냅샷,上游 Ubuntu 미러 흡수, API 키 기반 패키지 배포가 필요하거나 리포지토리, 인증서, 사용자, 역할, 작업에 대한 브라우저 기반 운영이 필요할 때 자체 호스팅하세요.</value>
+    <value>Apkg은 APT 리포지토리 서버이자 Debian 패키지 배포 플랫폼입니다. 서명된 리포지토리 스냅샷,업스트림 Ubuntu 미러 흡수, API 키 기반 패키지 배포가 필요하거나 리포지토리, 인증서, 사용자, 역할, 작업에 대한 브라우저 기반 운영이 필요할 때 자체 호스팅하세요.</value>
   </data>
   <data name="Apkg uses SQLite by default. For production MySQL, edit the ConnectionStrings section in appsettings.json and set DbType to MySql with your server connection string." xml:space="preserve">
     <value>Apkg는 기본적으로 SQLite를 사용합니다. 프로덕션 환경에서 MySQL을 사용하려면 appsettings.json의 ConnectionStrings 섹션을 편집하고 DbType을 MySql로, 서버 연결 문자열을 설정하세요.</value>
@@ -46,7 +46,7 @@
     <value>구성</value>
   </data>
   <data name="Container Context" xml:space="preserve">
-    <value>컨텍스트 컨텍스트</value>
+    <value>컨테이너 컨텍스트</value>
   </data>
   <data name="Create repositories for every distro, suite, and architecture that package publishers will target." xml:space="preserve">
     <value>패키지 게시자가 대상이 되는 모든 배포판, 수트, 아키텍처에 대해 리포지토리를 생성합니다.</value>

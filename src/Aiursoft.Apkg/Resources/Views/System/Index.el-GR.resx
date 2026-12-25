@@ -37,7 +37,7 @@
     <value>Πυρήνες CPU</value>
   </data>
   <data name="Cache coverage" xml:space="preserve">
-    <value>Κάλυψη ταμείου</value>
+    <value>Κάλυψη προσωρινής μνήμης (cache)</value>
   </data>
   <data name="Cached SHA256 entries" xml:space="preserve">
     <value>Εισαγωγές SHA256 στο cache</value>
@@ -49,7 +49,7 @@
     <value>Επιβεβαίωση Επανεκκίνησης Εφαρμογής</value>
   </data>
   <data name="Contents Cache" xml:space="preserve">
-    <value>Μεταφρασμένη λέξη εδώ...</value>
+    <value>Προσωρινή μνήμη περιεχομένων</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Δημιουργήθηκε</value>
@@ -70,7 +70,7 @@
     <value>Διακριτά τοπικά πακέτα</value>
   </data>
   <data name="Docker Container" xml:space="preserve">
-    <value>Docker Container</value>
+    <value>Κοντέινερ Docker</value>
   </data>
   <data name="Environment" xml:space="preserve">
     <value>Περιβάλλον</value>
@@ -85,7 +85,7 @@
     <value>Λειτουργία GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Αριθμός Αντιχειριδίων</value>
+    <value>Αριθμός λαβών (Handles)</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Κεφαλίδα</value>

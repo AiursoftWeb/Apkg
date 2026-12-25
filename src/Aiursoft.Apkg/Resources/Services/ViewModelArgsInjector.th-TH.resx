@@ -145,7 +145,7 @@
     <value>แก้ไขผู้ใช้</value>
   </data>
   <data name="Engine" xml:space="preserve">
-    <value>เครื่องยนต์</value>
+    <value>เอนจิน</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>ข้อผิดพลาด</value>
@@ -277,7 +277,7 @@
     <value>ใบรับรองการลงนาม</value>
   </data>
   <data name="Snapshots history" xml:space="preserve">
-    <value>ประวัติการSnapshot</value>
+    <value>ประวัติสแนปช็อต</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>ระบบ</value>
@@ -304,7 +304,7 @@
     <value>Upload deb package</value>
   </data>
   <data name="Upstream Mirrors" xml:space="preserve">
-    <value>กระจกย้อนกลับด้านบน</value>
+    <value>มิเรอร์ต้นทาง</value>
   </data>
   <data name="User Details" xml:space="preserve">
     <value>รายละเอียดผู้ใช้</value>

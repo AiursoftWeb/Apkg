@@ -31,7 +31,7 @@
     <value>क्या आप वाकई एप्लिकेशन को पुनरारंभ करना चाहते हैं? यह क्रिया अपरिवर्तनीय है और सभी सक्रिय कनेक्शनों को समाप्त कर देगी।</value>
   </data>
   <data name="CPU Architecture" xml:space="preserve">
-    <value>सीपीयू वास्तुकला</value>
+    <value>सीपीयू आर्किटेक्चर</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
     <value>सीपीयू कोर</value>
@@ -115,7 +115,7 @@
     <value>विधि</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>प्रवास</value>
+    <value>माइग्रेशन</value>
   </data>
   <data name="N/A" xml:space="preserve">
     <value>अनुपलब्ध</value>
@@ -130,10 +130,10 @@
     <value>लंबित: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
-    <value>प्रक्रिया वास्तुकला</value>
+    <value>प्रक्रिया आर्किटेक्चर</value>
   </data>
   <data name="Property" xml:space="preserve">
-    <value>संपत्ति</value>
+    <value>प्रॉपर्टी</value>
   </data>
   <data name="Protocol" xml:space="preserve">
     <value>प्रोटोकॉल</value>

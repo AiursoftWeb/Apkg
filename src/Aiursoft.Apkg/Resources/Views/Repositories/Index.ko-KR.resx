@@ -109,4 +109,7 @@
     <value>저장소의 Release 파일이 GPG 서명되었는지 여부입니다. sources.list에서 &apos;signed-by=&apos;로 구성된 apt 클라이언트는 서명되지 않았거나 잘못된 키로 서명된 저장소를 거부합니다.</value>
   </data>
 
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>저장소 &lt;strong&gt;{0}&lt;/strong&gt;을(를) 삭제하시겠습니까?</value>
+  </data>
 </root>

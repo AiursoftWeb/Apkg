@@ -79,7 +79,7 @@
     <value>Les miroirs s&apos;exécutent selon un horaire. Consultez la colonne « Last Pull » pour voir la dernière synchronisation de chaque miroir.</value>
   </data>
   <data name="Never Pull" xml:space="preserve">
-    <value>Jamais tiré</value>
+    <value>Jamais synchronisé</value>
   </data>
   <data name="Never Synced" xml:space="preserve">
     <value>Jamais synchronisé</value>
@@ -94,13 +94,13 @@
     <value>En attente</value>
   </data>
   <data name="Pending Verification" xml:space="preserve">
-    <value>Vérification en cours</value>
+    <value>En attente de vérification</value>
   </data>
   <data name="Primary Bucket" xml:space="preserve">
-    <value>Seconde enveloppe</value>
+    <value>Bucket principal</value>
   </data>
   <data name="Secondary Bucket" xml:space="preserve">
-    <value>Seconde zone de stockage</value>
+    <value>Bucket secondaire</value>
   </data>
   <data name="Signature Verification Disabled" xml:space="preserve">
     <value>Vérification de la signature désactivée</value>
@@ -154,4 +154,7 @@
     <value>éléments</value>
   </data>
 
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>Êtes-vous sûr de vouloir supprimer le miroir &lt;strong&gt;{0}&lt;/strong&gt; ?</value>
+  </data>
 </root>

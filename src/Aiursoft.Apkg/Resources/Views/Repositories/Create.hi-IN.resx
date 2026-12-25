@@ -25,7 +25,7 @@
     <value>इस रेपोजिटरी के लिए एक मानव-पठनीय लेबल। इसका उपयोग डेबियन/APT द्वारा बिल्कुल नहीं किया जाता।</value>
   </data>
   <data name="Architecture" xml:space="preserve">
-    <value>वास्तुकला</value>
+    <value>आर्किटेक्चर</value>
   </data>
   <data name="Automatically sign the Release files of this repository." xml:space="preserve">
     <value>इस रिपॉजिटरी के रिलीज़ फ़ाइलों को स्वचालित रूप से हस्ताक्षरित करें।</value>
@@ -40,7 +40,7 @@
     <value>यह नियंत्रित करता है कि कौन से binary-[arch]/Packages इंडेक्स फ़ाइलें उत्पन्न की जाती हैं। गैर-मेल खाती आर्किटेक्चर वाले पैकेज (सिवाय &apos;all&apos; के) संग्रहीत किए जाते हैं लेकिन apt क्लाइंट्स के लिए अदृश्य होते हैं। यह क्लाइंट सेटअप गाइड में Architectures: पंक्ति को भी सेट करता है। परिवर्तन अगले Repository Sync कार्य के चलाए जाने पर प्रभावी हो जाते हैं।</value>
   </data>
   <data name="Controls which binary-[arch]/Packages index files are generated. Packages with non-matching architectures (except &apos;all&apos;) are stored but invisible to apt clients. Also sets the Architectures: line in the client setup guide. Changes take effect on the next Repository Sync job run. Separate multiple architectures with commas (e.g. &quot;amd64,arm64&quot;)." xml:space="preserve">
-    <value>निर्धारित करता है कि कौन से binary-[arch]/Packages अनुक्रमणिका फ़ाइलें बनाई जाएंगी। अनमेल वास्तुकलाओं (सिवाय &apos;all&apos; के) वाली पैकेजें संग्रहीत की जाती हैं, लेकिन apt क्लाइंट्स के लिए अदृश्य रहती हैं। साथ ही, क्लाइंट सेटअप गाइड में Architectures: पंक्ति भी सेट करता है। परिवर्तन अगली Repository Sync जॉब रन पर प्रभावी होते हैं। अनेक वास्तुकलाओं को कॉमा से अलग करें (जैसे &quot;amd64,arm64&quot;)।</value>
+    <value>निर्धारित करता है कि कौन से binary-[arch]/Packages अनुक्रमणिका फ़ाइलें बनाई जाएंगी। अनमेल आर्किटेक्चरओं (सिवाय &apos;all&apos; के) वाली पैकेजें संग्रहीत की जाती हैं, लेकिन apt क्लाइंट्स के लिए अदृश्य रहती हैं। साथ ही, क्लाइंट सेटअप गाइड में Architectures: पंक्ति भी सेट करता है। परिवर्तन अगली Repository Sync जॉब रन पर प्रभावी होते हैं। अनेक आर्किटेक्चरओं को कॉमा से अलग करें (जैसे &quot;amd64,arm64&quot;)।</value>
   </data>
   <data name="Controls which component subdirectories are included when generating the Packages index. Packages in unlisted components are stored but invisible to apt clients. Also sets the Components: line in the client setup guide. Changes take effect on the next Repository Sync job run." xml:space="preserve">
     <value>Packages index बनाते समय कौन से घटक उपनिर्देशिकाएँ शामिल की जाएँगी, यह नियंत्रित करता है। अनु सूचीबद्ध घटकों में पैकेज संग्रहीत किए जाते हैं लेकिन apt क्लाइंटों के लिए अदृश्य होते हैं। यह क्लाइंट सेटअप गाइड में Components: पंक्ति को भी सेट करता है। परिवर्तन अगले Repository Sync कार्य चलाए जाने पर प्रभावी हो जाते हैं।</value>
@@ -64,7 +64,7 @@
     <value>यदि लिंक किया गया है, तो इस संग्रह का Packages सूचकांक प्रत्येक Repository Sync के दौरान मिरर से बीजित होता है। समान पैकेज नाम और आर्किटेक्चर के लिए LocalPackages मिरर संस्करण को अधिलेखित कर देते हैं।</value>
   </data>
   <data name="Mirror" xml:space="preserve">
-    <value>दर्पण</value>
+    <value>मिरर</value>
   </data>
   <data name="Save Repository" xml:space="preserve">
     <value>रिपॉजिटरी सहेजें</value>
@@ -76,7 +76,7 @@
     <value>इस रिपॉजिटरी के रिलीज़ फ़ाइलों को हस्ताक्षरित करने के लिए उपयोग किया जाने वाला GPG कुंजी।</value>
   </data>
   <data name="The URL prefix for this repository (e.g. &apos;ubuntu&apos;)." xml:space="preserve">
-    <value>इस भंडार के लिए URL पूर्वाग्रह (उदाहरण के लिए &apos;ubuntu&apos;)।</value>
+    <value>इस भंडार के लिए URL उपसर्ग (प्रीफ़िक्स) (उदाहरण के लिए &apos;ubuntu&apos;)।</value>
   </data>
   <data name="The internal identifier and part of the URL path." xml:space="preserve">
     <value>आंतरिक पहचानकर्ता और URL पथ का हिस्सा।</value>

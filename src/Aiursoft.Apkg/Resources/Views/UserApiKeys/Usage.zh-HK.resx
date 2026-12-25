@@ -145,7 +145,7 @@
     <value>查詢字串</value>
   </data>
   <data name="Replace YOUR_API_KEY with your saved key." xml:space="preserve">
-    <value>將 YOUR_API_KEY 替換為你儲存嘅金鑰。</value>
+    <value>將 YOUR_API_KEY 替換為您儲存的金鑰。</value>
   </data>
   <data name="Repository not found." xml:space="preserve">
     <value>找不到存儲庫。</value>
@@ -169,7 +169,7 @@
     <value>用量</value>
   </data>
   <data name="Use in CI / Environment Variables" xml:space="preserve">
-    <value>喺 CI / 環境變數中使用</value>
+    <value>在 CI / 環境變數中使用</value>
   </data>
   <data name="Use the &lt;code&gt;apkg&lt;/code&gt; CLI to build and push .apkg packages. The apkg tool handles manifest generation, multi-architecture builds, and one-command uploads." xml:space="preserve">
     <value>使用 &lt;code&gt;apkg&lt;/code&gt; CLI 來建立及推送 .apkg 套件。apkg 工具會處理 manifest 生成、多架構組建，以及單指令上傳。</value>
@@ -193,7 +193,7 @@
     <value>位置</value>
   </data>
   <data name="Your New API Key" xml:space="preserve">
-    <value>你嘅新 API 金鑰</value>
+    <value>您的新 API 金鑰</value>
   </data>
   <data name="Your account does not have permission to upload to this repository." xml:space="preserve">
     <value>你的帳戶沒有權限上傳至此儲存庫。</value>

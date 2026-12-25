@@ -175,7 +175,7 @@
     <value>एपीपीकेजी मिक्स्ड पैकेज क्या है?</value>
   </data>
   <data name="Within a single .apkg, each entry may vary on three &lt;strong&gt;live attributes&lt;/strong&gt;: &lt;strong&gt;Version&lt;/strong&gt; (extracted from the .deb binary, never written in manifest.xml), &lt;strong&gt;Suite&lt;/strong&gt;, and &lt;strong&gt;Architecture&lt;/strong&gt;. This lets you ship e.g. amd64 and arm64 builds of the same version in one upload." xml:space="preserve">
-    <value>एक ही .apkg के भीतर, प्रत्येक प्रविष्टि तीन &lt;strong&gt;लाइव विशेषताओं&lt;/strong&gt; में भिन्न हो सकती है: &lt;strong&gt;Version&lt;/strong&gt; (जो .deb बINARY से निकाला जाता है, manifest.xml में कभी लिखा नहीं जाता), &lt;strong&gt;Suite&lt;/strong&gt;, और &lt;strong&gt;Architecture&lt;/strong&gt;। इससे आपको एक ही अपलोड में उसी संस्करण के amd64 और arm64 बिल्ड्स (जैसे) भेजने में मदद मिलती है।</value>
+    <value>एक ही .apkg के भीतर, प्रत्येक प्रविष्टि तीन &lt;strong&gt;लाइव विशेषताओं&lt;/strong&gt; में भिन्न हो सकती है: &lt;strong&gt;Version&lt;/strong&gt; (जो .deb बाइनरी से निकाला जाता है, manifest.xml में कभी लिखा नहीं जाता), &lt;strong&gt;Suite&lt;/strong&gt;, और &lt;strong&gt;Architecture&lt;/strong&gt;। इससे आपको एक ही अपलोड में उसी संस्करण के amd64 और arm64 बिल्ड्स (जैसे) भेजने में मदद मिलती है।</value>
   </data>
   <data name="and ALL its revisions? This cannot be undone." xml:space="preserve">
     <value>और सभी संशोधनों को? इसे पूर्ववत नहीं किया जा सकता।</value>

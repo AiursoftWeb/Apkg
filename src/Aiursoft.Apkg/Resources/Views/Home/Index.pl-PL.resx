@@ -634,7 +634,7 @@
     <value>Wygeneruj statyczne artefakty dla nginx, caddy, rsync lub dystrybucji na krawędzi.</value>
   </data>
   <data name="Mirror sync, repository composition, signing, export, and garbage collection are split into independent jobs. Published clients keep reading the last signed primary bucket while new metadata is being prepared." xml:space="preserve">
-    <value>Synchronizacja lusterek, składanie repozytorium, podpisywanie, eksportowanie oraz odśmiecanie są podzielone na niezależne zadania. Opublikowani klienci продолжают czytać ostatnio podpisane podstawowe odnośniki, gdy przygotowywane są nowe metadane.</value>
+    <value>Synchronizacja lusterek, składanie repozytorium, podpisywanie, eksportowanie oraz odśmiecanie są podzielone na niezależne zadania. Opublikowani klienci nadal czytają ostatnio podpisane podstawowe odnośniki, gdy przygotowywane są nowe metadane.</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Modele są weryfikowane po stronie klienta i serwera na podstawie adnotacji danych.</value>
@@ -694,7 +694,7 @@
     <value>Wymaga ręcznej konfiguracji</value>
   </data>
   <data name="Needs third-party plugins" xml:space="preserve">
-    <value>Wymaga wtyczek сторонних dostawców</value>
+    <value>Wymaga wtyczek firm trzecich</value>
   </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Brak zależności od żadnego dostawcy chmury. Uruchamiaj wszędzie, kiedy chcesz.</value>

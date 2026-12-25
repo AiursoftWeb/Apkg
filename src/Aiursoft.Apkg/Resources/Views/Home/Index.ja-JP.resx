@@ -97,7 +97,7 @@
     <value>管理者はWeb UIからリポジトリ、アップストリームミラー、署名証明書、APIキー、パッケージアップロード履歴、バックグラウンドジョブ、権限、ユーザー、およびグローバル設定を管理できます。</value>
   </data>
   <data name="After sync and signing, machines consume the repository with normal APT source files and &lt;code&gt;apt install&lt;/code&gt; commands." xml:space="preserve">
-    <value>同期と署名が完了すると、マシナリーは通常の APT ソースファイルと &lt;code&gt;apt install&lt;/code&gt; コマンドを使用してリポジトリからパッケージを取得します。</value>
+    <value>同期と署名が完了すると、マシンは通常の APT ソースファイルと &lt;code&gt;apt install&lt;/code&gt; コマンドを使用してリポジトリからパッケージを取得します。</value>
   </data>
   <data name="Aiursoft Apkg" xml:space="preserve">
     <value>Aiursoft Apkg</value>
@@ -376,7 +376,7 @@
     <value>Docker対応でデプロイが簡単</value>
   </data>
   <data name="Download .NET SDK" xml:space="preserve">
-    <value>ダウンロード .NET SDK</value>
+    <value>.NET SDK をダウンロード</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>動的ナビゲーションバー</value>
@@ -766,7 +766,7 @@
     <value>開発/本番環境用の事前設定済みパイプライン</value>
   </data>
   <data name="Production-hardened on the same infrastructure that powers AnduinOS package delivery. Battle-tested mirror ingestion, signing pipelines, and atomic snapshot promotion." xml:space="preserve">
-    <value>AnduinOSのパッケージ配信を支える基盤で堅牢性が証明済み。ミラーの取り込み、署名パイプライン、アトミックスナップショットのPromotionが実戦で検証されています。</value>
+    <value>AnduinOSのパッケージ配信を支える基盤で堅牢性が証明済み。ミラーの取り込み、署名パイプライン、アトミックスナップショットの昇格が実戦で検証されています。</value>
   </data>
   <data name="Publish atomically." xml:space="preserve">
     <value>アトミックに公開する。</value>

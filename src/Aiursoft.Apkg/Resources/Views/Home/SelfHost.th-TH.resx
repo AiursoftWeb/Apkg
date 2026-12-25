@@ -79,7 +79,7 @@
     <value>การตรวจสอบสถานะสุขภาพ</value>
   </data>
   <data name="Image" xml:space="preserve">
-    <value>รูปภาพ</value>
+    <value>อิมเมจ</value>
   </data>
   <data name="Local accounts are enabled by default. Set AppSettings:AuthProvider to OIDC and fill the OIDC section when you want to delegate sign-in to an identity provider." xml:space="preserve">
     <value>เปิดใช้งานบัญชีผู้ใช้งานในเครื่องโดยค่าเริ่มต้น ตั้งค่า AppSettings:AuthProvider เป็น OIDC และกรอกข้อมูลในส่วน OIDC เมื่อต้องการโอนการลงชื่อเข้าใช้ไปยังผู้ให้บริการตัวตน</value>
@@ -112,7 +112,7 @@
     <value>แนะนำ</value>
   </data>
   <data name="Replace the seeded signing certificate before serving real repositories." xml:space="preserve">
-    <value>เปลี่ยนใบรับรองลายเซ็นที่ติดตั้งล่วงหน้าก่อนให้บริการรีพ็อกซีที่ใช้งานจริง</value>
+    <value>เปลี่ยนใบรับรองลายเซ็นที่ติดตั้งล่วงหน้าก่อนให้บริการคลังแพ็กเกจจริง</value>
   </data>
   <data name="Run Manually" xml:space="preserve">
     <value>เรียกใช้งานด้วยตนเอง</value>
@@ -133,7 +133,7 @@
     <value>ที่จัดเก็บ</value>
   </data>
   <data name="Storage:Path keeps package objects, local packages, avatars, and GPG keyrings. Storage:ExportPath keeps exported static repository artifacts. Both paths should be durable on a real server." xml:space="preserve">
-    <value>Storage:Path เก็บวัตถุของแพ็กเกจ, แพ็กเกจท้องถิ่น, แอวตาร, และ GPG keyrings Storage:ExportPath เก็บผลงานคงที่จากที่นำเข้า ทั้งสองเส้นทางควรมีความทนทานบนเซิร์ฟเวอร์จริง</value>
+    <value>Storage:Path เก็บวัตถุของแพ็กเกจ, แพ็กเกจท้องถิ่น, แอวตาร, และ GPG keyrings Storage:ExportPath เก็บอาร์ติแฟกต์ของคลังแบบสแตติกที่ส่งออกแล้ว ทั้งสองเส้นทางควรมีความทนทานบนเซิร์ฟเวอร์จริง</value>
   </data>
   <data name="That will start a web server at http://localhost:5000 and you can test the app." xml:space="preserve">
     <value>คำสั่งนี้จะเริ่มต้นเซิร์ฟเวอร์เว็บที่ http://localhost:5000 และคุณสามารถทดสอบแอปพลิเคชันได้</value>
@@ -148,7 +148,7 @@
     <value>ชื่อผู้ใช้เริ่มต้นคือ:</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
-    <value>สคริปต์ต่อไปนี้将进行ติดตั้ง/อัปเดตแอปพลิเคชันนี้บนเซิร์ฟเวอร์ Ubuntu ของคุณ รองรับ Ubuntu 25.04</value>
+    <value>สคริปต์ต่อไปนี้จะทำการติดตั้ง/อัปเดตแอปพลิเคชันนี้บนเซิร์ฟเวอร์ Ubuntu ของคุณ รองรับ Ubuntu 25.04</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>ค่า</value>

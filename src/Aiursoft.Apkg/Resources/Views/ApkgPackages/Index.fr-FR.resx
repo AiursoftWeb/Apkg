@@ -103,7 +103,7 @@
     <value>Non publié</value>
   </data>
   <data name="Upload apkg mixed package" xml:space="preserve">
-    <value>Télécharger le package mixte APKG</value>
+    <value>Téléverser le paquet mixte APKG</value>
   </data>
   <data name="Upload via CLI with &lt;code&gt;apkg push&lt;/code&gt; or use the Web UI. Uploads must be published before they appear in repositories." xml:space="preserve">
     <value>Téléchargez via l&apos;interface de ligne de commande avec &lt;code&gt;apkg push&lt;/code&gt; ou utilisez l&apos;interface Web. Les téléchargements doivent être publiés avant d&apos;apparaître dans les référentiels.</value>

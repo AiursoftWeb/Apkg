@@ -37,4 +37,10 @@
     <value>대시보드 사용해보기</value>
   </data>
 
+  <data name="Issues" xml:space="preserve">
+    <value>이슈</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>대시보드</value>
+  </data>
 </root>

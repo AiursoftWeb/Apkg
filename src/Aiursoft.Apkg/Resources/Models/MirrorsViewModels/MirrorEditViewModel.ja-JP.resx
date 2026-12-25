@@ -40,7 +40,7 @@
     <value>GPG公開鍵URL（任意）</value>
   </data>
   <data name="Suite" xml:space="preserve">
-    <value>スート</value>
+    <value>スイート</value>
   </data>
   <data name="The {0} cannot exceed {1} characters." xml:space="preserve">
     <value>{0} は {1} 文字を超えることはできません。</value>

@@ -109,4 +109,7 @@
     <value>是否對儲存庫的 Release 檔案進行 GPG 簽章。在 sources.list 中配置了 &apos;signed-by=&apos; 的 apt 客戶端將拒絕未簽章或使用錯誤金鑰簽章的儲存庫。</value>
   </data>
 
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>您確定要刪除儲存庫 &lt;strong&gt;{0}&lt;/strong&gt; 嗎？</value>
+  </data>
 </root>

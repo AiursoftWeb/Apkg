@@ -85,7 +85,7 @@
     <value>Modo GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Número de controladores</value>
+    <value>Número de identificadores</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Encabezado</value>

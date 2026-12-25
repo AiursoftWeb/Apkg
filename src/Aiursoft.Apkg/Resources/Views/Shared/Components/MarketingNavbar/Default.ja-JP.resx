@@ -37,4 +37,10 @@
     <value>ダッシュボードを試す</value>
   </data>
 
+  <data name="Issues" xml:space="preserve">
+    <value>課題</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>ダッシュボード</value>
+  </data>
 </root>

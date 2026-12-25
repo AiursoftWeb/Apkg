@@ -61,7 +61,7 @@
     <value>รายละเอียดโปรไฟล์</value>
   </data>
   <data name="Roles grant permissions. Assign roles to users to control what they can do in the system." xml:space="preserve">
-    <value>บทบาทมอบสิทธิ์ ระบุบทบาทให้ผู้ใช้เพื่อควบคุมสิ่งที่他们可以ทำในระบบ</value>
+    <value>บทบาทมอบสิทธิ์ ระบุบทบาทให้ผู้ใช้เพื่อควบคุมสิ่งที่พวกเขาสามารถทำได้ในระบบ</value>
   </data>
   <data name="This user has no effective permissions." xml:space="preserve">
     <value>ผู้ใช้นี้ไม่มีสิทธิ์การใช้งานที่มีผล</value>

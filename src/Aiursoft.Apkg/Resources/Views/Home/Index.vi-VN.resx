@@ -37,7 +37,7 @@
     <value>&lt;code&gt;sudo apkg&lt;/code&gt; không thể chạy trực tiếp vì PATH của root không bao gồm &lt;code&gt;~/.dotnet/tools&lt;/code&gt;. Hãy tạo liên kết symbol một lần và nó sẽ hoạt động vĩnh viễn:</value>
   </data>
   <data name="&lt;code&gt;sudo apkg&lt;/code&gt; won&apos;t work out of the box because root&apos;s PATH doesn&apos;t include &lt;code&gt;~/.dotnet/tools&lt;/code&gt;. Create a symlink once and it works forever:" xml:space="preserve">
-    <value>&lt;code&gt;sudo apkg&lt;/code&gt; sẽ không hoạt động ngay lập tức vì biến PATH của root không bao gồm &lt;code&gt;~/.dotnet/tools&lt;/code&gt;. Hãy tạo một liên kết符号 một lần và nó sẽ hoạt động mãi mãi:</value>
+    <value>&lt;code&gt;sudo apkg&lt;/code&gt; sẽ không hoạt động ngay lập tức vì biến PATH của root không bao gồm &lt;code&gt;~/.dotnet/tools&lt;/code&gt;. Hãy tạo một liên kết tượng trưng một lần và nó sẽ hoạt động mãi mãi:</value>
   </data>
   <data name="&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; is battle-tested infrastructure that has delivered Debian to millions for over two decades. &lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; does not aim to replace it — it trades some of that generality for a modern, CI-native, cloud-deployable APT repository that a small team can operate." xml:space="preserve">
     <value>&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; là hạ tầng đã được thử nghiệm qua thời gian, cung cấp Debian cho hàng triệu người dùng trong hơn hai thập kỷ. &lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; không nhằm mục đích thay thế nó — nó đánh đổi một phần tính tổng quát đó để mang lại kho APT hiện đại, tích hợp sẵn CI, có thể triển khai trên đám mây và dễ vận hành bởi một nhóm nhỏ.</value>
@@ -751,7 +751,7 @@
     <value>Phát hiện và đồng bộ quyền</value>
   </data>
   <data name="Portable publishing bundles with a manifest plus one or more &lt;code&gt;.deb&lt;/code&gt; files for multiple suites and architectures." xml:space="preserve">
-    <value>Các gói xuất bản độc lập bao gồm tệp kê khai cùng một hoặc nhiều tệp &lt;code&gt;.deb&lt;/code&gt; cho nhiều bộ发行 bản và kiến trúc.</value>
+    <value>Các gói xuất bản độc lập bao gồm tệp kê khai cùng một hoặc nhiều tệp &lt;code&gt;.deb&lt;/code&gt; cho nhiều bộ phát hành và kiến trúc.</value>
   </data>
   <data name="Powered by AnduinOS" xml:space="preserve">
     <value>Được cung cấp bởi AnduinOS</value>

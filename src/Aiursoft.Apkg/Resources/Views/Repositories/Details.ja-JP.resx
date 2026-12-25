@@ -64,7 +64,7 @@
     <value>ディストリビューション</value>
   </data>
   <data name="Don&apos;t have &lt;code&gt;apkg&lt;/code&gt;?" xml:space="preserve">
-    <value>apkgをお持ちでないですか？</value>
+    <value>&lt;code&gt;apkg&lt;/code&gt;をお持ちでないですか？</value>
   </data>
   <data name="Enabled" xml:space="preserve">
     <value>Enabled</value>
@@ -124,7 +124,7 @@
     <value>Staging Bucket</value>
   </data>
   <data name="Suite" xml:space="preserve">
-    <value>スート</value>
+    <value>スイート</value>
   </data>
   <data name="This repository is not signed. We are using &apos;Trusted: yes&apos; to bypass security checks. Use with caution!" xml:space="preserve">
     <value>このリポジトリは署名されていません。セキュリティチェックを回避するために「Trusted: yes」を使用しています。注意して使用してください。</value>

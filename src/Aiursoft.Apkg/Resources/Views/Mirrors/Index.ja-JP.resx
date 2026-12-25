@@ -112,7 +112,7 @@
     <value>成功</value>
   </data>
   <data name="Suite" xml:space="preserve">
-    <value>スーテ</value>
+    <value>スイート</value>
   </data>
   <data name="Sync Error Stack Trace" xml:space="preserve">
     <value>同期エラースタックトレース</value>
@@ -154,4 +154,7 @@
     <value>アイテム</value>
   </data>
 
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>ミラー &lt;strong&gt;{0}&lt;/strong&gt; を削除してもよろしいですか？</value>
+  </data>
 </root>

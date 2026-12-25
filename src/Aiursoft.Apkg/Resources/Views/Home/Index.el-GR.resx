@@ -22,7 +22,7 @@
     <value>Υποστήριξη &quot;Fire-and-forget&quot; για μακροχρόνιες εργασίες (όπως email ή AI), με GUI για διαχείριση ουράς, παράλληλη επεξεργασία και ακύρωση.</value>
   </data>
   <data name="&quot;Traditional Debian packaging scatters package definition across half a dozen files — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — each in its own arcane dialect. I designed &lt;code&gt;.aosproj&lt;/code&gt; to replace all of that with a single declarative manifest. Structured XML makes dependency graphs trivially parseable by both humans and CI machines. CI pipelines collapse to &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;. It turns Linux distribution packaging from a black art into standard software engineering.&quot;" xml:space="preserve">
-    <value>Η παραδοσιακή συσκευασία Debian διασκορπίζει τον ορισμό των πακέτων σε μισή दर्जन αρχεία — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — το καθένα με τη δική του μυστική γλώσσα. Σχεδίασα το &lt;code&gt;.aosproj&lt;/code&gt; για να αντικαταστήσει όλα αυτά με ένα ενιαίο δηλωτικό manifesto. Το δομημένο XML καθιστά τα διαγράμματα εξαρτήσεων ευκολόλυτα για ανθρώπους και μηχανές CI. Οι διαδικασίες CI απλοποιούνται σε &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;. Μετατρέπει τη συσκευασία διανομών Linux από μια μαύρη τέχνη σε τυπική μηχανική λογισμικού.</value>
+    <value>Η παραδοσιακή συσκευασία Debian διασκορπίζει τον ορισμό των πακέτων σε μισή ντουζίνα αρχεία — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — το καθένα με τη δική του μυστική γλώσσα. Σχεδίασα το &lt;code&gt;.aosproj&lt;/code&gt; για να αντικαταστήσει όλα αυτά με ένα ενιαίο δηλωτικό manifesto. Το δομημένο XML καθιστά τα διαγράμματα εξαρτήσεων ευκολόλυτα για ανθρώπους και μηχανές CI. Οι διαδικασίες CI απλοποιούνται σε &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;. Μετατρέπει τη συσκευασία διανομών Linux από μια μαύρη τέχνη σε τυπική μηχανική λογισμικού.</value>
   </data>
   <data name=".NET Global Tool" xml:space="preserve">
     <value>Κατασκευή Πακέτων dpkg σε απλοποιημένη μορφή</value>
@@ -61,7 +61,7 @@
     <value>Μια σύγχρονη, πλούσια σε λειτουργίες και εξαιρετικά επεκτάσιμη βάση για την επόμενη εφαρμογή σας web.</value>
   </data>
   <data name="A single command to install the APKG client and start managing your APT packages." xml:space="preserve">
-    <value>Μία εντολή για να εγκαταστήσετε το πρόγραμμα клиента APKG και να αρχίσετε να διαχειρίζεστε τα πακέτα APT.</value>
+    <value>Μία εντολή για να εγκαταστήσετε το πρόγραμμα-πελάτη APKG και να αρχίσετε να διαχειρίζεστε τα πακέτα APT.</value>
   </data>
   <data name="AI Driven Translation" xml:space="preserve">
     <value>Μετάφραση με Βάση την Τεχνητή Νοημοσύνη</value>
@@ -79,7 +79,7 @@
     <value>Τα πελάτες APT διαβάζουν μόνο τις κύριες δεξαμενές. Οι ατελείς συγχρονισμοί, τα μη υπογεγραμμένα μεταδεδομένα και οι δεξαμενές ενδιάμεσης φάσης παραμένουν αόρατες.</value>
   </data>
   <data name="APT repository server" xml:space="preserve">
-    <value>Διακομιστής αποθεματικών APT</value>
+    <value>Διακομιστής αποθετηρίων APT</value>
   </data>
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>Κερδίστε περισσότερα με το Aiursoft Template</value>
@@ -238,7 +238,7 @@
     <value>Η σταυροσύνταξη (cross-compilation) μέσω CI ξεχωρίζει στα amd64/arm64, αλλά το native Buildd του Debian εντοπίζει μη καθορισμένη συμπεριφορά (UB) που εξαρτάται από την αρχιτεκτονική και διαφεύγει των cross-toolchains.</value>
   </data>
   <data name="CI cross-compilation with per-arch &lt;code&gt;Condition&lt;/code&gt; attributes. Real-time atomic pipeline — sync, sign, swap via &lt;code&gt;rename(2)&lt;/code&gt;. Clients never see half-written metadata." xml:space="preserve">
-    <value>Ανασχολία (CI) διασταυρούμενη μεταγλώττιση με &lt;code&gt;Condition&lt;/code&gt; ανά αρχιτεκτονική. Ατομική ροή εργασιών σε πραγματικό χρόνο — συγχρονισμός, υπογραφή, αντικατάσταση μέσω &lt;code&gt;rename(2)&lt;/code&gt;. Οι πελάτες δεν βλέπουν ποτέ μερικώς εγγεγραμμένα μεταδεδομένα.</value>
+    <value>Διασταυρούμενη μεταγλώττιση σε CI διασταυρούμενη μεταγλώττιση με &lt;code&gt;Condition&lt;/code&gt; ανά αρχιτεκτονική. Ατομική ροή εργασιών σε πραγματικό χρόνο — συγχρονισμός, υπογραφή, αντικατάσταση μέσω &lt;code&gt;rename(2)&lt;/code&gt;. Οι πελάτες δεν βλέπουν ποτέ μερικώς εγγεγραμμένα μεταδεδομένα.</value>
   </data>
   <data name="CLI quick start" xml:space="preserve">
     <value>Γρήγορη εκκίνηση CLI</value>
@@ -319,7 +319,7 @@
     <value>Το &lt;code&gt;Dak&lt;/code&gt; του Debian εξυπηρετεί την κοινότητα για δεκαετίες. Το Apkg ακολουθεί διαφορετικό δρόμο — διαμορφωμένο από τη σύγχρονη CI/CD, τη βασική δομή του cloud και τα δηλωτικά εργαλεία. Και τα δύο έχουν πλεονεκτήματα. Και τα δύο έχουν συμβιβασμούς.</value>
   </data>
   <data name="Declarative &lt;code&gt;.aosproj&lt;/code&gt; files with MSBuild syntax. Files, deps, and scripts in one manifest — if you know &lt;code&gt;.csproj&lt;/code&gt;, you know packaging." xml:space="preserve">
-    <value>Δηλωτικά αρχεία `&lt;code&gt;.aosproj&lt;/code&gt;` με σύνταξη MSBuild. Αρχεία, εξαρτήσεις και σενάρια σε ένα manifest — αν γνωρίζετε `&lt;code&gt;.csproj&lt;/code&gt;`, γνωρίζετε τη συσκευασία.</value>
+    <value>Δηλωτικά αρχεία &lt;code&gt;.aosproj&lt;/code&gt; με σύνταξη MSBuild. Αρχεία, εξαρτήσεις και σενάρια σε ένα manifest — αν γνωρίζετε &lt;code&gt;.csproj&lt;/code&gt;, γνωρίζετε τη συσκευασία.</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
     <value>Ακριβής δοκιμή ενσωμάτωσης με Authentik. Συμβατό με Okta.</value>
@@ -352,7 +352,7 @@
     <value>Εμπειρία Ανάπτυξης</value>
   </data>
   <data name="Developers describe package contents once, build Debian artifacts locally or in CI, push a &lt;code&gt;.apkg&lt;/code&gt; bundle, and let the server route packages into the right repositories." xml:space="preserve">
-    <value>Οι προγραμματιστές περιγράφουν το περιεχόμενο των πακέτων μία φορά, δημιουργούν τα αρтефакτα Debian τοπικά ή μέσω CI, μεταφορτώνουν ένα δεσμευμένο αρχείο &lt;code&gt;.apkg&lt;/code&gt; και επιτρέπουν στον εξυπηρετητή να κατευθύνει τα πακέτα στα κατάλληλα αποθετήρια.</value>
+    <value>Οι προγραμματιστές περιγράφουν το περιεχόμενο των πακέτων μία φορά, δημιουργούν τα τεχνουργήματα Debian τοπικά ή μέσω CI, μεταφορτώνουν ένα δεσμευμένο αρχείο &lt;code&gt;.apkg&lt;/code&gt; και επιτρέπουν στον εξυπηρετητή να κατευθύνει τα πακέτα στα κατάλληλα αποθετήρια.</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
     <value>Σελίδα Συζητήσεων</value>
@@ -415,7 +415,7 @@
     <value>Ό,τι χρειάζεται για τη δημοσίευση ενός αποθετηρίου APT.</value>
   </data>
   <data name="Export static artifacts for nginx, caddy, or rsync to edge nodes. APT clients anywhere get &lt;code&gt;apt update &amp;&amp; apt install&lt;/code&gt; — no proprietary agents, no custom tooling." xml:space="preserve">
-    <value>Εξαγωγή στατικών στοιχείων για nginx, caddy ή rsync σε κόμβους περιφέρειας. Οι πελάτες APT παντού λαμβάνουν &lt;code&gt;apt update &amp;&amp; apt install&lt;/code&gt; — χωρίς προπαραγγελιέντες πράκτορες, χωρίς ειδικά εργαλεία.</value>
+    <value>Εξαγωγή στατικών στοιχείων για nginx, caddy ή rsync σε κόμβους περιφέρειας. Οι πελάτες APT παντού λαμβάνουν &lt;code&gt;apt update &amp;&amp; apt install&lt;/code&gt; — χωρίς ιδιόκτητους πράκτορες, χωρίς ειδικά εργαλεία.</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>Συχνές Ερωτήσεις</value>
@@ -478,7 +478,7 @@
     <value>Πλήρως Αποσυνδεδεμένο</value>
   </data>
   <data name="GPG Web of Trust with in-person Key Signing Parties. Trust is fully decentralized — no single authority controls the keyring." xml:space="preserve">
-    <value>GPG Web of Trust με εκ των υστέρων συναθροίσεις υπογραφής κλειδιών. Η εμπιστοσύνη είναι πλήρως αποκεντρωμένη — καμία ενιαία αρχή δεν ελέγχει το αρχείο κλειδιών.</value>
+    <value>GPG Web of Trust με δια ζώσης συναντήσεις υπογραφής κλειδιών. Η εμπιστοσύνη είναι πλήρως αποκεντρωμένη — καμία ενιαία αρχή δεν ελέγχει το αρχείο κλειδιών.</value>
   </data>
   <data name="Generate &lt;code&gt;.deb&lt;/code&gt; packages with Debian control metadata and maintainer scripts produced from the project file." xml:space="preserve">
     <value>Δημιουργήστε πακέτα &lt;code&gt;.deb&lt;/code&gt; με μεταδεδομένα ελέγχου Debian και σενάρια συντήρησης που παράγονται από το αρχείο του έργου.</value>
@@ -634,7 +634,7 @@
     <value>Δημιουργία στατικών αρχείων για nginx, caddy, rsync ή περιφερειακή διανομή.</value>
   </data>
   <data name="Mirror sync, repository composition, signing, export, and garbage collection are split into independent jobs. Published clients keep reading the last signed primary bucket while new metadata is being prepared." xml:space="preserve">
-    <value>Η συγχρονισμένη ανάκλαση, η σύνθεση αποθετηρίου, η υπογραφή, η εξαγωγή και ο καθαρισμός ακέραιων στοιχείων χωρίζονται σε ανεξάρτητα εργασίες. Οι δημοσιευμένοι πελάτες συνεχίζουν να διαβάζουν το τελευταίο υπογεγραμμένο κύριο δοχείο ενώ προετοιμάζονται τα νέα μεταδεδομένα.</value>
+    <value>Η συγχρονισμένη ανάκλαση, η σύνθεση αποθετηρίου, η υπογραφή, η εξαγωγή και ο συλλογή απορριμμάτων χωρίζονται σε ανεξάρτητα εργασίες. Οι δημοσιευμένοι πελάτες συνεχίζουν να διαβάζουν το τελευταίο υπογεγραμμένο κύριο δοχείο ενώ προετοιμάζονται τα νέα μεταδεδομένα.</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Τα μοντέλα ελέγχονται στην πλευρά του πελάτη και του διακομιστή βάσει των σημειώσεων δεδομένων.</value>
@@ -745,7 +745,7 @@
     <value>Ανίχνευση και συγχρονισμός δικαιωμάτων</value>
   </data>
   <data name="Portable publishing bundles with a manifest plus one or more &lt;code&gt;.deb&lt;/code&gt; files for multiple suites and architectures." xml:space="preserve">
-    <value>Φορητά αρχεία δημοσίευσης με ένα εκφραστή και ένα ή περισσότερα αρχεία &lt;code&gt;.deb&lt;/code&gt; για πολλές εκδόσεις και αρχιτεκτονικές.</value>
+    <value>Φορητά αρχεία δημοσίευσης με ένα μανιφέστο και ένα ή περισσότερα αρχεία &lt;code&gt;.deb&lt;/code&gt; για πολλές εκδόσεις και αρχιτεκτονικές.</value>
   </data>
   <data name="Powered by AnduinOS" xml:space="preserve">
     <value>Διαθέτει AnduinOS</value>
@@ -781,7 +781,7 @@
     <value>Ποιότητα Πύλης</value>
   </data>
   <data name="Quick Start" xml:space="preserve">
-    <value>Γρήγορη Ξεκινώντας</value>
+    <value>Γρήγορη εκκίνηση</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Εξουσιοδότηση RBAC</value>
@@ -841,7 +841,7 @@
     <value>Ασφάλεια και Εμπιστοσύνη</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>Αυτοσχεδιασμένη Επικράτηση</value>
+    <value>Αυτοφιλοξενία</value>
   </data>
   <data name="Serve &lt;code&gt;InRelease&lt;/code&gt;, &lt;code&gt;Release&lt;/code&gt;, &lt;code&gt;Packages.gz&lt;/code&gt;, &lt;code&gt;Contents&lt;/code&gt;, certificates, and pool files from Debian-style URLs." xml:space="preserve">
     <value>Διαχείριση των αρχείων &lt;code&gt;InRelease&lt;/code&gt;, &lt;code&gt;Release&lt;/code&gt;, &lt;code&gt;Packages.gz&lt;/code&gt;, &lt;code&gt;Contents&lt;/code&gt;, πιστοποιητικών και pool από διευθύνσεις URL στυλ Debian.</value>
@@ -997,7 +997,7 @@
     <value>Ανέβασμα πακέτων &lt;code&gt;.deb&lt;/code&gt; που αντικαθιστούν τις εγγραφές ροής (upstream) με βάση το όνομα πακέτου και την αρχιτεκτονική στο τελικό δημοσιευμένο bucket.</value>
   </data>
   <data name="Upstream mirror ingestion" xml:space="preserve">
-    <value>Ανάρρωση ανοιχτών καθρεφτών</value>
+    <value>Εισαγωγή ανάντη καθρεφτών</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>Χρήση</value>
@@ -1006,7 +1006,7 @@
     <value>Χρησιμοποιήστε το ως θεμέλιο για το SaaS σας, ως backend για την εφαρμογή του κινητού σας, ως εταιρική ιστοσελίδα ή ως προσωπικό ιστολόγιο. Οι δυνατότητες είναι ατελείωτες.</value>
   </data>
   <data name="Use local accounts or OIDC, grant repository permissions, and publish from CI with scoped API keys." xml:space="preserve">
-    <value>Χρησιμοποιήστε τοπικούς λογαριασμούς ή OIDC, παραχωρήστε δικαιώματα αποθετηρίου και δημοσιεύστε από το CI με API keys εμβεληمند.</value>
+    <value>Χρησιμοποιήστε τοπικούς λογαριασμούς ή OIDC, παραχωρήστε δικαιώματα αποθετηρίου και δημοσιεύστε από το CI με API keys περιορισμένης εμβέλειας.</value>
   </data>
   <data name="View jobs" xml:space="preserve">
     <value>Εμφάνιση εργασιών</value>
@@ -1075,4 +1075,7 @@
     <value>είναι Ελεύθερο Λογισμικό</value>
   </data>
 
+  <data name="Buildd farm compiles natively on real hardware. Cron-driven &lt;code&gt;apt-ftparchive&lt;/code&gt; regenerates indexes — packages wait hours in &lt;code&gt;incoming&lt;/code&gt; before publication." xml:space="preserve">
+    <value>Μια συστοιχία Buildd μεταγλωττίζει εγγενώς σε πραγματικό υλικό. Το &lt;code&gt;apt-ftparchive&lt;/code&gt; μέσω cron αναδημιουργεί τα ευρετήρια — τα πακέτα περιμένουν ώρες στο &lt;code&gt;incoming&lt;/code&gt; πριν από τη δημοσίευση.</value>
+  </data>
 </root>

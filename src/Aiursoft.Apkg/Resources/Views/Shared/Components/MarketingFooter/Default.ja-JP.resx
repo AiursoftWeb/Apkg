@@ -28,13 +28,13 @@
     <value>コミュニティ</value>
   </data>
   <data name="Contributions" xml:space="preserve">
-    <value>貢献</value>
+    <value>コントリビューション</value>
   </data>
   <data name="Documentation" xml:space="preserve">
     <value>ドキュメント</value>
   </data>
   <data name="Get Started" xml:space="preserve">
-    <value>はじめに</value>
+    <value>はじめる</value>
   </data>
   <data name="Github" xml:space="preserve">
     <value>GitHub</value>
@@ -61,4 +61,13 @@
     <value>ソースコード</value>
   </data>
 
+  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
+    <value>Apkg は、署名済み Debian リポジトリ、アップストリームミラー、および &lt;code&gt;.apkg&lt;/code&gt; 公開ワークフロー向けの APT リポジトリサーバー兼パッケージングツールチェーンです。</value>
+  </data>
+  <data name=".aosproj Format" xml:space="preserve">
+    <value>.aosproj 形式</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>ライセンス</value>
+  </data>
 </root>

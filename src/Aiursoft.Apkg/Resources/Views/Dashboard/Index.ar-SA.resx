@@ -178,10 +178,10 @@
     <value>بحث</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories</value>
+    <value>ابحث في &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; حزمة عبر &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; مستودعات نشطة</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository</value>
+    <value>ابحث في &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; حزمة عبر &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; مستودع نشط</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>ابحث عن الحزم (مثل curl, python3, vim…)</value>
@@ -244,4 +244,7 @@
     <value>‹ السابق</value>
   </data>
 
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>أضف مستودعًا إلى ملف &lt;code&gt;sources.list&lt;/code&gt; وشغّل &lt;code&gt;apt update&lt;/code&gt; للبدء.</value>
+  </data>
 </root>

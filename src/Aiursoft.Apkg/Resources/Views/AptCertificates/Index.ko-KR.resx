@@ -67,4 +67,7 @@
     <value>인증서란 무엇인가요?</value>
   </data>
 
+  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
+    <value>인증서 &lt;strong&gt;{0}&lt;/strong&gt;을(를) 삭제하시겠습니까? 이 인증서를 사용하는 모든 저장소가 손상됩니다!</value>
+  </data>
 </root>

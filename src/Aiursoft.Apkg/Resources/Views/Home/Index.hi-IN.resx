@@ -31,7 +31,7 @@
     <value>.apkg प्रकाशन</value>
   </data>
   <data name="&lt;code&gt;Buildd&lt;/code&gt; farm compiles natively on real hardware. Cron-driven &lt;code&gt;apt-ftparchive&lt;/code&gt; regenerates indexes — packages wait hours in &lt;code&gt;incoming&lt;/code&gt; before publication." xml:space="preserve">
-    <value>&lt;code&gt;Buildd&lt;/code&gt; फार्म वास्तविक हार्डवेयर पर नेटिवली कम्पाइल करता है। क्राउन-संचालित &lt;code&gt;apt-ftparchive&lt;/code&gt; सूचकांकों को पुनर्जनित करता है — पुरावें प्रकाशन से पहले घंटों तक &lt;code&gt;incoming&lt;/code&gt; में प्रतीक्षा करती हैं।</value>
+    <value>&lt;code&gt;Buildd&lt;/code&gt; फार्म वास्तविक हार्डवेयर पर नेटिवली कम्पाइल करता है। Cron-संचालित &lt;code&gt;apt-ftparchive&lt;/code&gt; सूचकांकों को पुनर्जनित करता है — पैकेज प्रकाशन से पहले घंटों तक &lt;code&gt;incoming&lt;/code&gt; में प्रतीक्षा करती हैं।</value>
   </data>
   <data name="&lt;code&gt;sudo apkg&lt;/code&gt; cannot run directly because root&apos;s PATH does not include &lt;code&gt;~/.dotnet/tools&lt;/code&gt;. Create a symlink once and it works permanently:" xml:space="preserve">
     <value>&lt;code&gt;sudo apkg&lt;/code&gt; सीधे चलाया नहीं जा सकता क्योंकि रूट के PATH में &lt;code&gt;~/.dotnet/tools&lt;/code&gt; शामिल नहीं है। सिंबॉलिक लिंक (symlink) एक बार बनाएं और यह स्थायी रूप से काम करेगा:</value>
@@ -94,7 +94,7 @@
     <value>प्रशासक वेब यूआई से रिपॉजिटरीज, अपस्ट्रीम मिरर, साइनिंग सर्टिफिकेट, एपीआई की, पैकेज अपलोड इतिहास, बैकग्राउंड जॉब्स, अनुमतियाँ, उपयोगकर्ता और वैश्विक सेटिंग्स प्रबंधित कर सकते हैं।</value>
   </data>
   <data name="After sync and signing, machines consume the repository with normal APT source files and &lt;code&gt;apt install&lt;/code&gt; commands." xml:space="preserve">
-    <value>सिंक और साइनअप के बाद, मशीनें सामान्य APT स्रोत फ़ाइलों और &lt;code&gt;apt install&lt;/code&gt; कमांड्स के साथ रिपॉजिटरी का उपयोग करती हैं।</value>
+    <value>सिंक और साइनिंग (हस्ताक्षर) के बाद, मशीनें सामान्य APT स्रोत फ़ाइलों और &lt;code&gt;apt install&lt;/code&gt; कमांड्स के साथ रिपॉजिटरी का उपयोग करती हैं।</value>
   </data>
   <data name="Aiursoft Apkg" xml:space="preserve">
     <value>Aiursoft Apkg</value>
@@ -121,13 +121,13 @@
     <value>Apkg</value>
   </data>
   <data name="Apkg brings the full APT repository lifecycle into one server — mirror upstream archives, override packages locally, sign and promote atomically, then serve to client machines worldwide." xml:space="preserve">
-    <value>Apkg पूरे APT रिपॉजिटरी जीवनचक्र को एक सर्वर में लाता है — अवर스트्रीम आर्काइव को मिrror करें, पैकेज को स्थानीय रूप से ओवरराइड करें, परमाणु रूप से हस्ताक्षर करें और बढ़ावा दें, फिर पूरी दुनिया में क्लाइंट मशीनों को सर्व करें।</value>
+    <value>Apkg पूरे APT रिपॉजिटरी जीवनचक्र को एक सर्वर में लाता है — अपस्ट्रीम आर्काइव को मिरर करें, पैकेज को स्थानीय रूप से ओवरराइड करें, परमाणु रूप से हस्ताक्षर करें और बढ़ावा दें, फिर पूरी दुनिया में क्लाइंट मशीनों को सर्व करें।</value>
   </data>
   <data name="Apkg dashboard showing package repository management" xml:space="preserve">
     <value>पैकेज रिपॉजिटरी प्रबंधन दिखाता Apkg डैशबोर्ड</value>
   </data>
   <data name="Apkg sits between upstream archives, package developers, and client machines. It turns mirror metadata and uploaded overrides into signed, stable repository snapshots." xml:space="preserve">
-    <value>Apkg अपस्ट्रीम आर्काइव्स, पैकेज डेवलपर्स और क्लाइंट मशीनों के बीच स्थित है। यह मिरर मेटाडेटा और अपलोड किए गए ओवरराइड्स को हस्ताक्षरित, स्थिर रепोसिटरी स्नैपशॉट में बदल देता है।</value>
+    <value>Apkg अपस्ट्रीम आर्काइव्स, पैकेज डेवलपर्स और क्लाइंट मशीनों के बीच स्थित है। यह मिरर मेटाडेटा और अपलोड किए गए ओवरराइड्स को हस्ताक्षरित, स्थिर रिपॉजिटरी स्नैपशॉट में बदल देता है।</value>
   </data>
   <data name="Architecture Philosophy" xml:space="preserve">
     <value>आर्किटेक्चर दार्शनिकता</value>
@@ -238,7 +238,7 @@
     <value>सीआई क्रॉस-कंपिलेशन amd64/arm64 पर उत्कृष्ट प्रदर्शन करता है, लेकिन डेबियन का नेटिव बिल्डर उन आर्किटेक्चर-विशिष्ट अनसंरचित व्यवहार (UB) को पकड़ता है जो क्रॉस-टूलचेन छोड़ देते हैं।</value>
   </data>
   <data name="CI cross-compilation with per-arch &lt;code&gt;Condition&lt;/code&gt; attributes. Real-time atomic pipeline — sync, sign, swap via &lt;code&gt;rename(2)&lt;/code&gt;. Clients never see half-written metadata." xml:space="preserve">
-    <value>प्रति-आर्किटेक्चर `&lt;code&gt;Condition&lt;/code&gt;` विशेषताओं के साथ CI क्रॉस-कंपाइलेशन। रीयल-टाइम अटॉमिक पाइपलाइन — `&lt;code&gt;rename(2)&lt;/code&gt;` के माध्यम से सिंक, साइन, स्विप। क्लाइंट्स कभी भी अधूरी मेटाडेटा नहीं देखते हैं।</value>
+    <value>प्रति-आर्किटेक्चर &lt;code&gt;Condition&lt;/code&gt; विशेषताओं के साथ CI क्रॉस-कंपाइलेशन। रीयल-टाइम अटॉमिक पाइपलाइन — &lt;code&gt;rename(2)&lt;/code&gt; के माध्यम से सिंक, साइन, स्विप। क्लाइंट्स कभी भी अधूरी मेटाडेटा नहीं देखते हैं।</value>
   </data>
   <data name="CLI quick start" xml:space="preserve">
     <value>सीएलआई क्विक स्टार्ट</value>
@@ -259,7 +259,7 @@
     <value>सख्त यूनिट परीक्षणों के साथ आता है, जिससे टेस्ट-ड्रिवन डेवलपमेंट आसान हो जाता है।</value>
   </data>
   <data name="Command line flow" xml:space="preserve">
-    <value>कमांड लाइन流程</value>
+    <value>कमांड लाइन वर्कफ़्लो</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>व्यापक प्रलेखन</value>
@@ -316,7 +316,7 @@
     <value>दिन 1 तैयार</value>
   </data>
   <data name="Debian&apos;s &lt;code&gt;Dak&lt;/code&gt; has served the community for decades. Apkg takes a different path — shaped by modern CI/CD, cloud infrastructure, and declarative tooling. Both have strengths. Both have trade-offs." xml:space="preserve">
-    <value>Debian&apos;s &lt;code&gt;Dak&lt;/code&gt; has served the community for decades. Apkg takes a different path — shaped by modern CI/CD, cloud infrastructure, and declarative tooling. Both have strengths. Both have trade-offs.</value>
+    <value>डेबियन के &lt;code&gt;Dak&lt;/code&gt; ने दशकों तक समुदाय की सेवा की है। Apkg एक अलग रास्ता अपनाता है — जो आधुनिक CI/CD, क्लाउड इन्फ्रास्ट्रक्चर और घोषणात्मक टूलिंग पर आधारित है। दोनों की अपनी ताकतें हैं और दोनों के अपने समझौते हैं।</value>
   </data>
   <data name="Declarative &lt;code&gt;.aosproj&lt;/code&gt; files with MSBuild syntax. Files, deps, and scripts in one manifest — if you know &lt;code&gt;.csproj&lt;/code&gt;, you know packaging." xml:space="preserve">
     <value>MSBuild सिंटैक्स के साथ घोषणात्मक &lt;code&gt;.aosproj&lt;/code&gt; फाइलें। एक मॅनिफेस्ट में फाइलें, डिपेंडेंसी और स्क्रिप्ट — अगर आप &lt;code&gt;.csproj&lt;/code&gt; जानते हैं, तो आप पैकेजिंग जानते हैं।</value>
@@ -352,16 +352,16 @@
     <value>विकासकर्मी अनुभव</value>
   </data>
   <data name="Developers describe package contents once, build Debian artifacts locally or in CI, push a &lt;code&gt;.apkg&lt;/code&gt; bundle, and let the server route packages into the right repositories." xml:space="preserve">
-    <value>डेवलपर्स पैकेज के содержаниयों का एक बार वर्णन करते हैं, स्थानीय रूप से या CI में Debian आर्टिफैक्ट्स बनाते हैं, एक &lt;code&gt;.apkg&lt;/code&gt; बंडल धक्का देते हैं, और सर्वर को पैकेजों को सही रिपॉजिटरी में रूट करने देते हैं।</value>
+    <value>डेवलपर्स पैकेज की सामग्री का एक बार वर्णन करते हैं, स्थानीय रूप से या CI में Debian आर्टिफैक्ट्स बनाते हैं, एक &lt;code&gt;.apkg&lt;/code&gt; बंडल धक्का देते हैं, और सर्वर को पैकेजों को सही रिपॉजिटरी में रूट करने देते हैं।</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
     <value>चर्चा पृष्ठ</value>
   </data>
   <data name="Distribution" xml:space="preserve">
-    <value>विितरण</value>
+    <value>वितरण</value>
   </data>
   <data name="Distribution Infrastructure" xml:space="preserve">
-    <value>विितर ाररचना</value>
+    <value>वितरण इन्फ्रास्ट्रक्चर</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
     <value>डॉकर नेटिव</value>
@@ -736,7 +736,7 @@
     <value>&lt;code&gt;.deb&lt;/code&gt; फ़ाइलों को &lt;code&gt;.apkg&lt;/code&gt; आर्काइव में पैक करें और इसे डेवलपर शेल या CI पाइपलाइन से एपीआई की का उपयोग करके अपलोड करें।</value>
   </data>
   <data name="Pack multiple .deb files into one .apkg bundle with a manifest. Push to any APKG server." xml:space="preserve">
-    <value>एक मैनIFEST के साथ कई .deb फ़ाइलों को एक .apkg बंडल में पैक करें। किसी भी APKG सर्वर पर पश करें।</value>
+    <value>एक मैनिफेस्ट के साथ कई .deb फ़ाइलों को एक .apkg बंडल में पैक करें। किसी भी APKG सर्वर पर पश करें।</value>
   </data>
   <data name="Packaging" xml:space="preserve">
     <value>पैकेजिंग</value>
@@ -850,13 +850,13 @@
     <value>आत्मविश्वास के साथ शिफ्ट करें</value>
   </data>
   <data name="Ship Debian packages at scale." xml:space="preserve">
-    <value>विस्तार पर डेबियन पैकेज विित करें।</value>
+    <value>बड़े पैमाने पर डेबियन पैकेज वितरित करें।</value>
   </data>
   <data name="Sign pending buckets and promote them to primary." xml:space="preserve">
     <value>लंबित बकेट्स पर हस्ताक्षर करें और उन्हें प्राथमिक बना दें।</value>
   </data>
   <data name="Signed APT hosting" xml:space="preserve">
-    <value>संकेतित एपीटी होस्टिंग</value>
+    <value>हस्ताक्षरित APT होस्टिंग</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>सरल और आसान</value>
@@ -973,7 +973,7 @@
     <value>समय क्षेत्र-जागरूक क्षेत्र</value>
   </data>
   <data name="Track upstream suites and components as metadata snapshots, then compose downstream repositories from those mirror buckets." xml:space="preserve">
-    <value>मेटाडेटा 스냅शॉट के रूप में अपस्ट्रीम सूट और कंपोनेंट्स को ट्रैक करें, फिर उन मिरर बकेट्स से डाउनस्ट्रीम रेपोजिटरी बनाएं।</value>
+    <value>मेटाडेटा स्नैपशॉट के रूप में अपस्ट्रीम सूट और कंपोनेंट्स को ट्रैक करें, फिर उन मिरर बकेट्स से डाउनस्ट्रीम रेपोजिटरी बनाएं।</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>उत्पादन-ग्रेड एप्लिकेशन जैसे AnduinOS, StatHub, और Warp द्वारा विश्वास किया गया। हम सिर्फ इस कोड को साझा नहीं करते; हम अपने पूरे व्यवसाय को इस पर चलाते हैं।</value>
@@ -982,7 +982,7 @@
     <value>पैकेजिंग को एक काली कला से मानक सॉफ्टवेयर इंजीनियरिंग में बदलता है।</value>
   </data>
   <data name="Two Ways to Run a Repository" xml:space="preserve">
-    <value>रिपॉजिटरी चला करने के दो तरीके</value>
+    <value>रिपॉजिटरी चलाने के दो तरीके</value>
   </data>
   <data name="Ubuntu:" xml:space="preserve">
     <value>यूबंटू:</value>
@@ -997,7 +997,7 @@
     <value>अंतिम प्रकाशित बकेट में पैकेज नाम और आर्किटेक्चर द्वारा अपस्ट्रीम एंट्री को प्रतिस्थापित करने वाले &lt;code&gt;.deb&lt;/code&gt; पैकेज अपलोड करें।</value>
   </data>
   <data name="Upstream mirror ingestion" xml:space="preserve">
-    <value>अपस्ट्रीम मिरर इनगेश्चन</value>
+    <value>अपस्ट्रीम मिरर इन्जेशन</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>प्रयोग</value>
@@ -1009,7 +1009,7 @@
     <value>स्थानीय खातों या OIDC का उपयोग करें, रिपॉजिटरी अनुमतियाँ दें, और सीमांकित API कुंजियों के साथ CI से प्रकाशित करें।</value>
   </data>
   <data name="View jobs" xml:space="preserve">
-    <value>नौकरियाँ देखें</value>
+    <value>जॉब्स देखें</value>
   </data>
   <data name="View on GitHub" xml:space="preserve">
     <value>GitHub पर देखें</value>
@@ -1074,5 +1074,4 @@
   <data name="is Free Software" xml:space="preserve">
     <value>मुक्त सॉफ्टवेयर है</value>
   </data>
-
 </root>

@@ -82,7 +82,7 @@
     <value>الصورة</value>
   </data>
   <data name="Local accounts are enabled by default. Set AppSettings:AuthProvider to OIDC and fill the OIDC section when you want to delegate sign-in to an identity provider." xml:space="preserve">
-    <value>الحسابات المحلية مفعَّلة افتراضيًا. اضبط AppSettings:AuthProvider على OIDC وملأ قسم OIDC عندما تريد تفويض تسجيل الدخول إلى مزود هوية.</value>
+    <value>الحسابات المحلية مفعَّلة افتراضيًا. اضبط AppSettings:AuthProvider على OIDC واملأ قسم OIDC عندما تريد تفويض تسجيل الدخول إلى مزود هوية.</value>
   </data>
   <data name="Open the `.sln` file in the project path." xml:space="preserve">
     <value>افتح ملف `.sln` في مسار المشروع.</value>

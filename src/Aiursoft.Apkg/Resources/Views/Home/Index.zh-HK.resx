@@ -22,7 +22,7 @@
     <value>「Fire-and-forget」支援長時間執行的任務（例如電郵或AI），並配備用於佇列管理、平行處理及取消的GUI。</value>
   </data>
   <data name="&quot;Traditional Debian packaging scatters package definition across half a dozen files — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — each in its own arcane dialect. I designed &lt;code&gt;.aosproj&lt;/code&gt; to replace all of that with a single declarative manifest. Structured XML makes dependency graphs trivially parseable by both humans and CI machines. CI pipelines collapse to &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;. It turns Linux distribution packaging from a black art into standard software engineering.&quot;" xml:space="preserve">
-    <value>傳統 Debian 打包方式將套件定義分散於半打檔案中——&lt;code&gt;control&lt;/code&gt;、&lt;code&gt;rules&lt;/code&gt;、&lt;code&gt;install&lt;/code&gt;、&lt;code&gt;changelog&lt;/code&gt;、&lt;code&gt;compat&lt;/code&gt;——每個檔案各有其深奧的語法。我設計了 &lt;code&gt;.aosproj&lt;/code&gt; 以單一宣告式 manifest 取代所有這些檔案。結構化 XML 使人類與 CI 機器都能輕鬆解析相依性圖表。CI 流水線簡化為 &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;。這將 Linux 發行版打包從黑魔法轉化為標準軟體工程。</value>
+    <value>傳統 Debian 打包方式將套件定義分散於半打檔案中——&lt;code&gt;control&lt;/code&gt;、&lt;code&gt;rules&lt;/code&gt;、&lt;code&gt;install&lt;/code&gt;、&lt;code&gt;changelog&lt;/code&gt;、&lt;code&gt;compat&lt;/code&gt;——每個檔案各有其深奧的語法。我設計了 &lt;code&gt;.aosproj&lt;/code&gt; 以單一宣告式清單 取代所有這些檔案。結構化 XML 使人類與 CI 機器都能輕鬆解析相依性圖表。CI 流水線簡化為 &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;。這將 Linux 發行版打包從黑魔法轉化為標準軟體工程。</value>
   </data>
   <data name=".NET Global Tool" xml:space="preserve">
     <value>.NET 全域工具</value>
@@ -40,13 +40,13 @@
     <value>&lt;code&gt;sudo apkg&lt;/code&gt; 預設無法直接使用，因為 root 的 PATH 環境變數中未包含 &lt;code&gt;~/.dotnet/tools&lt;/code&gt;。只需建立一次符號連結，即可永久生效：</value>
   </data>
   <data name="&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; is battle-tested infrastructure that has delivered Debian to millions for over two decades. &lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; does not aim to replace it — it trades some of that generality for a modern, CI-native, cloud-deployable APT repository that a small team can operate." xml:space="preserve">
-    <value>&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; 系經過實戰考驗嘅基礎設施，過去二十幾載已為千千萬萬用戶提供 Debian。&lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; 並無意取代佢——而係以部分通用性，換取現代化、原生支援 CI、可部署於雲端嘅 APT 儲存庫，令小團隊亦能輕鬆運作。</value>
+    <value>&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; 是經過實戰考驗的基礎設施，過去二十多年來已為數百萬用戶提供 Debian。&lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; 並無意取代它——而是以部分通用性，換取現代化、原生支援 CI、可部署於雲端的 APT 儲存庫，讓小團隊亦能輕鬆運作。</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>內建嘅角色存取控制（RBAC）系統，用於精細嘅權限管理。</value>
+    <value>內建基於角色的存取控制（RBAC）系統，用於精細的權限管理。</value>
   </data>
   <data name="A complete solution for user authentication and profile management right out of the box." xml:space="preserve">
-    <value>一個完整嘅用戶驗證同檔案管理解決方案，開箱即用。</value>
+    <value>開箱即用的完整用戶驗證與個人資料管理解決方案。</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>一個完整的用戶身分驗證和個人資料管理解決方案。</value>
@@ -55,10 +55,10 @@
     <value>一個聲明式專案文件，統一定義檔案、資料夾、腳本、相依項目、systemd 服務、套件系列及架構。</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>完全響應式佈局，喺桌面同流動裝置上都睇落好靚。</value>
+    <value>完全響應式佈局，在桌面及流動裝置上均呈現出色效果。</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>一個現代化、功能豐富且高度可擴展嘅基礎，為您嘅下一個網頁應用程式提供強大支援。</value>
+    <value>現代化、功能豐富且高度可擴展的基礎架構，為您的下一個網頁應用程式提供強大支援。</value>
   </data>
   <data name="A single command to install the APKG client and start managing your APT packages." xml:space="preserve">
     <value>一條指令即可安裝APKG客戶端並開始管理你的APT套件。</value>
@@ -106,7 +106,7 @@
     <value>Aiursoft Template</value>
   </data>
   <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
-    <value>Aiursoft Template 係我哋企業項目嘅不二之選！佢專為開發者打造，輕量之餘功能強大。我哋可以跳過所有驗證同用戶管理嘅樣板代碼。</value>
+    <value>Aiursoft Template 是我們企業項目的首選！它專為開發者打造，輕量且功能強大，讓我們可以跳過所有驗證與用戶管理的樣板代碼。</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>所有依賴項都會自動註冊，並可隨時透過構造函數注入使用。</value>
@@ -169,7 +169,7 @@
     <value>自動 UTC/本地時間轉換</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
-    <value>自動化、人工智能驅動嘅翻譯，支援 28 種語言，助您拓展全球市場。</value>
+    <value>自動化、人工智能驅動的翻譯，支援 28 種語言，助您拓展全球市場。</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>自動，AI驅動的28種語言翻譯。</value>
@@ -202,7 +202,7 @@
     <value>建置與管線</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
-    <value>一次建構，随处執行。完全容器化架構。</value>
+    <value>一次建構，隨處執行。完全容器化架構。</value>
   </data>
   <data name="Build safely." xml:space="preserve">
     <value>安全構建。</value>
@@ -319,10 +319,10 @@
     <value>第一天就準備就緒</value>
   </data>
   <data name="Debian&apos;s &lt;code&gt;Dak&lt;/code&gt; has served the community for decades. Apkg takes a different path — shaped by modern CI/CD, cloud infrastructure, and declarative tooling. Both have strengths. Both have trade-offs." xml:space="preserve">
-    <value>Debian 嘅 &lt;code&gt;Dak&lt;/code&gt; 已經為社區服務咗幾十年。Apkg 選擇咗另一條路徑——由現代化 CI/CD、雲端基礎設施同聲明式工具塑造成型。兩者各有優勢，亦各有取捨。</value>
+    <value>Debian 的 &lt;code&gt;Dak&lt;/code&gt; 已為社群服務數十年。Apkg 選擇了另一條路徑——由現代化 CI/CD、雲端基礎設施與聲明式工具塑造成型。兩者各有優勢，亦各有取捨。</value>
   </data>
   <data name="Declarative &lt;code&gt;.aosproj&lt;/code&gt; files with MSBuild syntax. Files, deps, and scripts in one manifest — if you know &lt;code&gt;.csproj&lt;/code&gt;, you know packaging." xml:space="preserve">
-    <value>採用 MSBuild 語法嘅聲明式 &lt;code&gt;.aosproj&lt;/code&gt; 檔案。將檔案、相依項目同腳本整合喺一份 manifest 入面——如果你識得 &lt;code&gt;.csproj&lt;/code&gt;，你就會打包啦。</value>
+    <value>採用 MSBuild 語法的聲明式 &lt;code&gt;.aosproj&lt;/code&gt; 檔案。將檔案、相依項目與腳本整合在一份清單中——只要熟悉 &lt;code&gt;.csproj&lt;/code&gt;，就能輕鬆打包。</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
     <value>深度整合測試與 Authentik。相容 Okta。</value>
@@ -334,7 +334,7 @@
     <value>預設 SQLite 資料庫，無需設定</value>
   </data>
   <data name="Describe packages once in a declarative &lt;code&gt;.aosproj&lt;/code&gt; file. No fragile post-install scripts, no per-distro boilerplate — just files, folders, dependencies, and services." xml:space="preserve">
-    <value>在聲明式 &lt;code&gt;.aosproj&lt;/code&gt; 檔案中一次描述套件。無需易碎的事後安裝腳本，亦無需針對不同發行版的样板代碼——只需檔案、資料夾、依賴項及服務。</value>
+    <value>在聲明式 &lt;code&gt;.aosproj&lt;/code&gt; 檔案中一次描述套件。無需脆弱的安裝後腳本，亦無需針對不同發行版的樣板程式碼——只需檔案、資料夾、依賴項及服務。</value>
   </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>為每個人而設，由初學者至專家皆適用。</value>
@@ -361,7 +361,7 @@
     <value>討論頁面</value>
   </data>
   <data name="Distribution" xml:space="preserve">
-    <value>發行版</value>
+    <value>分發</value>
   </data>
   <data name="Distribution Infrastructure" xml:space="preserve">
     <value>分發基礎設施</value>
@@ -466,7 +466,7 @@
     <value>由 &lt;code&gt;.aosproj&lt;/code&gt; 到 &lt;code&gt;apt install&lt;/code&gt;。</value>
   </data>
   <data name="From the Architect" xml:space="preserve">
-    <value>來自建築師</value>
+    <value>來自架構師</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
     <value>完整 RBAC</value>
@@ -481,7 +481,7 @@
     <value>完全離線</value>
   </data>
   <data name="GPG Web of Trust with in-person Key Signing Parties. Trust is fully decentralized — no single authority controls the keyring." xml:space="preserve">
-    <value>GPG 信任網絡配合實體簽署會。信任機制完全去中心化——沒有任何單一權威機構控制鑰匙圈。</value>
+    <value>GPG 信任網絡配合實體簽署會。信任機制完全去中心化——沒有任何單一權威機構控制金鑰環。</value>
   </data>
   <data name="Generate &lt;code&gt;.deb&lt;/code&gt; packages with Debian control metadata and maintainer scripts produced from the project file." xml:space="preserve">
     <value>由項目檔產生 Debian 控制元數據及維護腳本，生成 &lt;code&gt;.deb&lt;/code&gt; 套件。</value>
@@ -526,10 +526,10 @@
     <value>你好世界！</value>
   </data>
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
-    <value>以下係一啲你可能想搵嘅答案。</value>
+    <value>以下為您可能正在尋找的常見解答。</value>
   </data>
   <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
-    <value>等我哋社群嘅開發者同你分享下。</value>
+    <value>來聽聽我們社群開發者的分享。</value>
   </data>
   <data name="High Quality" xml:space="preserve">
     <value>高質素</value>
@@ -568,7 +568,7 @@
     <value>包含教學指南</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>包含豐富嘅文檔同實用例子，讓你快速上手。</value>
+    <value>包含豐富的文件與實用範例，助您快速上手。</value>
   </data>
   <data name="Install" xml:space="preserve">
     <value>安裝</value>
@@ -592,13 +592,13 @@
     <value>互操作性</value>
   </data>
   <data name="Is it free to use Aiursoft Template?" xml:space="preserve">
-    <value>使用 Aiursoft Template 係咪免費㗎？</value>
+    <value>使用 Aiursoft Template 是否免費？</value>
   </data>
   <data name="Join Discussions" xml:space="preserve">
     <value>參與討論</value>
   </data>
   <data name="Join our community and start building today!" xml:space="preserve">
-    <value>加入我哋嘅社群，立即開始構建！</value>
+    <value>加入我們的社群，立即開始構建！</value>
   </data>
   <data name="Join our growing community of developers building the next generation of web applications." xml:space="preserve">
     <value>加入我們不斷壯大的開發者社區，共同打造下一代網絡應用程式。</value>
@@ -733,7 +733,7 @@
     <value>優化的 Docker 與 K8s 設定</value>
   </data>
   <data name="Or configure it permanently:" xml:space="preserve">
-    <value>或者永久設定佢：</value>
+    <value>或者永久設定它：</value>
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>開箱即用</value>
@@ -766,7 +766,7 @@
     <value>預設的開發/生產環境管線</value>
   </data>
   <data name="Production-hardened on the same infrastructure that powers AnduinOS package delivery. Battle-tested mirror ingestion, signing pipelines, and atomic snapshot promotion." xml:space="preserve">
-    <value>採用與 AnduinOS 套件分發相同的基礎架構，經生產環境驗證。鏡像匯入、簽名流水線及原子快照推廣均已經實戰考驗。</value>
+    <value>採用與 AnduinOS 套件分發相同的基礎架構，經生產環境驗證。鏡像匯入、簽名流水線及原子快照提升均已經實戰考驗。</value>
   </data>
   <data name="Publish atomically." xml:space="preserve">
     <value>原子發佈。</value>
@@ -883,7 +883,7 @@
     <value>智能深色模式會根據用戶的系統設定自動調整。</value>
   </data>
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>智能深色模式，會自動適應使用者嘅系統設定。</value>
+    <value>智能深色模式，會自動適應使用者的系統設定。</value>
   </data>
   <data name="Snapshot Pipeline" xml:space="preserve">
     <value>快照管線</value>
@@ -1012,7 +1012,7 @@
     <value>用法</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
-    <value>你可以將佢作為你 SaaS 嘅基礎、流動應用嘅後端、公司網站，或者個人網誌。可能性係無窮無盡嘅。</value>
+    <value>您可以將它作為 SaaS 基礎、流動應用後端、企業網站或個人網誌，應用場景無限可能。</value>
   </data>
   <data name="Use local accounts or OIDC, grant repository permissions, and publish from CI with scoped API keys." xml:space="preserve">
     <value>使用本地帳戶或 OIDC，授予倉庫權限，並使用具有作用域的 API 金鑰從 CI 發佈。</value>
@@ -1030,10 +1030,10 @@
     <value>歡迎</value>
   </data>
   <data name="What do I need to get started?" xml:space="preserve">
-    <value>我需要準備啲咩先可以開始？</value>
+    <value>開始使用需要準備甚麼？</value>
   </data>
   <data name="What our developers say" xml:space="preserve">
-    <value>我哋嘅開發者點樣講</value>
+    <value>開發者評價</value>
   </data>
   <data name="Where Apkg shines:" xml:space="preserve">
     <value>Apkg 的優勢所在：</value>
@@ -1045,19 +1045,19 @@
     <value>為何選擇 Aiursoft Template？</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>點解要用 Aiursoft 模板？</value>
+    <value>為何選擇 Aiursoft 模板？</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
   </data>
   <data name="Yes, Aiursoft Template is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
-    <value>係嘅，Aiursoft Template 係完全免費同開源嘅，採用 MIT 許可證。你可以用喺個人同商業項目度，唔使畀任何費用。</value>
+    <value>是的，Aiursoft Template 採用 MIT 授權條款，完全免費且開源。您可免費用於個人及商業項目。</value>
   </data>
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>你可以透過 GitHub Discussions 獲得社群支援。請瀏覽我們的</value>
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
-    <value>你需要安裝 .NET 10 SDK、npm 同你鍾意嘅 IDE，例如 Visual Studio 或者 JetBrains Rider。完整嘅設定指南可以喺我哋嘅說明文件度搵到。</value>
+    <value>您需要安裝 .NET 10 SDK、npm 及慣用的 IDE（例如 Visual Studio 或 JetBrains Rider）。完整的設定指南可於我們的文件中查閱。</value>
   </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>您的企業用戶無需重複註冊。</value>

@@ -37,4 +37,10 @@
     <value>Essayez le tableau de bord</value>
   </data>
 
+  <data name="Issues" xml:space="preserve">
+    <value>Problèmes</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Tableau de bord</value>
+  </data>
 </root>

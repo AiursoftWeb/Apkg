@@ -67,4 +67,7 @@
     <value>¿Qué es un certificado?</value>
   </data>
 
+  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
+    <value>¿Estás seguro de que quieres eliminar el certificado &lt;strong&gt;{0}&lt;/strong&gt;? ¡Esto hará que dejen de funcionar todos los repositorios que lo utilizan!</value>
+  </data>
 </root>

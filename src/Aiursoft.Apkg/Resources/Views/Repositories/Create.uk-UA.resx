@@ -58,7 +58,7 @@
     <value>Якщо підключено до дзеркала, цей репозиторій надаватиме пакунки з цього первинного джерела.</value>
   </data>
   <data name="If linked, this repository&apos;s Packages index is seeded from the mirror during every Repository Sync. ApkgDebPackages for the same package name and architecture override the mirror version." xml:space="preserve">
-    <value>Якщо пов’язано, індекс Packages цього репозиторію ініціалізується з дзеркала під час кожного синхронізування репозиторію. АпкDebPackages з тією ж назвою та архітектурою пакунка замінюють версію з дзеркала.</value>
+    <value>Якщо пов’язано, індекс Packages цього репозиторію ініціалізується з дзеркала під час кожного синхронізування репозиторію. ApkgDebPackages з тією ж назвою та архітектурою пакунка замінюють версію з дзеркала.</value>
   </data>
   <data name="If linked, this repository&apos;s Packages index is seeded from the mirror during every Repository Sync. LocalPackages for the same package name and architecture override the mirror version." xml:space="preserve">
     <value>Якщо пов’язано, індекс Packages цього сховища заповнюється з дзеркала під час кожного синхронізування сховища. LocalPackages з тим самим ім’ям пакета та архітектурою мають пріоритет над версією з дзеркала.</value>

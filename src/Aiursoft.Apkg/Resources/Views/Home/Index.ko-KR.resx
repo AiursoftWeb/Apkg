@@ -52,7 +52,7 @@
     <value>사용자 인증 및 프로필 관리에 대한 완전한 솔루션입니다.</value>
   </data>
   <data name="A declarative project file that defines files, folders, scripts, dependencies, systemd services, suites, and architectures — all in one place." xml:space="preserve">
-    <value>파일, 폴더, 스크립트, 종속성, systemd 서비스,_SUITE_, 아키텍처 등을 한곳에서 정의하는 선언형 프로젝트 파일입니다.</value>
+    <value>파일, 폴더, 스크립트, 종속성, systemd 서비스,스위트, 아키텍처 등을 한곳에서 정의하는 선언형 프로젝트 파일입니다.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
     <value>데스크톱과 모바일 기기 모두에서 훌륭하게 보이는 완전 반응형 레이아웃.</value>
@@ -238,7 +238,7 @@
     <value>내장 관리 패널</value>
   </data>
   <data name="CI cross-compilation excels on amd64/arm64, but Debian&apos;s native Buildd catches architecture-specific UB that cross-toolchains miss." xml:space="preserve">
-    <value>CI 크로스 컴파일은 amd64/arm64에서 강점을 보이지만, Debain의 네이티브 빌드드(Buildd)는 크로스 툴체인이 놓치는 아키텍처별 UB를 잡아냅니다.</value>
+    <value>CI 크로스 컴파일은 amd64/arm64에서 강점을 보이지만, Debian의 네이티브 Buildd는 크로스 툴체인이 놓치는 아키텍처별 UB를 잡아냅니다.</value>
   </data>
   <data name="CI cross-compilation with per-arch &lt;code&gt;Condition&lt;/code&gt; attributes. Real-time atomic pipeline — sync, sign, swap via &lt;code&gt;rename(2)&lt;/code&gt;. Clients never see half-written metadata." xml:space="preserve">
     <value>아키텍처별 &lt;code&gt;Condition&lt;/code&gt; 특성을 활용한 CI 크로스 컴파일. &lt;code&gt;rename(2)&lt;/code&gt;을 통해 동기화, 서명, 스왑을 수행하는 실시간 원자성 파이프라인. 클라이언트는 미완성 메타데이터를 결코 보지 않습니다.</value>
@@ -376,7 +376,7 @@
     <value>Docker를 사용한 간편 배포</value>
   </data>
   <data name="Download .NET SDK" xml:space="preserve">
-    <value>다운로드 .NET SDK</value>
+    <value>.NET SDK 다운로드</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>동적 내비게이션 바</value>
@@ -418,7 +418,7 @@
     <value>APT 리포지토리를 게시하는 데 필요한 모든 것.</value>
   </data>
   <data name="Export static artifacts for nginx, caddy, or rsync to edge nodes. APT clients anywhere get &lt;code&gt;apt update &amp;&amp; apt install&lt;/code&gt; — no proprietary agents, no custom tooling." xml:space="preserve">
-    <value>엔지니엑스, 캐디 또는 리신크를 통해 에지 노드로 정적 아티팩트를 내보냅니다. 전 세계 어디에 있는 APT 클라이언트든 &lt;code&gt;apt update &amp;&amp; apt install&lt;/code&gt; 명령으로 패키지를 설치할 수 있습니다. 독점 에이전트나 별도의 도구 없이도 활용 가능합니다.</value>
+    <value>nginx, caddy 또는 rsync를 통해 에지 노드로 정적 아티팩트를 내보냅니다. 전 세계 어디에 있는 APT 클라이언트든 &lt;code&gt;apt update &amp;&amp; apt install&lt;/code&gt; 명령으로 패키지를 설치할 수 있습니다. 독점 에이전트나 별도의 도구 없이도 활용 가능합니다.</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>자주 묻는 질문</value>
@@ -466,7 +466,7 @@
     <value>&lt;code&gt;.aosproj&lt;/code&gt;에서 &lt;code&gt;apt install&lt;/code&gt;까지.</value>
   </data>
   <data name="From the Architect" xml:space="preserve">
-    <value>아키텍처에서</value>
+    <value>아키텍트의 말</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
     <value>전체 RBAC</value>
@@ -538,7 +538,7 @@
     <value>Horizon 포함됨</value>
   </data>
   <data name="Host signed Debian package repositories, mirror upstream Ubuntu archives, and publish distribution-specific package overrides without asking client machines to run fragile post-install scripts." xml:space="preserve">
-    <value>서명된 Debian 패키지 저장소를 호스팅하고, Upstream Ubuntu 아카이브를 거울 복사하며, 클라이언트 기계에 불안정한 설치 후 스크립트를 실행하도록 요구하지 않고 배포판별 패키지 덮어쓰기를 게시합니다.</value>
+    <value>서명된 Debian 패키지 저장소를 호스팅하고, 업스트림 Ubuntu 아카이브를 미러링하고, 클라이언트 기계에 불안정한 설치 후 스크립트를 실행하도록 요구하지 않고 배포판별 패키지 덮어쓰기를 게시합니다.</value>
   </data>
   <data name="Host, manage, and distribute .deb packages with a modern NuGet-like experience. Powered by APKG." xml:space="preserve">
     <value>.deb 패키지를 현대적인 NuGet 유사 환경에서 호스팅, 관리 및 배포하세요. APKG가 지원합니다.</value>
@@ -979,7 +979,7 @@
     <value>시간대 인식 필드</value>
   </data>
   <data name="To use &lt;code&gt;sudo apkg&lt;/code&gt;, make the dotnet tools path available to root:" xml:space="preserve">
-    <value>`sudo apkg`를 사용하려면, dotnet 도구 경로를 루트에서 사용할 수 있도록 설정하십시오.</value>
+    <value>&lt;code&gt;sudo apkg&lt;/code&gt;를 사용하려면, dotnet 도구 경로를 루트에서 사용할 수 있도록 설정하십시오.</value>
   </data>
   <data name="Track upstream suites and components as metadata snapshots, then compose downstream repositories from those mirror buckets." xml:space="preserve">
     <value>메타데이터 스냅샷으로 업스트림 스위트 및 구성 요소를 추적한 후, 해당 미러 버킷에서 다운스트림 저장소를 구성합니다.</value>

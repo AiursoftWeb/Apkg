@@ -43,7 +43,7 @@
     <value>서명 인증서</value>
   </data>
   <data name="Suite" xml:space="preserve">
-    <value>Suite</value>
+    <value>스위트</value>
   </data>
   <data name="The {0} cannot exceed {1} characters." xml:space="preserve">
     <value>{0}은(는) {1}자를 초과할 수 없습니다.</value>

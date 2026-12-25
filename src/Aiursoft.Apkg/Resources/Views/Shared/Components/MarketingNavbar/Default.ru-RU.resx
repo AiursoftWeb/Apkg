@@ -37,4 +37,10 @@
     <value>Попробуйте панель управления</value>
   </data>
 
+  <data name="Issues" xml:space="preserve">
+    <value>Задачи</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Панель управления</value>
+  </data>
 </root>

@@ -154,4 +154,7 @@
     <value>개</value>
   </data>
 
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>미러 &lt;strong&gt;{0}&lt;/strong&gt;을(를) 삭제하시겠습니까?</value>
+  </data>
 </root>

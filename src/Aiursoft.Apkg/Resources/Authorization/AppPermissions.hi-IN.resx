@@ -46,7 +46,7 @@
     <value>उपयोगकर्ता खातों को स्थायी रूप से हटाने की अनुमति देता है।</value>
   </data>
   <data name="Allows uploading ApkgDebPackages to repositories that have AllowAnyoneToUpload disabled." xml:space="preserve">
-    <value>AllowAnyoneToUpload विकृत रिपॉज़िटरी में ApkgDebPackages अपलोड करने की अनुमति देता है।</value>
+    <value>जिन रिपॉजिटरी में AllowAnyoneToUpload अक्षम है, उनमें ApkgDebPackages अपलोड करने की अनुमति देता है।</value>
   </data>
   <data name="Allows uploading LocalPackages to repositories that have AllowAnyoneToUpload disabled." xml:space="preserve">
     <value>AllowAnyoneToUpload अक्षम करने वाले रिपॉजिटरी में LocalPackages अपलोड करने की अनुमति देता है।</value>
@@ -106,7 +106,7 @@
     <value>ग्लोबल सेटिंग्स प्रबंधित करें</value>
   </data>
   <data name="Manage Mirrors" xml:space="preserve">
-    <value>दर्पण प्रबंधित करें</value>
+    <value>मिरर प्रबंधित करें</value>
   </data>
   <data name="Manage Repositories" xml:space="preserve">
     <value>भंडार प्रबंधित करें</value>
