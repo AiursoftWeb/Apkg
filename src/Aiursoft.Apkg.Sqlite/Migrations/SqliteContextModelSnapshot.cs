@@ -15,7 +15,7 @@ namespace Aiursoft.Apkg.Sqlite.Migrations
         protected override void BuildModel(ModelBuilder modelBuilder)
         {
 #pragma warning disable 612, 618
-            modelBuilder.HasAnnotation("ProductVersion", "10.0.15");
+            modelBuilder.HasAnnotation("ProductVersion", "10.0.16");
 
             modelBuilder.Entity("Aiursoft.Apkg.Entities.ApkgAppStreamApplication", b =>
                 {
@@ -135,6 +135,10 @@ namespace Aiursoft.Apkg.Sqlite.Migrations
                         .HasColumnType("TEXT");
 
                     b.Property<string>("Description")
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("Extras")
+                        .IsRequired()
                         .HasColumnType("TEXT");
 
                     b.Property<string>("Filename")

@@ -190,15 +190,26 @@ public abstract class ApkgDbContext(DbContextOptions options) : IdentityDbContex
             .HasForeignKey(a => a.ApkgAppStreamApplicationId)
             .OnDelete(DeleteBehavior.Cascade);
 
+        var extrasComparer = new ValueComparer<Dictionary<string, string>>(
+            (c1, c2) => c1 != null && c2 != null && c1.Count == c2.Count && c1.All(pair => c2.ContainsKey(pair.Key) && c2[pair.Key] == pair.Value),
+            c => c.Aggregate(0, (a, v) => HashCode.Combine(a, v.Key.GetHashCode(), v.Value.GetHashCode())),
+            c => c.ToDictionary(entry => entry.Key, entry => entry.Value));
+
         builder.Entity<AptPackage>()
             .Property(p => p.Extras)
             .HasConversion(
                 v => Newtonsoft.Json.JsonConvert.SerializeObject(v),
                 v => Newtonsoft.Json.JsonConvert.DeserializeObject<Dictionary<string, string>>(v) ?? new Dictionary<string, string>(),
-                new ValueComparer<Dictionary<string, string>>(
-                    (c1, c2) => c1 != null && c2 != null && c1.Count == c2.Count && c1.All(pair => c2.ContainsKey(pair.Key) && c2[pair.Key] == pair.Value),
-                    c => c.Aggregate(0, (a, v) => HashCode.Combine(a, v.Key.GetHashCode(), v.Value.GetHashCode())),
-                    c => c.ToDictionary(entry => entry.Key, entry => entry.Value)));
+                extrasComparer);
+
+        builder.Entity<ApkgDebPackage>()
+            .Property(p => p.Extras)
+            .HasConversion(
+                v => Newtonsoft.Json.JsonConvert.SerializeObject(v),
+                v => string.IsNullOrWhiteSpace(v)
+                    ? new Dictionary<string, string>()
+                    : Newtonsoft.Json.JsonConvert.DeserializeObject<Dictionary<string, string>>(v) ?? new Dictionary<string, string>(),
+                extrasComparer);
     }
 
     public virtual Task MigrateAsync(CancellationToken cancellationToken)

@@ -1119,6 +1119,83 @@ public class DebBuilderTests
     }
 
     [TestMethod]
+    public void BuildControl_InheritsUpstreamEssentialPreDependsMultiArchProtectedImportantEnhances()
+    {
+        var project = new AosprojProject
+        {
+            PackageName = "base-files",
+            PackageVersion = "1:2.1.2+14ubuntu6-4+resolute",
+            PackageDescription = "AnduinOS base files"
+        };
+        var upstream = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            ["Essential"] = "yes",
+            ["Protected"] = "yes",
+            ["Important"] = "yes",
+            ["Pre-Depends"] = "awk",
+            ["Multi-Arch"] = "foreign",
+            ["Enhances"] = "base-passwd",
+            ["Priority"] = "required",
+            ["Section"] = "admin"
+        };
+
+        var control = DebBuilder.BuildControl(
+            project, project.PackageVersion, "amd64", ["libc6 (>= 2.34)"],
+            string.Empty, string.Empty, upstream);
+
+        Assert.IsTrue(control.Contains("Essential: yes\n") || control.Contains("Essential: yes\r\n"), control);
+        Assert.IsTrue(control.Contains("Protected: yes\n") || control.Contains("Protected: yes\r\n"), control);
+        Assert.IsTrue(control.Contains("Important: yes\n") || control.Contains("Important: yes\r\n"), control);
+        Assert.IsTrue(control.Contains("Pre-Depends: awk\n") || control.Contains("Pre-Depends: awk\r\n"), control);
+        Assert.IsTrue(control.Contains("Multi-Arch: foreign\n") || control.Contains("Multi-Arch: foreign\r\n"), control);
+        Assert.IsTrue(control.Contains("Enhances: base-passwd\n") || control.Contains("Enhances: base-passwd\r\n"), control);
+        Assert.IsTrue(control.Contains("Priority: required"), control);
+        Assert.IsTrue(control.Contains("Section: admin"), control);
+    }
+
+    [TestMethod]
+    public void BuildControl_SkipsMultiArchSameForArchitectureAll()
+    {
+        var project = new AosprojProject
+        {
+            PackageName = "derived-noarch",
+            PackageVersion = "1.0",
+            PackageDescription = "desc"
+        };
+        var upstreamSame = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            ["Multi-Arch"] = "same"
+        };
+        var upstreamForeign = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            ["Multi-Arch"] = "foreign"
+        };
+
+        var controlSame = DebBuilder.BuildControl(
+            project, project.PackageVersion, "all", [], string.Empty, string.Empty, upstreamSame);
+        var controlForeign = DebBuilder.BuildControl(
+            project, project.PackageVersion, "all", [], string.Empty, string.Empty, upstreamForeign);
+
+        Assert.IsFalse(controlSame.Contains("Multi-Arch:"), controlSame);
+        Assert.IsTrue(controlForeign.Contains("Multi-Arch: foreign"), controlForeign);
+    }
+
+    [TestMethod]
+    public void ConvertExactVersionsToGreaterOrEqual_ConvertsPreDependsToo()
+    {
+        var upstream = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        {
+            ["Pre-Depends"] = "awk (= 1.0), dpkg (= 1.22)",
+            ["Depends"] = "libc6 (= 2.39)"
+        };
+
+        DebBuilder.ConvertExactVersionsToGreaterOrEqual(upstream);
+
+        Assert.AreEqual("awk (>= 1.0), dpkg (>= 1.22)", upstream["Pre-Depends"]);
+        Assert.AreEqual("libc6 (>= 2.39)", upstream["Depends"]);
+    }
+
+    [TestMethod]
     public void AosprojSerializer_RecommendAndSuggest_RoundTrip()
     {
         var project = new AosprojProject

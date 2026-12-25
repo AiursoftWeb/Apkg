@@ -17,7 +17,7 @@ namespace Aiursoft.Apkg.MySql.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "10.0.15")
+                .HasAnnotation("ProductVersion", "10.0.16")
                 .HasAnnotation("Relational:MaxIdentifierLength", 64);
 
             MySqlModelBuilderExtensions.AutoIncrementColumns(modelBuilder);
@@ -146,6 +146,10 @@ namespace Aiursoft.Apkg.MySql.Migrations
                         .HasColumnType("longtext");
 
                     b.Property<string>("Description")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Extras")
+                        .IsRequired()
                         .HasColumnType("longtext");
 
                     b.Property<string>("Filename")

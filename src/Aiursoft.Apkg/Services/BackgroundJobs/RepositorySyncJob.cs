@@ -163,6 +163,7 @@ public class RepositorySyncJob(
             Provides = lp.Provides,
             Source = lp.Source,
             MultiArch = lp.MultiArch,
+            Extras = new Dictionary<string, string>(lp.Extras),
             Filename = lp.Filename,
             Size = lp.Size,
             MD5sum = lp.MD5sum ?? string.Empty,

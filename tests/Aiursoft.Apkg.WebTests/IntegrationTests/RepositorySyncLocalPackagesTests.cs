@@ -559,4 +559,48 @@ public class RepositorySyncLocalPackagesTests : TestBase
         Assert.IsTrue(pkg.IsVirtual,
             "A package with a new SHA256 (updated upstream) must start as IsVirtual=true; the binary has not been downloaded.");
     }
+
+    [TestMethod]
+    public async Task SyncJob_LocalPackageExtras_PreservedInBucketAndPackagesMetadata()
+    {
+        // Arrange: local override of an essential package (like base-files) with extra control fields
+        AddMirrorPackage("base-files", version: "14ubuntu6");
+        var lp = AddLocalPackage("base-files", version: "1:2.1.2+14ubuntu6-4+resolute");
+        lp.Priority = "required";
+        lp.Section = "admin";
+        lp.MultiArch = "foreign";
+        lp.Extras = new Dictionary<string, string>
+        {
+            ["Essential"] = "yes",
+            ["Pre-Depends"] = "awk",
+            ["Protected"] = "yes"
+        };
+        await _db.SaveChangesAsync();
+
+        // Act
+        var newBucket = await RunSyncAndGetNewBucket();
+
+        // Assert: AptPackage carries Extras and AptMetadataService emits them in Packages
+        var synced = await _db.AptPackages
+            .AsNoTracking()
+            .SingleAsync(p => p.BucketId == newBucket!.Id && p.Package == "base-files");
+
+        Assert.AreEqual("foreign", synced.MultiArch);
+        Assert.AreEqual("yes", synced.Extras["Essential"]);
+        Assert.AreEqual("awk", synced.Extras["Pre-Depends"]);
+        Assert.AreEqual("yes", synced.Extras["Protected"]);
+
+        var metadataService = GetService<AptMetadataService>();
+        await using var ms = new MemoryStream();
+        await using (var writer = new StreamWriter(ms, new System.Text.UTF8Encoding(false), leaveOpen: true))
+        {
+            await metadataService.WritePackageEntryAsync(writer, synced);
+        }
+
+        var stanza = System.Text.Encoding.UTF8.GetString(ms.ToArray());
+        Assert.IsTrue(stanza.Contains("Essential: yes"), stanza);
+        Assert.IsTrue(stanza.Contains("Pre-Depends: awk"), stanza);
+        Assert.IsTrue(stanza.Contains("Protected: yes"), stanza);
+        Assert.IsTrue(stanza.Contains("Multi-Arch: foreign"), stanza);
+    }
 }
