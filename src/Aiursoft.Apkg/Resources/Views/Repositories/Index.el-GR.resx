@@ -30,6 +30,9 @@
   <data name="Are you sure you want to delete repository" xml:space="preserve">
     <value>Είστε σίγουροι ότι θέλετε να διαγράψετε το αποθετήριο</value>
   </data>
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>Είστε βέβαιοι ότι θέλετε να διαγράψετε το αποθετήριο &lt;strong&gt;{0}&lt;/strong&gt;;</value>
+  </data>
   <data name="Browse Packages" xml:space="preserve">
     <value>Περιήγηση Πακέτων</value>
   </data>
@@ -109,7 +112,4 @@
     <value>Είτε το αρχείο Release του αποθετηρίου είναι υπογεγραμμένο με GPG. Οι πελάτες apt, που έχουν διαμορφωθεί με την παράμετρο &apos;signed-by=&apos; στο sources.list, θα απορρίπτουν αποθετήρια που δεν είναι υπογεγραμμένα ή υπογράφονται με το λάθος κλειδί.</value>
   </data>
 
-  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
-    <value>Είστε βέβαιοι ότι θέλετε να διαγράψετε το αποθετήριο &lt;strong&gt;{0}&lt;/strong&gt;;</value>
-  </data>
 </root>

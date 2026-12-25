@@ -33,6 +33,9 @@
   <data name="Are you sure you want to delete mirror" xml:space="preserve">
     <value>Aynayı silmek istediğinizden emin misiniz</value>
   </data>
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>&lt;strong&gt;{0}&lt;/strong&gt; aynasını silmek istediğinize emin misiniz?</value>
+  </data>
   <data name="Base URL" xml:space="preserve">
     <value>Temel URL</value>
   </data>

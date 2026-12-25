@@ -45,6 +45,9 @@
   <data name="Add a repository to your" xml:space="preserve">
     <value>Lisää arkisto omaan</value>
   </data>
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>Lisää varasto &lt;code&gt;sources.list&lt;/code&gt;-tiedostoon ja aja &lt;code&gt;apt update&lt;/code&gt; käynnistääksesi.</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Kaikki riippuvuudet rekisteröidään automaattisesti ja ne ovat aina saatavilla konstruktorin kautta tapahtuvan injektoinnin avulla.</value>
   </data>
@@ -178,10 +181,10 @@
     <value>Hae</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>Hae &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; paketista &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; aktiivisesta arkistosta</value>
+    <value>Hae &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; paketista &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; aktiivisesta arkistosta</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>Hae &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; paketista &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; aktiivisesta arkistosta</value>
+    <value>Hae &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; paketista &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; aktiivisesta arkistosta</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>Hae paketteja (esim. curl, python3, vim…)</value>

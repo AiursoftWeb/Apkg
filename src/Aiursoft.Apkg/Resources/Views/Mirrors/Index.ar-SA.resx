@@ -33,6 +33,9 @@
   <data name="Are you sure you want to delete mirror" xml:space="preserve">
     <value>هل أنت متأكد من رغبتك في حذف المرآة</value>
   </data>
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>هل أنت متأكد من رغبتك في حذف المرآة &lt;strong&gt;{0}&lt;/strong&gt;؟</value>
+  </data>
   <data name="Base URL" xml:space="preserve">
     <value>عنوان URL الأساسي</value>
   </data>
@@ -151,7 +154,4 @@
     <value>عناصر</value>
   </data>
 
-  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
-    <value>هل أنت متأكد من رغبتك في حذف المرآة &lt;strong&gt;{0}&lt;/strong&gt;؟</value>
-  </data>
 </root>

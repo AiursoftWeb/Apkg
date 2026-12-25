@@ -30,6 +30,9 @@
   <data name="Are you sure you want to delete repository" xml:space="preserve">
     <value>هل أنت متأكد من أنك تريد حذف المستودع</value>
   </data>
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>هل أنت متأكد من رغبتك في حذف المستودع &lt;strong&gt;{0}&lt;/strong&gt;؟</value>
+  </data>
   <data name="Browse Packages" xml:space="preserve">
     <value>تصفح الحزم</value>
   </data>
@@ -109,7 +112,4 @@
     <value>ما إذا كان ملف الإصدار الخاص بالمستودع موقعًا بتوقيع GPG. سترفض عملاء apt الذين تم تكوينهم باستخدام &apos;signed-by=&apos; في sources.list المستودعات غير الموقعة أو الموقعة بالمفتاح الخطأ.</value>
   </data>
 
-  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
-    <value>هل أنت متأكد من رغبتك في حذف المستودع &lt;strong&gt;{0}&lt;/strong&gt;؟</value>
-  </data>
 </root>

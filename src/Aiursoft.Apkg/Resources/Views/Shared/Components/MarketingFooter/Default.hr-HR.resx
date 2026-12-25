@@ -18,20 +18,44 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Github" xml:space="preserve">
+      <data name=".aosproj Format" xml:space="preserve">
+    <value>Format .aosproj</value>
+  </data>
+  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
+    <value>Apkg je APT poslužitelj repozitorija i alatni lanac za pakiranje potpisanih Debian repozitorija, upstream ogledala i &lt;code&gt;.apkg&lt;/code&gt; procesa objavljivanja.</value>
+  </data>
+  <data name="Contributions" xml:space="preserve">
+    <value>Doprinosi</value>
+  </data>
+  <data name="Documentation" xml:space="preserve">
+    <value>Dokumentacija</value>
+  </data>
+  <data name="Get Started" xml:space="preserve">
+    <value>Početak</value>
+  </data>
+  <data name="Github" xml:space="preserve">
     <value>Github</value>
   </data>
   <data name="Legal" xml:space="preserve">
     <value>Pravno</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>Licenca</value>
+  </data>
   <data name="Project" xml:space="preserve">
     <value>Projekt</value>
+  </data>
+  <data name="Report an Issue" xml:space="preserve">
+    <value>Prijavi problem</value>
   </data>
   <data name="Resources" xml:space="preserve">
     <value>Resursi</value>
   </data>
   <data name="Social" xml:space="preserve">
     <value>Društvene mreže</value>
+  </data>
+  <data name="Source Code" xml:space="preserve">
+    <value>Izvorni kod</value>
   </data>
 
 </root>

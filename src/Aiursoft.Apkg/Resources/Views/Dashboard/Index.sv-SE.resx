@@ -45,6 +45,9 @@
   <data name="Add a repository to your" xml:space="preserve">
     <value>Lägg till ett arkiv i dina</value>
   </data>
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>Lägg till ett paketarkiv i din &lt;code&gt;sources.list&lt;/code&gt; och kör &lt;code&gt;apt update&lt;/code&gt; för att komma igång.</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Alla beroenden registreras automatiskt och är alltid tillgängliga via konstruktorinjektion.</value>
   </data>
@@ -178,10 +181,10 @@
     <value>Sök</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>Sök bland &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; paket i &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; aktiva förråd</value>
+    <value>Sök bland &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; paket i &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; aktiva förråd</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>Sök bland &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; paket i &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; aktivt förråd</value>
+    <value>Sök bland &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; paket i &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; aktivt förråd</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>Sök paket (t.ex. curl, python3, vim…)</value>

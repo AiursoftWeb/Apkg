@@ -45,6 +45,9 @@
   <data name="Add a repository to your" xml:space="preserve">
     <value>Adăugați un depozit la</value>
   </data>
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>Adăugați un depozit în fișierul dvs. &lt;code&gt;sources.list&lt;/code&gt; și rulați &lt;code&gt;apt update&lt;/code&gt; pentru a începe.</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Toate dependențele sunt înregistrate automat și sunt întotdeauna disponibile prin injectare în constructor.</value>
   </data>
@@ -178,10 +181,10 @@
     <value>Caută</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>Căutați printre &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; pachete în &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; depozite active</value>
+    <value>Căutați printre &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; pachete în &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; depozite active</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>Căutați printre &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; pachete în &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; depozit activ</value>
+    <value>Căutați printre &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; pachete în &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; depozit activ</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>Caută pachete (de ex. curl, python3, vim…)</value>

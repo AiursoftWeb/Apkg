@@ -33,6 +33,9 @@
   <data name="Are you sure you want to delete mirror" xml:space="preserve">
     <value>Er du sikker på, at du vil slette spejlet</value>
   </data>
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>Er du sikker på, at du vil slette spejlingen &lt;strong&gt;{0}&lt;/strong&gt;?</value>
+  </data>
   <data name="Base URL" xml:space="preserve">
     <value>Base-URL</value>
   </data>

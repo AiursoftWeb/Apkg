@@ -30,6 +30,9 @@
   <data name="Are you sure you want to delete repository" xml:space="preserve">
     <value>Вы уверены, что хотите удалить репозиторий</value>
   </data>
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>Вы уверены, что хотите удалить репозиторий &lt;strong&gt;{0}&lt;/strong&gt;?</value>
+  </data>
   <data name="Browse Packages" xml:space="preserve">
     <value>Просмотр пакетов</value>
   </data>
@@ -109,7 +112,4 @@
     <value>Подписан ли Release-файл репозитория ключом GPG. Клиенты apt, настроенные с параметром &apos;signed-by=&apos; в sources.list, будут отклонять репозитории, которые не подписаны или подписаны неверным ключом.</value>
   </data>
 
-  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
-    <value>Вы уверены, что хотите удалить репозиторий &lt;strong&gt;{0}&lt;/strong&gt;?</value>
-  </data>
 </root>

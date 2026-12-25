@@ -24,6 +24,9 @@
   <data name="Are you sure you want to delete certificate" xml:space="preserve">
     <value>Вы уверены, что хотите удалить сертификат</value>
   </data>
+  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
+    <value>Вы уверены, что хотите удалить сертификат &lt;strong&gt;{0}&lt;/strong&gt;? Это нарушит работу всех репозиториев, использующих его!</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Отмена</value>
   </data>
@@ -67,7 +70,4 @@
     <value>Что такое сертификат?</value>
   </data>
 
-  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
-    <value>Вы уверены, что хотите удалить сертификат &lt;strong&gt;{0}&lt;/strong&gt;? Это нарушит работу всех репозиториев, использующих его!</value>
-  </data>
 </root>

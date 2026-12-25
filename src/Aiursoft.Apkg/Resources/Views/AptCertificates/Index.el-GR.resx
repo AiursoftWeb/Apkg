@@ -24,6 +24,9 @@
   <data name="Are you sure you want to delete certificate" xml:space="preserve">
     <value>Είστε σίγουροι ότι θέλετε να διαγράψετε το πιστοποιητικό</value>
   </data>
+  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
+    <value>Είστε βέβαιοι ότι θέλετε να διαγράψετε το πιστοποιητικό &lt;strong&gt;{0}&lt;/strong&gt;; Αυτό θα προκαλέσει βλάβη σε όλα τα αποθετήρια που το χρησιμοποιούν!</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
   </data>
@@ -67,7 +70,4 @@
     <value>Τι είναι ένα Πιστοποιητικό;</value>
   </data>
 
-  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
-    <value>Είστε βέβαιοι ότι θέλετε να διαγράψετε το πιστοποιητικό &lt;strong&gt;{0}&lt;/strong&gt;; Αυτό θα προκαλέσει βλάβη σε όλα τα αποθετήρια που το χρησιμοποιούν!</value>
-  </data>
 </root>

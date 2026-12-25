@@ -30,6 +30,9 @@
   <data name="Are you sure you want to delete repository" xml:space="preserve">
     <value>Sind Sie sicher, dass Sie das Repository löschen möchten?</value>
   </data>
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>Sind Sie sicher, dass Sie das Repository &lt;strong&gt;{0}&lt;/strong&gt; löschen möchten?</value>
+  </data>
   <data name="Browse Packages" xml:space="preserve">
     <value>Pakete durchsuchen</value>
   </data>
@@ -109,7 +112,4 @@
     <value>Gibt die Release-Datei des Repositorys eine GPG-Signatur auf. apt-Clients, die mit &apos;signed-by=&apos; in sources.list konfiguriert sind, lehnen Repositorys ohne Signatur oder mit dem falschen Schlüssel ab.</value>
   </data>
 
-  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
-    <value>Sind Sie sicher, dass Sie das Repository &lt;strong&gt;{0}&lt;/strong&gt; löschen möchten?</value>
-  </data>
 </root>

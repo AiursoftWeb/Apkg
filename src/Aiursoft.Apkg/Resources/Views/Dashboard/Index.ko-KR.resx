@@ -45,6 +45,9 @@
   <data name="Add a repository to your" xml:space="preserve">
     <value>리포지토리를 추가하세요</value>
   </data>
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>시작하려면 &lt;code&gt;sources.list&lt;/code&gt;에 저장소를 추가하고 &lt;code&gt;apt update&lt;/code&gt;를 실행하세요.</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>모든 종속성은 자동으로 등록되며 생성자 주입을 통해 항상 사용할 수 있습니다.</value>
   </data>
@@ -178,10 +181,10 @@
     <value>검색</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>&lt;strong class="text-white"&gt;{1}&lt;/strong&gt;개 활성 저장소의 &lt;strong class="text-white"&gt;{0}&lt;/strong&gt;개 패키지에서 검색</value>
+    <value>&lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt;개 활성 저장소의 &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt;개 패키지에서 검색</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>&lt;strong class="text-white"&gt;{1}&lt;/strong&gt;개 활성 저장소의 &lt;strong class="text-white"&gt;{0}&lt;/strong&gt;개 패키지에서 검색</value>
+    <value>&lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt;개 활성 저장소의 &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt;개 패키지에서 검색</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>패키지 검색 (예: curl, python3, vim…)</value>
@@ -244,7 +247,4 @@
     <value>‹ 이전</value>
   </data>
 
-  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
-    <value>시작하려면 &lt;code&gt;sources.list&lt;/code&gt;에 저장소를 추가하고 &lt;code&gt;apt update&lt;/code&gt;를 실행하세요.</value>
-  </data>
 </root>

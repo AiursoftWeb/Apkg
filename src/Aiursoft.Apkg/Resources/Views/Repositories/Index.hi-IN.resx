@@ -30,6 +30,9 @@
   <data name="Are you sure you want to delete repository" xml:space="preserve">
     <value>क्या आप वाकई रिपॉजिटरी को हटाना चाहते हैं</value>
   </data>
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>क्या आप वाकई रिपॉजिटरी &lt;strong&gt;{0}&lt;/strong&gt; को हटाना चाहते हैं?</value>
+  </data>
   <data name="Browse Packages" xml:space="preserve">
     <value>पैकेज ब्राउज़ करें</value>
   </data>
@@ -109,7 +112,4 @@
     <value>क्या रिपॉजिटरी का Release फ़ाइल GPG-हस्ताक्षरित है। sources.list में &apos;signed-by=&apos; के साथ कॉन्फ़िगर किए गए apt क्लाइंट हस्ताक्षरित नहीं होने वाले या गलत कुंजी से हस्ताक्षरित रिपॉजिटरीओं को अस्वीकार कर देंगे।</value>
   </data>
 
-  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
-    <value>क्या आप वाकई रिपॉजिटरी &lt;strong&gt;{0}&lt;/strong&gt; को हटाना चाहते हैं?</value>
-  </data>
 </root>

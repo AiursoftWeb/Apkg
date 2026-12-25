@@ -24,6 +24,9 @@
   <data name="Are you sure you want to delete certificate" xml:space="preserve">
     <value>Er du sikker på, at du vil slette certifikatet</value>
   </data>
+  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
+    <value>Er du sikker på, at du vil slette certifikatet &lt;strong&gt;{0}&lt;/strong&gt;? Dette vil ødelægge alle repositories, der bruger det!</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Annuller</value>
   </data>

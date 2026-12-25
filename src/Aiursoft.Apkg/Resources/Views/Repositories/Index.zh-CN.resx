@@ -30,6 +30,9 @@
   <data name="Are you sure you want to delete repository" xml:space="preserve">
     <value>您确定要删除存储库吗</value>
   </data>
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>您确定要删除仓库 &lt;strong&gt;{0}&lt;/strong&gt; 吗？</value>
+  </data>
   <data name="Browse Packages" xml:space="preserve">
     <value>浏览软件包</value>
   </data>
@@ -109,7 +112,4 @@
     <value>存储库的 Release 文件是否经过 GPG 签名。在 sources.list 中配置了 &apos;signed-by=&apos; 的 apt 客户端将拒绝未签名或使用错误密钥签名的存储库。</value>
   </data>
 
-  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
-    <value>您确定要删除仓库 &lt;strong&gt;{0}&lt;/strong&gt; 吗？</value>
-  </data>
 </root>

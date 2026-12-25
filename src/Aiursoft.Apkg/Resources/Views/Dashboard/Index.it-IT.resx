@@ -45,6 +45,9 @@
   <data name="Add a repository to your" xml:space="preserve">
     <value>Aggiungi un repository al tuo</value>
   </data>
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>Aggiungi un repository al tuo &lt;code&gt;sources.list&lt;/code&gt; ed esegui &lt;code&gt;apt update&lt;/code&gt; per iniziare.</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Tutte le dipendenze vengono registrate automaticamente e sono sempre disponibili tramite l&apos;iniezione tramite costruttore.</value>
   </data>
@@ -178,10 +181,10 @@
     <value>Cerca</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>Cerca tra &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; pacchetti in &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; repository attivi</value>
+    <value>Cerca tra &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; pacchetti in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; repository attivi</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>Cerca tra &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; pacchetti in &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; repository attivo</value>
+    <value>Cerca tra &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; pacchetti in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; repository attivo</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>Cerca pacchetti (es. curl, python3, vim…)</value>
