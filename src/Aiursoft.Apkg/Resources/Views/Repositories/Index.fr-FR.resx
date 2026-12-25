@@ -30,6 +30,9 @@
   <data name="Are you sure you want to delete repository" xml:space="preserve">
     <value>Êtes-vous sûr de vouloir supprimer le dépôt ?</value>
   </data>
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>Êtes-vous sûr de vouloir supprimer le dépôt &lt;strong&gt;{0}&lt;/strong&gt; ?</value>
+  </data>
   <data name="Browse Packages" xml:space="preserve">
     <value>Parcourir les packages</value>
   </data>
@@ -109,7 +112,4 @@
     <value>Indique si le fichier Release du dépôt est signé par GPG. Les clients apt configurés avec &apos;signed-by=&apos; dans sources.list rejetteront les dépôts non signés ou signés avec la mauvaise clé.</value>
   </data>
 
-  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
-    <value>Êtes-vous sûr de vouloir supprimer le dépôt &lt;strong&gt;{0}&lt;/strong&gt; ?</value>
-  </data>
 </root>

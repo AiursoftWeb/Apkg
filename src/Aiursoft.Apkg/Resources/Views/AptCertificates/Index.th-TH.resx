@@ -24,6 +24,9 @@
   <data name="Are you sure you want to delete certificate" xml:space="preserve">
     <value>คุณแน่ใจหรือไม่ว่าต้องการลบใบรับรอง</value>
   </data>
+  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
+    <value>คุณแน่ใจหรือไม่ว่าต้องการลบใบรับรอง &lt;strong&gt;{0}&lt;/strong&gt;? การดำเนินการนี้จะทำให้คลังทั้งหมดที่ใช้งานใบรับรองนี้เสียหาย!</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
   </data>
@@ -67,7 +70,4 @@
     <value>อะไรคือใบรับรอง?</value>
   </data>
 
-  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
-    <value>คุณแน่ใจหรือไม่ว่าต้องการลบใบรับรอง &lt;strong&gt;{0}&lt;/strong&gt;? การดำเนินการนี้จะทำให้คลังทั้งหมดที่ใช้งานใบรับรองนี้เสียหาย!</value>
-  </data>
 </root>

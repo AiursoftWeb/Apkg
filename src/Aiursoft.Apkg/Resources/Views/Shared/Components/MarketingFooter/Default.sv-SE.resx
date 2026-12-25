@@ -18,11 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Aiursoft" xml:space="preserve">
+      <data name=".aosproj Format" xml:space="preserve">
+    <value>.aosproj-format</value>
+  </data>
+  <data name="Aiursoft" xml:space="preserve">
     <value>Aiursoft</value>
   </data>
   <data name="Aiursoft Template - A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Aiursoft Template - En modern, funktionsrik och mycket utbyggbar grund för ditt nästa webbapplikationsprojekt.</value>
+  </data>
+  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
+    <value>Apkg är en APT-repositorieserver och en paketeringsverktygskedja för signade Debian-repositorier, uppströmspeglar och &lt;code&gt;.apkg&lt;/code&gt;-publiceringsflöden.</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>Gemenskap</value>
@@ -43,6 +49,9 @@
     <value>Juridik</value>
   </data>
   <data name="Licence" xml:space="preserve">
+    <value>Licens</value>
+  </data>
+  <data name="License" xml:space="preserve">
     <value>Licens</value>
   </data>
   <data name="Project" xml:space="preserve">

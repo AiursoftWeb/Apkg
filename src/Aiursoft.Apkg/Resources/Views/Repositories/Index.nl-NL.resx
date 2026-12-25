@@ -30,6 +30,9 @@
   <data name="Are you sure you want to delete repository" xml:space="preserve">
     <value>Weet u zeker dat u het repository wilt verwijderen?</value>
   </data>
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>Weet u zeker dat u de repository &lt;strong&gt;{0}&lt;/strong&gt; wilt verwijderen?</value>
+  </data>
   <data name="Browse Packages" xml:space="preserve">
     <value>Pakketten bekijken</value>
   </data>

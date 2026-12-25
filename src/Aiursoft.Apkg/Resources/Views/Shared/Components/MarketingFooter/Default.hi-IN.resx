@@ -18,11 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Aiursoft" xml:space="preserve">
+      <data name=".aosproj Format" xml:space="preserve">
+    <value>.aosproj प्रारूप</value>
+  </data>
+  <data name="Aiursoft" xml:space="preserve">
     <value>Aiursoft</value>
   </data>
   <data name="Aiursoft Template - A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Aiursoft Template - आपके अगले वेब एप्लिकेशन के लिए एक आधुनिक, सुविधा-संपन्न और अत्यधिक विस्तार योग्य आधार।</value>
+  </data>
+  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
+    <value>Apkg हस्ताक्षरित Debian रिपॉजिटरी, अपस्ट्रीम मिरर और &lt;code&gt;.apkg&lt;/code&gt; प्रकाशन वर्कफ़्लो के लिए एक APT रिपॉजिटरी सर्वर और पैकेजिंग टूलचेन है।</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>समुदाय</value>
@@ -45,6 +51,9 @@
   <data name="Licence" xml:space="preserve">
     <value>लाइसेंस</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>लाइसेंस</value>
+  </data>
   <data name="Project" xml:space="preserve">
     <value>प्रोजेक्ट</value>
   </data>
@@ -61,13 +70,4 @@
     <value>सोर्स कोड</value>
   </data>
 
-  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
-    <value>Apkg हस्ताक्षरित Debian रिपॉजिटरी, अपस्ट्रीम मिरर और &lt;code&gt;.apkg&lt;/code&gt; प्रकाशन वर्कफ़्लो के लिए एक APT रिपॉजिटरी सर्वर और पैकेजिंग टूलचेन है।</value>
-  </data>
-  <data name=".aosproj Format" xml:space="preserve">
-    <value>.aosproj प्रारूप</value>
-  </data>
-  <data name="License" xml:space="preserve">
-    <value>लाइसेंस</value>
-  </data>
 </root>

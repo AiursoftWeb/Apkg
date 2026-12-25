@@ -45,6 +45,9 @@
   <data name="Add a repository to your" xml:space="preserve">
     <value>Tilføj et depot til din</value>
   </data>
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>Tilføj et repository til din &lt;code&gt;sources.list&lt;/code&gt; og køre &lt;code&gt;apt update&lt;/code&gt; for at komme i gang.</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Alle afhængigheder registreres automatisk og er altid tilgængelige via konstruktor-injektion.</value>
   </data>
@@ -178,10 +181,10 @@
     <value>Søg</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>Søg på tværs af &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; pakker i &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; aktive repositories</value>
+    <value>Søg på tværs af &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; pakker i &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; aktive repositories</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>Søg på tværs af &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; pakker i &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; aktivt repository</value>
+    <value>Søg på tværs af &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; pakker i &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; aktivt repository</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>Søg efter pakker (f.eks. curl, python3, vim…)</value>

@@ -24,11 +24,17 @@
   <data name="Community" xml:space="preserve">
     <value>社区</value>
   </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>仪表板</value>
+  </data>
   <data name="Documentation" xml:space="preserve">
     <value>文档</value>
   </data>
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
+  </data>
+  <data name="Issues" xml:space="preserve">
+    <value>问题反馈</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>源代码</value>
@@ -37,10 +43,4 @@
     <value>前往仪表板</value>
   </data>
 
-  <data name="Issues" xml:space="preserve">
-    <value>问题反馈</value>
-  </data>
-  <data name="Dashboard" xml:space="preserve">
-    <value>仪表板</value>
-  </data>
 </root>

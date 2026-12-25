@@ -24,11 +24,17 @@
   <data name="Community" xml:space="preserve">
     <value>Cộng đồng</value>
   </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Bảng điều khiển</value>
+  </data>
   <data name="Documentation" xml:space="preserve">
     <value>Tài liệu</value>
   </data>
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
+  </data>
+  <data name="Issues" xml:space="preserve">
+    <value>Lỗi</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>Mã Nguồn</value>

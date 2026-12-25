@@ -45,6 +45,9 @@
   <data name="Add a repository to your" xml:space="preserve">
     <value>Add a repository to your</value>
   </data>
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started.</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>All dependencies are automatically registered and are always available via constructor injection.</value>
   </data>

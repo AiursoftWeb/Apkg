@@ -24,11 +24,17 @@
   <data name="Community" xml:space="preserve">
     <value>Κοινότητα</value>
   </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Πίνακας ελέγχου</value>
+  </data>
   <data name="Documentation" xml:space="preserve">
     <value>Τεκμηρίωση</value>
   </data>
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
+  </data>
+  <data name="Issues" xml:space="preserve">
+    <value>Ζητήματα</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>Πηγαίος κώδικας</value>
@@ -37,10 +43,4 @@
     <value>Δοκιμάστε τον πίνακα ελέγχου</value>
   </data>
 
-  <data name="Issues" xml:space="preserve">
-    <value>Ζητήματα</value>
-  </data>
-  <data name="Dashboard" xml:space="preserve">
-    <value>Πίνακας ελέγχου</value>
-  </data>
 </root>

@@ -30,6 +30,9 @@
   <data name="Are you sure you want to delete repository" xml:space="preserve">
     <value>คุณแน่ใจหรือไม่ว่าต้องการลบที่เก็บรหัส</value>
   </data>
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>คุณแน่ใจหรือไม่ว่าต้องการลบคลัง &lt;strong&gt;{0}&lt;/strong&gt;?</value>
+  </data>
   <data name="Browse Packages" xml:space="preserve">
     <value>ดูแพ็กเกจ</value>
   </data>
@@ -109,7 +112,4 @@
     <value>ตรวจสอบว่าไฟล์ Release ของ repository มีการลงนามด้วย GPG หรือไม่ ไคลเอนต์ apt ที่กำหนดค่าด้วย &apos;signed-by=&apos; ใน sources.list จะปฏิเสธ repository ที่ไม่มีลายเซ็นหรือลงนามด้วยคีย์ที่ไม่ถูกต้อง</value>
   </data>
 
-  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
-    <value>คุณแน่ใจหรือไม่ว่าต้องการลบคลัง &lt;strong&gt;{0}&lt;/strong&gt;?</value>
-  </data>
 </root>

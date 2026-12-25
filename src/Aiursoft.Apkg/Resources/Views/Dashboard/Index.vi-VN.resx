@@ -45,6 +45,9 @@
   <data name="Add a repository to your" xml:space="preserve">
     <value>Thêm một kho lưu trữ vào</value>
   </data>
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>Thêm một kho lưu trữ vào tệp &lt;code&gt;sources.list&lt;/code&gt; của bạn và chạy &lt;code&gt;apt update&lt;/code&gt; để bắt đầu.</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Tất cả các dependency đều được tự động đăng ký và luôn sẵn sàng để sử dụng thông qua constructor injection.</value>
   </data>
@@ -178,10 +181,10 @@
     <value>Tìm kiếm</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>Tìm kiếm trên &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; gói trong &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; kho lưu trữ đang hoạt động</value>
+    <value>Tìm kiếm trên &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; gói trong &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; kho lưu trữ đang hoạt động</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>Tìm kiếm trên &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; gói trong &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; kho lưu trữ đang hoạt động</value>
+    <value>Tìm kiếm trên &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; gói trong &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; kho lưu trữ đang hoạt động</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>Tìm kiếm gói (ví dụ: curl, python3, vim…)</value>

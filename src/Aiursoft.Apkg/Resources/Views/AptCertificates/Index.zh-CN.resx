@@ -24,6 +24,9 @@
   <data name="Are you sure you want to delete certificate" xml:space="preserve">
     <value>您确定要删除证书吗</value>
   </data>
+  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
+    <value>您确定要删除证书 &lt;strong&gt;{0}&lt;/strong&gt; 吗？这将导致所有使用它的仓库失效！</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>取消</value>
   </data>
@@ -67,7 +70,4 @@
     <value>什么是证书？</value>
   </data>
 
-  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
-    <value>您确定要删除证书 &lt;strong&gt;{0}&lt;/strong&gt; 吗？这将导致所有使用它的仓库失效！</value>
-  </data>
 </root>

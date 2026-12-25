@@ -45,6 +45,9 @@
   <data name="Add a repository to your" xml:space="preserve">
     <value>Fügen Sie ein Repository zu Ihren</value>
   </data>
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>Fügen Sie ein Repository zu Ihrer &lt;code&gt;sources.list&lt;/code&gt; hinzu und führen Sie &lt;code&gt;apt update&lt;/code&gt; aus, um zu beginnen.</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Alle Abhängigkeiten werden automatisch registriert und sind stets über Constructor Injection verfügbar.</value>
   </data>
@@ -178,10 +181,10 @@
     <value>Suchen</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>Durchsuchen Sie &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; Pakete in &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; aktiven Repositories</value>
+    <value>Durchsuchen Sie &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; Pakete in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; aktiven Repositories</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>Durchsuchen Sie &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; Pakete in &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; aktivem Repository</value>
+    <value>Durchsuchen Sie &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; Pakete in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; aktivem Repository</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>Pakete durchsuchen (z. B. curl, python3, vim…)</value>
@@ -244,7 +247,4 @@
     <value>‹ Zurück</value>
   </data>
 
-  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
-    <value>Fügen Sie ein Repository zu Ihrer &lt;code&gt;sources.list&lt;/code&gt; hinzu und führen Sie &lt;code&gt;apt update&lt;/code&gt; aus, um zu beginnen.</value>
-  </data>
 </root>

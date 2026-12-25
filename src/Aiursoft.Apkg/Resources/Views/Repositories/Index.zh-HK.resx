@@ -30,6 +30,9 @@
   <data name="Are you sure you want to delete repository" xml:space="preserve">
     <value>你確定要刪除儲存庫嗎</value>
   </data>
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>您確定要刪除儲存庫 &lt;strong&gt;{0}&lt;/strong&gt; 嗎？</value>
+  </data>
   <data name="Browse Packages" xml:space="preserve">
     <value>瀏覽套件</value>
   </data>
@@ -109,7 +112,4 @@
     <value>儲存庫的 Release 檔案是否經過 GPG 簽署。在 sources.list 中配置了 &apos;signed-by=&apos; 的 apt 用戶端，會拒絕未簽署或使用錯誤金鑰簽署的儲存庫。</value>
   </data>
 
-  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
-    <value>您確定要刪除儲存庫 &lt;strong&gt;{0}&lt;/strong&gt; 嗎？</value>
-  </data>
 </root>

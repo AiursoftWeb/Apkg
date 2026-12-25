@@ -24,11 +24,17 @@
   <data name="Community" xml:space="preserve">
     <value>المجتمع</value>
   </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>لوحة التحكم</value>
+  </data>
   <data name="Documentation" xml:space="preserve">
     <value>التوثيق</value>
   </data>
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
+  </data>
+  <data name="Issues" xml:space="preserve">
+    <value>المشكلات</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>الشيفرة المصدرية</value>
@@ -37,10 +43,4 @@
     <value>جرب لوحة التحكم</value>
   </data>
 
-  <data name="Issues" xml:space="preserve">
-    <value>المشكلات</value>
-  </data>
-  <data name="Dashboard" xml:space="preserve">
-    <value>لوحة التحكم</value>
-  </data>
 </root>

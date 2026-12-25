@@ -24,11 +24,17 @@
   <data name="Community" xml:space="preserve">
     <value>Comunidade</value>
   </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Painel de Controlo</value>
+  </data>
   <data name="Documentation" xml:space="preserve">
     <value>Documentação</value>
   </data>
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
+  </data>
+  <data name="Issues" xml:space="preserve">
+    <value>Problemas</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>Código Fonte</value>

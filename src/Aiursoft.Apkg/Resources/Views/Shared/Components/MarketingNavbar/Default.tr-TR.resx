@@ -24,11 +24,17 @@
   <data name="Community" xml:space="preserve">
     <value>Topluluk</value>
   </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Panel</value>
+  </data>
   <data name="Documentation" xml:space="preserve">
     <value>Dokümantasyon</value>
   </data>
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
+  </data>
+  <data name="Issues" xml:space="preserve">
+    <value>Sorunlar</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>Kaynak Kodu</value>

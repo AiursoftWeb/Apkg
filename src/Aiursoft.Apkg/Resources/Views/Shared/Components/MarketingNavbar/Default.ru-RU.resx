@@ -24,11 +24,17 @@
   <data name="Community" xml:space="preserve">
     <value>Сообщество</value>
   </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Панель управления</value>
+  </data>
   <data name="Documentation" xml:space="preserve">
     <value>Документация</value>
   </data>
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
+  </data>
+  <data name="Issues" xml:space="preserve">
+    <value>Задачи</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>Исходный код</value>
@@ -37,10 +43,4 @@
     <value>Попробуйте панель управления</value>
   </data>
 
-  <data name="Issues" xml:space="preserve">
-    <value>Задачи</value>
-  </data>
-  <data name="Dashboard" xml:space="preserve">
-    <value>Панель управления</value>
-  </data>
 </root>

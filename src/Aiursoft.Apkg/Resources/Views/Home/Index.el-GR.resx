@@ -207,6 +207,9 @@
   <data name="Build your next big thing," xml:space="preserve">
     <value>Δημιουργήστε το επόμενό σας μεγάλο πράγμα,</value>
   </data>
+  <data name="Buildd farm compiles natively on real hardware. Cron-driven &lt;code&gt;apt-ftparchive&lt;/code&gt; regenerates indexes — packages wait hours in &lt;code&gt;incoming&lt;/code&gt; before publication." xml:space="preserve">
+    <value>Μια συστοιχία Buildd μεταγλωττίζει εγγενώς σε πραγματικό υλικό. Το &lt;code&gt;apt-ftparchive&lt;/code&gt; μέσω cron αναδημιουργεί τα ευρετήρια — τα πακέτα περιμένουν ώρες στο &lt;code&gt;incoming&lt;/code&gt; πριν από τη δημοσίευση.</value>
+  </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
     <value>Κατασκευασμένο για μηχανικούς που ενδιαφέρονται για ποιότητα.</value>
   </data>
@@ -1075,7 +1078,4 @@
     <value>είναι Ελεύθερο Λογισμικό</value>
   </data>
 
-  <data name="Buildd farm compiles natively on real hardware. Cron-driven &lt;code&gt;apt-ftparchive&lt;/code&gt; regenerates indexes — packages wait hours in &lt;code&gt;incoming&lt;/code&gt; before publication." xml:space="preserve">
-    <value>Μια συστοιχία Buildd μεταγλωττίζει εγγενώς σε πραγματικό υλικό. Το &lt;code&gt;apt-ftparchive&lt;/code&gt; μέσω cron αναδημιουργεί τα ευρετήρια — τα πακέτα περιμένουν ώρες στο &lt;code&gt;incoming&lt;/code&gt; πριν από τη δημοσίευση.</value>
-  </data>
 </root>
