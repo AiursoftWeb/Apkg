@@ -136,6 +136,13 @@ public class ApkgDebPackage
     public string? MultiArch { get; set; }
     public string? OriginalMaintainer { get; set; }
 
+    /// <summary>
+    /// Additional Debian control fields not modeled as dedicated columns
+    /// (e.g., Essential, Pre-Depends, Protected, Important, Enhances).
+    /// Stored as a serialized JSON string in the database, matching <see cref="AptPackage.Extras"/>.
+    /// </summary>
+    public Dictionary<string, string> Extras { get; set; } = new();
+
     // ── File storage metadata ──
 
     /// <summary>

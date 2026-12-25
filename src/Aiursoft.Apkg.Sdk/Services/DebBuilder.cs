@@ -967,11 +967,33 @@ public class DebBuilder
                 sb.AppendLine($"{name}: {value}");
         }
 
+        void AppendUpstreamField(string name)
+        {
+            if (upstreamControl != null &&
+                upstreamControl.TryGetValue(name, out var value) &&
+                !string.IsNullOrWhiteSpace(value))
+            {
+                sb.AppendLine($"{name}: {value.Trim()}");
+            }
+        }
+
         sb.AppendLine($"Package: {p.PackageName}");
         sb.AppendLine($"Version: {resolvedVersion}");
         sb.AppendLine($"Architecture: {arch}");
         sb.AppendLine($"Maintainer: {(string.IsNullOrWhiteSpace(p.Maintainer) ? p.PackageAuthors : p.Maintainer)}");
         sb.AppendLine($"Installed-Size: __INSTALLED_SIZE__");
+        AppendUpstreamField("Essential");
+        AppendUpstreamField("Protected");
+        AppendUpstreamField("Important");
+        if (upstreamControl != null &&
+            upstreamControl.TryGetValue("Multi-Arch", out var upstreamMultiArch) &&
+            !string.IsNullOrWhiteSpace(upstreamMultiArch) &&
+            !(arch.Equals("all", StringComparison.OrdinalIgnoreCase) &&
+              upstreamMultiArch.Trim().Equals("same", StringComparison.OrdinalIgnoreCase)))
+        {
+            sb.AppendLine($"Multi-Arch: {upstreamMultiArch.Trim()}");
+        }
+        AppendUpstreamField("Pre-Depends");
         if (depends.Count > 0)
             sb.AppendLine($"Depends: {string.Join(", ", depends)}");
 
@@ -985,6 +1007,7 @@ public class DebBuilder
             : upstreamControl?.GetValueOrDefault("Suggests") ?? string.Empty;
         if (!string.IsNullOrWhiteSpace(effectiveSuggests))
             sb.AppendLine($"Suggests: {effectiveSuggests}");
+        AppendUpstreamField("Enhances");
 
         // The last matching local declaration overrides upstream.
         AppendRelationship("Provides", p.Provides, p.ProvidesOverrides);
@@ -1024,7 +1047,7 @@ public class DebBuilder
 
     internal static void ConvertExactVersionsToGreaterOrEqual(Dictionary<string, string> upstreamControl, ILogger? logger = null)
     {
-        var fieldsToConvert = new[] { "Depends", "Recommends", "Suggests" };
+        var fieldsToConvert = new[] { "Pre-Depends", "Depends", "Recommends", "Suggests" };
         foreach (var field in fieldsToConvert)
         {
             if (upstreamControl.TryGetValue(field, out var val) && !string.IsNullOrWhiteSpace(val))

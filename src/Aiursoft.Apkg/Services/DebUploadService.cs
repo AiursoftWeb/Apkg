@@ -22,6 +22,15 @@ public class DebUploadService(
     DebContentsService contentsCache,
     ILogger<DebUploadService> logger)
 {
+    private static readonly HashSet<string> KnownControlKeys = new(StringComparer.OrdinalIgnoreCase)
+    {
+        "Package", "Version", "Architecture", "Maintainer", "Description", "Description-md5",
+        "Section", "Priority", "Origin", "Bugs", "Homepage", "Installed-Size",
+        "Depends", "Recommends", "Suggests", "Conflicts", "Breaks", "Replaces",
+        "Provides", "Source", "Multi-Arch", "Original-Maintainer",
+        "Filename", "Size", "MD5sum", "SHA1", "SHA256", "SHA512"
+    };
+
     private string ObjectsRoot => folders.GetObjectsFolder();
 
     public async Task<DebUploadResult> UploadDebToRepositoryAsync(
@@ -160,6 +169,15 @@ public class DebUploadService(
         else
             File.Move(tempDebPath, casPath);
 
+        var extras = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+        foreach (var (key, value) in control)
+        {
+            if (!KnownControlKeys.Contains(key) && !string.IsNullOrWhiteSpace(value))
+            {
+                extras[key] = value;
+            }
+        }
+
         var pkgFirstChar = pkgName[0].ToString();
         var filename = $"pool/{component}/{pkgFirstChar}/{pkgName}/{pkgName}_{pkgVersion}_{pkgArch}.deb";
         var lp = new ApkgDebPackage
@@ -186,6 +204,7 @@ public class DebUploadService(
             Source = control.GetValueOrDefault("Source"),
             MultiArch = control.GetValueOrDefault("Multi-Arch"),
             OriginalMaintainer = control.GetValueOrDefault("Original-Maintainer"),
+            Extras = extras,
             Filename = filename,
             Size = fileSize.ToString(),
             SHA256 = sha256,

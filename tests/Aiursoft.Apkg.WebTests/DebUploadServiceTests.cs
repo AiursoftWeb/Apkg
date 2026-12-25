@@ -54,7 +54,8 @@ public class DebUploadServiceTests
         string packageName,
         string version,
         byte[]? extraPayloadBytes = null,
-        bool reproducible = true)
+        bool reproducible = true,
+        string? extraControlFields = null)
     {
         var buildId = Guid.NewGuid().ToString("N");
         var stagingDir = Path.Combine(testRoot, $"staging-{buildId}");
@@ -68,6 +69,7 @@ public class DebUploadServiceTests
             $"Version: {version}\n" +
             "Architecture: all\n" +
             "Maintainer: Test <test@example.com>\n" +
+            (extraControlFields ?? string.Empty) +
             "Description: Test package for DebUploadService idempotency tests\n");
 
         if (extraPayloadBytes != null)
@@ -611,5 +613,77 @@ public class DebUploadServiceTests
         Assert.AreEqual(200, result.StatusCode,
             $"New package not in primary must be allowed. Error: {result.Error}");
         Assert.IsNotNull(result.Package);
+    }
+
+    [TestMethod]
+    public async Task UploadDeb_PreservesEssentialPreDependsMultiArchAndProtectedInExtras()
+    {
+        var tempRoot = Path.Combine(Path.GetTempPath(), "deb-upload-tests", Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(tempRoot);
+
+        var dbName = $"DataSource=file:{Guid.NewGuid()}?mode=memory&cache=shared";
+        using var connection = new Microsoft.Data.Sqlite.SqliteConnection(dbName);
+        connection.Open();
+
+        var storagePath = Path.Combine(tempRoot, "storage");
+        await using var provider = BuildServiceProvider(storagePath, dbName);
+
+        await using var scope = provider.CreateAsyncScope();
+        var db = scope.ServiceProvider.GetRequiredService<ApkgDbContext>();
+        await db.Database.EnsureCreatedAsync();
+
+        var repo = new AptRepository
+        {
+            Distro = "anduinos",
+            Name = "extras-test",
+            Suite = "extras-test",
+            Components = "main",
+            Architecture = "amd64",
+        };
+        db.AptRepositories.Add(repo);
+
+        var userId = Guid.NewGuid().ToString();
+        db.Users.Add(new User
+        {
+            Id = userId,
+            UserName = "extras-tester",
+            NormalizedUserName = "EXTRAS-TESTER",
+            Email = "extras@example.com",
+            NormalizedEmail = "EXTRAS@EXAMPLE.COM",
+            DisplayName = "Extras Tester",
+        });
+        await db.SaveChangesAsync();
+
+        var debPath = await BuildMinimalDebAsync(
+            tempRoot,
+            "base-files",
+            "1:2.1.2+14ubuntu6-4+resolute",
+            extraControlFields:
+                "Priority: required\n" +
+                "Section: admin\n" +
+                "Essential: yes\n" +
+                "Protected: yes\n" +
+                "Pre-Depends: awk\n" +
+                "Multi-Arch: foreign\n");
+
+        var svc = scope.ServiceProvider.GetRequiredService<DebUploadService>();
+        var result = await svc.UploadDebToRepositoryAsync(repo, "main", debPath, userId);
+
+        Assert.AreEqual(200, result.StatusCode, $"Upload failed: {result.Error}");
+        Assert.IsNotNull(result.Package);
+
+        // Reload from DB in a clean query to verify EF Core JSON value conversion round-trip.
+        var persisted = await db.ApkgDebPackages
+            .AsNoTracking()
+            .SingleAsync(p => p.Id == result.Package.Id);
+
+        Assert.AreEqual("required", persisted.Priority);
+        Assert.AreEqual("admin", persisted.Section);
+        Assert.AreEqual("foreign", persisted.MultiArch);
+        Assert.AreEqual("yes", persisted.Extras["Essential"]);
+        Assert.AreEqual("yes", persisted.Extras["Protected"]);
+        Assert.AreEqual("awk", persisted.Extras["Pre-Depends"]);
+        Assert.IsFalse(persisted.Extras.ContainsKey("Package"), "Known fields must not be duplicated into Extras.");
+        Assert.IsFalse(persisted.Extras.ContainsKey("Multi-Arch"), "Multi-Arch has a dedicated column.");
     }
 }
