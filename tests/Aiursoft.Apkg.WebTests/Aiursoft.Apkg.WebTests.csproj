@@ -22,7 +22,7 @@
     <ProjectReference Include="..\..\src\Aiursoft.Apkg\Aiursoft.Apkg.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="../../src/Aiursoft.Apkg/wwwroot/scripts/uploader.js" TargetPath="wwwroot/scripts/uploader.js" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../src/Aiursoft.Apkg/wwwroot/scripts/*.js" TargetPath="wwwroot/scripts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../../src/Aiursoft.Apkg/wwwroot/styles/uploader.css" TargetPath="wwwroot/styles/uploader.css" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>
