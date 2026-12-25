@@ -67,4 +67,7 @@
     <value>証明書とは？</value>
   </data>
 
+  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
+    <value>証明書 &lt;strong&gt;{0}&lt;/strong&gt; を削除してもよろしいですか？これを使用しているすべてのリポジトリが壊れます！</value>
+  </data>
 </root>

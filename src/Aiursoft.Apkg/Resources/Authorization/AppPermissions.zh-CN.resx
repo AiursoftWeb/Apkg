@@ -109,7 +109,7 @@
     <value>管理镜像源</value>
   </data>
   <data name="Manage Repositories" xml:space="preserve">
-    <value>管理代码库</value>
+    <value>管理仓库</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
     <value>读取权限</value>

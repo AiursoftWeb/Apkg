@@ -40,7 +40,7 @@
     <value>Distribución</value>
   </data>
   <data name="Every &lt;code&gt;apkg push&lt;/code&gt; creates a revision record. This page lists every upload you have made, whether it created a new package family or added a version to an existing one." xml:space="preserve">
-    <value>Cada `&lt;code&gt;apkg push&lt;/code&gt;` crea un registro de revisión. Esta página enumera todas las cargas que has realizado, ya sea que hayan creado una nueva familia de paquetes o añadido una versión a una existente.</value>
+    <value>Cada &lt;code&gt;apkg push&lt;/code&gt; crea un registro de revisión. Esta página enumera todas las cargas que has realizado, ya sea que hayan creado una nueva familia de paquetes o añadido una versión a una existente.</value>
   </data>
   <data name="File" xml:space="preserve">
     <value>Archivo</value>

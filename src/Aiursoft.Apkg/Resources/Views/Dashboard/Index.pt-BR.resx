@@ -178,10 +178,10 @@
     <value>Pesquisar</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories</value>
+    <value>Pesquise em &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; pacotes em &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; repositórios ativos</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository</value>
+    <value>Pesquise em &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; pacotes em &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; repositório ativo</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>Buscar pacotes (por exemplo, curl, python3, vim…)</value>

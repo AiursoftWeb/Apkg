@@ -31,10 +31,10 @@
     <value>योगदान</value>
   </data>
   <data name="Documentation" xml:space="preserve">
-    <value>प्रलेखन</value>
+    <value>दस्तावेज़ीकरण</value>
   </data>
   <data name="Get Started" xml:space="preserve">
-    <value>शुरू हो जाओ</value>
+    <value>शुरू करें</value>
   </data>
   <data name="Github" xml:space="preserve">
     <value>GitHub</value>
@@ -49,7 +49,7 @@
     <value>प्रोजेक्ट</value>
   </data>
   <data name="Report an Issue" xml:space="preserve">
-    <value>एक समस्या रिपोर्ट करें</value>
+    <value>समस्या रिपोर्ट करें</value>
   </data>
   <data name="Resources" xml:space="preserve">
     <value>संसाधन</value>
@@ -61,4 +61,13 @@
     <value>सोर्स कोड</value>
   </data>
 
+  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
+    <value>Apkg हस्ताक्षरित Debian रिपॉजिटरी, अपस्ट्रीम मिरर और &lt;code&gt;.apkg&lt;/code&gt; प्रकाशन वर्कफ़्लो के लिए एक APT रिपॉजिटरी सर्वर और पैकेजिंग टूलचेन है।</value>
+  </data>
+  <data name=".aosproj Format" xml:space="preserve">
+    <value>.aosproj प्रारूप</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>लाइसेंस</value>
+  </data>
 </root>

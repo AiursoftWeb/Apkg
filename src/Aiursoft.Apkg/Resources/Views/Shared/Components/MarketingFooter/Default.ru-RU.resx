@@ -28,13 +28,13 @@
     <value>Сообщество</value>
   </data>
   <data name="Contributions" xml:space="preserve">
-    <value>Вклад</value>
+    <value>Участие в разработке</value>
   </data>
   <data name="Documentation" xml:space="preserve">
     <value>Документация</value>
   </data>
   <data name="Get Started" xml:space="preserve">
-    <value>Начать</value>
+    <value>Начать работу</value>
   </data>
   <data name="Github" xml:space="preserve">
     <value>GitHub</value>
@@ -61,4 +61,13 @@
     <value>Исходный код</value>
   </data>
 
+  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
+    <value>Apkg — это сервер репозиториев APT и набор инструментов упаковки для подписанных репозиториев Debian, вышестоящих зеркал и рабочих процессов публикации &lt;code&gt;.apkg&lt;/code&gt;.</value>
+  </data>
+  <data name=".aosproj Format" xml:space="preserve">
+    <value>Формат .aosproj</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>Лицензия</value>
+  </data>
 </root>

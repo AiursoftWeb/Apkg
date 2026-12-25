@@ -127,7 +127,7 @@
     <value>Снимок, создаваемый запущенной задачей Mirror Sync. Он заменяет Primary Bucket при успешном завершении задачи; старый Primary Bucket затем становится кандидатом на сборку мусора.</value>
   </data>
   <data name="This will also delete all associated packages and buckets!" xml:space="preserve">
-    <value>Это также удалит все связанные пакеты и корзины!</value>
+    <value>Это также удалит все связанные пакеты и бакеты!</value>
   </data>
   <data name="Tip:" xml:space="preserve">
     <value>Совет:</value>
@@ -151,4 +151,7 @@
     <value>элементов</value>
   </data>
 
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>Вы уверены, что хотите удалить зеркало &lt;strong&gt;{0}&lt;/strong&gt;?</value>
+  </data>
 </root>

@@ -28,7 +28,7 @@
     <value>Apkg — це сервер репозиторію APT та платформа для публікації пакетів Debian. Використовуйте його, коли вам потрібні підписані миттєві знімки репозиторію, імпорт дзеркал Ubuntu, публікація пакетів за допомогою API-ключів, а також керування репозиторіями, сертифікатами, користувачами, ролями та завданнями через веб-браузер.</value>
   </data>
   <data name="Apkg uses SQLite by default. For production MySQL, edit the ConnectionStrings section in appsettings.json and set DbType to MySql with your server connection string." xml:space="preserve">
-    <value>Apkg за замовчуванням використовує SQLite. Для використання MySQL у виробничому середовищі відредагуйте розділ ConnectionStrings у файлі appsettings.json та встановітьDbType значення MySql з вашим рядком підключення до сервера.</value>
+    <value>Apkg за замовчуванням використовує SQLite. Для використання MySQL у виробничому середовищі відредагуйте розділ ConnectionStrings у файлі appsettings.json та встановіть DbType значення MySql з вашим рядком підключення до сервера.</value>
   </data>
   <data name="Authentication" xml:space="preserve">
     <value>Автентифікація</value>

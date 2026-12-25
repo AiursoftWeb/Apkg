@@ -58,7 +58,7 @@
     <value>توزيع</value>
   </data>
   <data name="Each repository maps to a suite (e.g. questing). Use &lt;code&gt;apkg add-source&lt;/code&gt; to configure a repo on your machine." xml:space="preserve">
-    <value>كل مستودع يُقابِل حزمة (مثل questing). استخدم الأمر &lt;code&gt;apkg add-source&lt;/code&gt; لإعداد مستودع على جهازك.</value>
+    <value>كل مستودع يُقابِل إصدارًا (suite) (مثل questing). استخدم الأمر &lt;code&gt;apkg add-source&lt;/code&gt; لإعداد مستودع على جهازك.</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>تعديل</value>
@@ -109,4 +109,7 @@
     <value>ما إذا كان ملف الإصدار الخاص بالمستودع موقعًا بتوقيع GPG. سترفض عملاء apt الذين تم تكوينهم باستخدام &apos;signed-by=&apos; في sources.list المستودعات غير الموقعة أو الموقعة بالمفتاح الخطأ.</value>
   </data>
 
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>هل أنت متأكد من رغبتك في حذف المستودع &lt;strong&gt;{0}&lt;/strong&gt;؟</value>
+  </data>
 </root>

@@ -361,7 +361,7 @@
     <value>讨论页面</value>
   </data>
   <data name="Distribution" xml:space="preserve">
-    <value>发行版</value>
+    <value>分发</value>
   </data>
   <data name="Distribution Infrastructure" xml:space="preserve">
     <value>发行版基础设施</value>
@@ -991,7 +991,7 @@
     <value>将打包从一门玄学转变为标准的软件工程实践。</value>
   </data>
   <data name="Two Ways to Run a Repository" xml:space="preserve">
-    <value>运行软件包的两种方式</value>
+    <value>运行软件仓库的两种方式</value>
   </data>
   <data name="Ubuntu:" xml:space="preserve">
     <value>Ubuntu：</value>

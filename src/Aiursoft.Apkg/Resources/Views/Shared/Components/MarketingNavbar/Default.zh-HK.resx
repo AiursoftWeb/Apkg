@@ -25,16 +25,22 @@
     <value>社群</value>
   </data>
   <data name="Documentation" xml:space="preserve">
-    <value>說明文件</value>
+    <value>文件</value>
   </data>
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
   </data>
   <data name="Source Code" xml:space="preserve">
-    <value>源始碼</value>
+    <value>原始碼</value>
   </data>
   <data name="Try the dashboard" xml:space="preserve">
     <value>試用控制台</value>
   </data>
 
+  <data name="Issues" xml:space="preserve">
+    <value>問題</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>儀表板</value>
+  </data>
 </root>

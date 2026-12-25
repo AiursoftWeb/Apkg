@@ -67,7 +67,7 @@
     <value>背景工作處理</value>
   </data>
   <data name="Browse Repositories" xml:space="preserve">
-    <value>瀏覽程式庫</value>
+    <value>瀏覽儲存庫</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>內建使用者管理</value>
@@ -178,10 +178,10 @@
     <value>搜尋</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>在 &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; 个活跃仓库中搜索 &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; 个包</value>
+    <value>在 &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; 個活躍儲存庫中搜尋 &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; 個套件</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>在 &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; 个活跃仓库中搜索 &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; 个包</value>
+    <value>在 &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; 個活躍儲存庫中搜尋 &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; 個套件</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>搜尋套件（例如 curl、python3、vim…）</value>
@@ -214,7 +214,7 @@
     <value>在上方輸入套件名稱，即可即時搜尋所有活躍的程式庫。</value>
   </data>
   <data name="View all repositories" xml:space="preserve">
-    <value>查看所有程式庫</value>
+    <value>查看所有儲存庫</value>
   </data>
   <data name="Virtual" xml:space="preserve">
     <value>虛擬</value>
@@ -244,4 +244,7 @@
     <value>‹ 上一頁</value>
   </data>
 
+  <data name="Add a repository to your &lt;code&gt;sources.list&lt;/code&gt; and run &lt;code&gt;apt update&lt;/code&gt; to get started." xml:space="preserve">
+    <value>將儲存庫新增至您的 &lt;code&gt;sources.list&lt;/code&gt; 並執行 &lt;code&gt;apt update&lt;/code&gt; 即可開始使用。</value>
+  </data>
 </root>

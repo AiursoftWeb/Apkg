@@ -64,7 +64,7 @@
     <value>就緒</value>
   </data>
   <data name="Some targets do not match any repository. You can still publish, but those targets will be skipped." xml:space="preserve">
-    <value>部分目標無法對應至任何儲存庫。您仍可进行發佈，但這些目標將被略過。</value>
+    <value>部分目標無法對應至任何儲存庫。您仍可進行發佈，但這些目標將被略過。</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>狀態</value>

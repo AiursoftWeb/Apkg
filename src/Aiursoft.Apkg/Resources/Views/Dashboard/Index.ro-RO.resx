@@ -178,10 +178,10 @@
     <value>Caută</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repositories</value>
+    <value>Căutați printre &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; pachete în &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; depozite active</value>
   </data>
   <data name="Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository" xml:space="preserve">
-    <value>Search across &lt;strong class=&quot;text-white&quot;&gt;{0}&lt;/strong&gt; packages in &lt;strong class=&quot;text-white&quot;&gt;{1}&lt;/strong&gt; active repository</value>
+    <value>Căutați printre &lt;strong class="text-white"&gt;{0}&lt;/strong&gt; pachete în &lt;strong class="text-white"&gt;{1}&lt;/strong&gt; depozit activ</value>
   </data>
   <data name="Search packages (e.g. curl, python3, vim…)" xml:space="preserve">
     <value>Caută pachete (de ex. curl, python3, vim…)</value>

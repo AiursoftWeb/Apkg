@@ -151,4 +151,7 @@
     <value>elementos</value>
   </data>
 
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>¿Estás seguro de que quieres eliminar el espejo &lt;strong&gt;{0}&lt;/strong&gt;?</value>
+  </data>
 </root>

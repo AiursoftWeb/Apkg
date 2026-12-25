@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="A .deb package is a software bundle ready to install on Debian/Ubuntu systems. It contains binaries, configs, and dependency metadata." xml:space="preserve">
-    <value>A .deb 套件係一款準備好喺 Debian/Ubuntu 系統上安裝嘅軟件套裝。佢包含二進位檔、設定檔同相依性元數據。</value>
+    <value>.deb 套件是可供在 Debian/Ubuntu 系統上安裝的軟件套裝，包含二進位檔、設定檔與相依性元數據。</value>
   </data>
   <data name="Architecture" xml:space="preserve">
     <value>架構</value>

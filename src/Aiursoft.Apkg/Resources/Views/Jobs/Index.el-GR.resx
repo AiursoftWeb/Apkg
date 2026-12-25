@@ -22,7 +22,7 @@
     <value>Ενέργειες</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Εργασίες Με Hintergrund</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
@@ -94,7 +94,7 @@
     <value>Ουράστηκε Στις</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>Πρόσφατη Ιστορική Εκτέλεση</value>
+    <value>Πρόσφατο Ιστορικό Εκτελέσεων</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>Εγγεγραμμένες Εργασίες</value>

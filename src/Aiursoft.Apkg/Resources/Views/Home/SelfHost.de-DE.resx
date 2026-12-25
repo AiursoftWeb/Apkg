@@ -133,7 +133,7 @@
     <value>Speicher</value>
   </data>
   <data name="Storage:Path keeps package objects, local packages, avatars, and GPG keyrings. Storage:ExportPath keeps exported static repository artifacts. Both paths should be durable on a real server." xml:space="preserve">
-    <value>Storage:Path speichert Paketobjekte, lokale Pakete, Avatare und GPG-Schlüsselringe. Storage:ExportPath speicherte exportierte statische Repository-Artefakte. Beide Pfade sollten auf einem echten Server dauerhaft sein.</value>
+    <value>Storage:Path speichert Paketobjekte, lokale Pakete, Avatare und GPG-Schlüsselringe. Storage:ExportPath speichert exportierte statische Repository-Artefakte. Beide Pfade sollten auf einem echten Server dauerhaft sein.</value>
   </data>
   <data name="That will start a web server at http://localhost:5000 and you can test the app." xml:space="preserve">
     <value>Dadurch wird ein Webserver unter http://localhost:5000 gestartet und Sie können die App testen.</value>

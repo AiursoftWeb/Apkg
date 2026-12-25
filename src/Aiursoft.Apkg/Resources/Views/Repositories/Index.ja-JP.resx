@@ -88,7 +88,7 @@
     <value>署名日時</value>
   </data>
   <data name="Suite" xml:space="preserve">
-    <value>スート</value>
+    <value>スイート</value>
   </data>
   <data name="The active snapshot currently served to apt clients. Becomes live after a Repository Sync completes successfully." xml:space="preserve">
     <value>aptクライアントに現在提供されているアクティブなスナップショット。リポジトリ同期が正常に完了すると、ライブ状態になります。</value>
@@ -109,4 +109,7 @@
     <value>リポジトリのReleaseファイルがGPG署名されているかどうか。sources.listで&apos;signed-by=&apos;で構成されたaptクライアントは、署名されていない、または間違ったキーで署名されたリポジトリを拒否します。</value>
   </data>
 
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>リポジトリ &lt;strong&gt;{0}&lt;/strong&gt; を削除してもよろしいですか？</value>
+  </data>
 </root>

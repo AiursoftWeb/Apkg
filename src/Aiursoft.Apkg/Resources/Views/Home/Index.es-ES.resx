@@ -478,7 +478,7 @@
     <value>Totalmente sin conexión</value>
   </data>
   <data name="GPG Web of Trust with in-person Key Signing Parties. Trust is fully decentralized — no single authority controls the keyring." xml:space="preserve">
-    <value>Red de confianza de GPG con sesiones de firma de claves presenciales. La confianza está completamente descentralizada: ninguna autoridad única controla la anilla de claves.</value>
+    <value>Red de confianza de GPG con sesiones de firma de claves presenciales. La confianza está completamente descentralizada: ninguna autoridad única controla el anillo de claves.</value>
   </data>
   <data name="Generate &lt;code&gt;.deb&lt;/code&gt; packages with Debian control metadata and maintainer scripts produced from the project file." xml:space="preserve">
     <value>Genera paquetes &lt;code&gt;.deb&lt;/code&gt; con metadatos de control de Debian y scripts de mantenimiento generados a partir del archivo de proyecto.</value>
@@ -634,7 +634,7 @@
     <value>Materializar artefactos estáticos para nginx, caddy, rsync o distribución en el borde.</value>
   </data>
   <data name="Mirror sync, repository composition, signing, export, and garbage collection are split into independent jobs. Published clients keep reading the last signed primary bucket while new metadata is being prepared." xml:space="preserve">
-    <value>La sincronización del espejo, la composición del repositorio, la firma, la exportación y la recolección de basura se dividen en trabajos independientes. Los clientes publicados continúan leyendo el cubo primario firmado más reciente mientras se prepara la nueva metadatos.</value>
+    <value>La sincronización del espejo, la composición del repositorio, la firma, la exportación y la recolección de basura se dividen en trabajos independientes. Los clientes publicados continúan leyendo el cubo primario firmado más reciente mientras se preparan los nuevos metadatos.</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Los modelos se validan en ambos lados, cliente y servidor, basándose en las anotaciones de datos.</value>
@@ -973,7 +973,7 @@
     <value>Campos sensibles a la zona horaria</value>
   </data>
   <data name="Track upstream suites and components as metadata snapshots, then compose downstream repositories from those mirror buckets." xml:space="preserve">
-    <value>Rastreé suites y componentes upstream como instantáneas de metadatos y, a continuación, compuse repositorios downstream a partir de esos almacenes de espejo.</value>
+    <value>Rastrea suites y componentes upstream como instantáneas de metadatos y, a continuación, compone repositorios downstream a partir de esos buckets de espejo.</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>Confiable para aplicaciones de producción, incluyendo AnduinOS, StatHub y Warp. No solo compartimos este código; operamos toda nuestra empresa con él.</value>

@@ -73,7 +73,7 @@
     <value>Docker-Container</value>
   </data>
   <data name="Environment" xml:space="preserve">
-    <value>Umwelt</value>
+    <value>Umgebung</value>
   </data>
   <data name="Estimated I/O saved per sync" xml:space="preserve">
     <value>Geschätzte pro Synchronisierung eingesparte I/O-Operationen</value>
@@ -148,7 +148,7 @@
     <value>Remote Port</value>
   </data>
   <data name="Request HTTP Headers" xml:space="preserve">
-    <value>Angeforderte HTTP-Header</value>
+    <value>HTTP-Header der Anfrage</value>
   </data>
   <data name="Request Properties" xml:space="preserve">
     <value>Anfrageeigenschaften</value>

@@ -52,7 +52,7 @@
     <value>名称</value>
   </data>
   <data name="Rotate certificates regularly and keep private keys secure. Unsigned repos require &lt;code&gt;Trusted: yes&lt;/code&gt; on the client." xml:space="preserve">
-    <value>定期轮换证书并妥善保管私钥。未签名的存储库需在客户端设置 `&lt;code&gt;Trusted: yes&lt;/code&gt;`。</value>
+    <value>定期轮换证书并妥善保管私钥。未签名的存储库需在客户端设置 &lt;code&gt;Trusted: yes&lt;/code&gt;。</value>
   </data>
   <data name="Signing Certificates" xml:space="preserve">
     <value>签名证书</value>
@@ -67,4 +67,7 @@
     <value>什么是证书？</value>
   </data>
 
+  <data name="Are you sure you want to delete certificate &lt;strong&gt;{0}&lt;/strong&gt;? This will break all repositories using it!" xml:space="preserve">
+    <value>您确定要删除证书 &lt;strong&gt;{0}&lt;/strong&gt; 吗？这将导致所有使用它的仓库失效！</value>
+  </data>
 </root>

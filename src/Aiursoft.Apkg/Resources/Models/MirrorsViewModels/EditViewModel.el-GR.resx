@@ -34,7 +34,7 @@
     <value>Υπογράφηκε από</value>
   </data>
   <data name="Suite" xml:space="preserve">
-    <value>Σuite</value>
+    <value>Suite</value>
   </data>
   <data name="The {0} cannot exceed {1} characters." xml:space="preserve">
     <value>Το {0} δεν μπορεί να υπερβαίνει τους {1} χαρακτήρες.</value>

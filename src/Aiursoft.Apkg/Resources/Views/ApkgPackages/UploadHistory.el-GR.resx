@@ -49,7 +49,7 @@
     <value>Δημοσιευμένο</value>
   </data>
   <data name="My Upload History" xml:space="preserve">
-    <value>Ιστορικό Αναφορών Ανεβάσματος</value>
+    <value>Ιστορικό Μεταφορτώσεων</value>
   </data>
   <data name="No uploads yet." xml:space="preserve">
     <value>Δεν υπάρχουν ακόμα αναρτήσεις.</value>
@@ -82,7 +82,7 @@
     <value>Μη δημοσιευμένο</value>
   </data>
   <data name="Upload History" xml:space="preserve">
-    <value>Ιστορικό Ανεφορτώσεων</value>
+    <value>Ιστορικό Μεταφορτώσεων</value>
   </data>
   <data name="Uploaded" xml:space="preserve">
     <value>Ανεβιβάστηκε</value>

@@ -85,7 +85,7 @@
     <value>GC 模式</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>處理程序計數</value>
+    <value>控制代碼計數</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>標頭</value>

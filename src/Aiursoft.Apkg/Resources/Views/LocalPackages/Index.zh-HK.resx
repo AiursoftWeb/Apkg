@@ -64,7 +64,7 @@
     <value>生效</value>
   </data>
   <data name="A .deb package is the standard Debian binary package format used by Debian, Ubuntu, and other APT-based Linux distributions. It contains compiled application binaries, metadata, and installation scripts." xml:space="preserve">
-    <value>LocalPackages 係從 .apkg 上載中提取嘅 .deb 檔案。佢哋會暫存喺一個暫存區域，等待同步到 APT 儲存庫。</value>
+    <value>LocalPackages 是從 .apkg 上載中提取的 .deb 檔案。它們會暫存於暫存區域，等待同步至 APT 儲存庫。</value>
   </data>
   <data name="My Packages" xml:space="preserve">
     <value>我的套件</value>

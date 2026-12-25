@@ -283,7 +283,7 @@
     <value>Snapshot Pipeline</value>
   </data>
   <data name="Standard Debian repository endpoints for &lt;code&gt;apt update&lt;/code&gt;, &lt;code&gt;apt install&lt;/code&gt;, GPG keys, package indexes, and pool downloads." xml:space="preserve">
-    <value>Standardni Debian repozitorijски krajnji točke za &lt;code&gt;apt update&lt;/code&gt;, &lt;code&gt;apt install&lt;/code&gt;, GPG ključeve, indekse paketa i preuzimanja iz poola.</value>
+    <value>Standardni Debian repozitorijski krajnji točke za &lt;code&gt;apt update&lt;/code&gt;, &lt;code&gt;apt install&lt;/code&gt;, GPG ključeve, indekse paketa i preuzimanja iz poola.</value>
   </data>
   <data name="Start Publishing" xml:space="preserve">
     <value>Započni objavljivanje</value>

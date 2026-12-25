@@ -40,7 +40,7 @@
     <value>ดิสทริบิวชัน</value>
   </data>
   <data name="Every &lt;code&gt;apkg push&lt;/code&gt; creates a revision record. This page lists every upload you have made, whether it created a new package family or added a version to an existing one." xml:space="preserve">
-    <value>คำสั่ง &lt;code&gt;apkg push&lt;/code&gt; ทุกครั้งจะสร้างบันทึกการแก้ไข หน้าปกรายการอัปโหลดทั้งหมดของคุณ ไม่ว่าจะเป็นการสร้างครอบครัวแพ็กเกจใหม่หรือการเพิ่มเวอร์ชันลงในแพ็กเกจที่มีอยู่</value>
+    <value>คำสั่ง &lt;code&gt;apkg push&lt;/code&gt; ทุกครั้งจะสร้างบันทึกการแก้ไข หน้านี้แสดงรายการอัปโหลดทั้งหมดที่คุณทำไว้ ไม่ว่าจะเป็นการสร้างครอบครัวแพ็กเกจใหม่หรือการเพิ่มเวอร์ชันลงในแพ็กเกจที่มีอยู่</value>
   </data>
   <data name="File" xml:space="preserve">
     <value>ไฟล์</value>

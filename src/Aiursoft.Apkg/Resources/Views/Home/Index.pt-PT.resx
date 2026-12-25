@@ -37,7 +37,7 @@
     <value>O &lt;code&gt;sudo apkg&lt;/code&gt; não pode ser executado diretamente porque o PATH do root não inclui &lt;code&gt;~/.dotnet/tools&lt;/code&gt;. Crie um enlace simbólico uma vez e funcionará permanentemente:</value>
   </data>
   <data name="&lt;code&gt;sudo apkg&lt;/code&gt; won&apos;t work out of the box because root&apos;s PATH doesn&apos;t include &lt;code&gt;~/.dotnet/tools&lt;/code&gt;. Create a symlink once and it works forever:" xml:space="preserve">
-    <value>O `sudo apkg` não funcionará imediatamente porque o PATH do root não inclui `~/.dotnet/tools`. Crie um link simbólico uma vez e funcionará para sempre:</value>
+    <value>O &lt;code&gt;sudo apkg&lt;/code&gt; não funcionará imediatamente porque o PATH do root não inclui &lt;code&gt;~/.dotnet/tools&lt;/code&gt;. Crie um link simbólico uma vez e funcionará para sempre:</value>
   </data>
   <data name="&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; is battle-tested infrastructure that has delivered Debian to millions for over two decades. &lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; does not aim to replace it — it trades some of that generality for a modern, CI-native, cloud-deployable APT repository that a small team can operate." xml:space="preserve">
     <value>&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; é uma infraestrutura testada em combate que tem entregue o Debian a milhões há mais de duas décadas. &lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; não pretende substituí-lo — troca parte dessa generalidade por um repositório APT moderno, nativo de CI e implantável na nuvem, que uma equipa pequena pode operar.</value>

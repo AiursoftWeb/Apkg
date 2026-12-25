@@ -85,7 +85,7 @@
     <value>وضع GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>عدد المعالجات</value>
+    <value>عدد المقابض</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>رأس</value>
@@ -115,7 +115,7 @@
     <value>الطريقة</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>الهجرة</value>
+    <value>الترحيل</value>
   </data>
   <data name="N/A" xml:space="preserve">
     <value>غير متاح</value>

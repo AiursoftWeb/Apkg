@@ -157,7 +157,7 @@
     <value>產生新金鑰</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>全球設定</value>
+    <value>全域設定</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>首頁</value>
@@ -196,7 +196,7 @@
     <value>我的套件 (APKG)</value>
   </data>
   <data name="My Upload History" xml:space="preserve">
-    <value>我嘅上傳記錄</value>
+    <value>我的上傳記錄</value>
   </data>
   <data name="New API Key" xml:space="preserve">
     <value>新 API 金鑰</value>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="API Keys" xml:space="preserve">
-    <value>Πλήκτρα API</value>
+    <value>Κλειδιά API</value>
   </data>
   <data name="API key revoked." xml:space="preserve">
     <value>Το κλειδί API ανακλήθηκε.</value>
@@ -76,7 +76,7 @@
     <value>Λήξη</value>
   </data>
   <data name="Expired Keys" xml:space="preserve">
-    <value>Ληγμένες Κλειδιά</value>
+    <value>Ληγμένα Κλειδιά</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Λήγει</value>

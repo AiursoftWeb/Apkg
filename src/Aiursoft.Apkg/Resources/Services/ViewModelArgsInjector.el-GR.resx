@@ -25,7 +25,7 @@
     <value>Κλειδιά API</value>
   </data>
   <data name="APKG Package Details" xml:space="preserve">
-    <value>Λεπτομέρειες Πaket APKG</value>
+    <value>Λεπτομέρειες πακέτου APKG</value>
   </data>
   <data name="APKG Upload Details" xml:space="preserve">
     <value>Λεπτομέρειες Ανάθεσης APKG</value>
@@ -55,7 +55,7 @@
     <value>Υβριδικό Apkg</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Ημικυκλικές Εργασίες</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Λάθος Αίτημα</value>
@@ -142,7 +142,7 @@
     <value>Επεξεργασία Χρήστη</value>
   </data>
   <data name="Engine" xml:space="preserve">
-    <value>Κινητήρας</value>
+    <value>Μηχανή</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>Σφάλμα</value>
@@ -193,7 +193,7 @@
     <value>Τα πακέτα μου (APKG)</value>
   </data>
   <data name="My Upload History" xml:space="preserve">
-    <value>Ιστορικό Αφορμών Μου</value>
+    <value>Το Ιστορικό Μεταφορτώσεών μου</value>
   </data>
   <data name="New API Key" xml:space="preserve">
     <value>Νέος Κλειδί API</value>
@@ -262,7 +262,7 @@
     <value>Ρόλοι</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>Εαυτοξενία</value>
+    <value>Αυτοφιλοξενία</value>
   </data>
   <data name="Settings" xml:space="preserve">
     <value>Ρυθμίσεις</value>
@@ -289,7 +289,7 @@
     <value>Μη Εξουσιοδοτημένος</value>
   </data>
   <data name="Upload History" xml:space="preserve">
-    <value>Ιστορικό Εμφάνισης</value>
+    <value>Ιστορικό Μεταφορτώσεων</value>
   </data>
   <data name="Upload Package" xml:space="preserve">
     <value>Ανέβασμα Πακέτου</value>
@@ -301,7 +301,7 @@
     <value>Upload deb package</value>
   </data>
   <data name="Upstream Mirrors" xml:space="preserve">
-    <value>Κάτοψη Ανάστροφης Αντιγραφής</value>
+    <value>Ανάντη Καθρέφτες</value>
   </data>
   <data name="User Details" xml:space="preserve">
     <value>Στοιχεία Χρήστη</value>

@@ -25,7 +25,7 @@
     <value>Apkg</value>
   </data>
   <data name="Apkg is an APT repository server and Debian package publishing platform. Host it when you need signed repository snapshots, upstream Ubuntu mirror ingestion, API-key package publishing, and browser-based operations for repositories, certificates, users, roles, and jobs." xml:space="preserve">
-    <value>Apkg एक APT रिपॉजिटरी सर्वर और डेबियन पैकेज प्रकाशन प्लेटफ़ॉर्म है। तब इसे होस्ट करें जब आपको हस्ताक्षरित रिपॉजिटरी स्नैपशॉट, अपस्ट्रीम उबंटू मिरर इंगेस्ट, API-कुंजी पैकेज प्रकाशन, और रिपॉजिटरी, प्रमाणपत्र, उपयोगकर्ता, भूमिकाओं और नौकरियों के लिए ब्राउज़र-आधारित संक्रियाओं की आवश्यकता हो।</value>
+    <value>Apkg एक APT रिपॉजिटरी सर्वर और डेबियन पैकेज प्रकाशन प्लेटफ़ॉर्म है। तब इसे होस्ट करें जब आपको हस्ताक्षरित रिपॉजिटरी स्नैपशॉट, अपस्ट्रीम उबंटू मिरर इंगेस्ट, API-कुंजी पैकेज प्रकाशन, और रिपॉजिटरी, प्रमाणपत्र, उपयोगकर्ता, भूमिकाओं और जॉब्स के लिए ब्राउज़र-आधारित संक्रियाओं की आवश्यकता हो।</value>
   </data>
   <data name="Apkg uses SQLite by default. For production MySQL, edit the ConnectionStrings section in appsettings.json and set DbType to MySql with your server connection string." xml:space="preserve">
     <value>Apkg डिफ़ॉल्ट रूप से SQLite का उपयोग करता है। प्रोडक्शन MySQL के लिए, appsettings.json में ConnectionStrings अनुभाग को संपादित करें और DbType को MySql के साथ अपने सर्वर कनेक्शन स्ट्रिंग पर सेट करें।</value>
@@ -64,7 +64,7 @@
     <value>विकास और मैन्युअल रन</value>
   </data>
   <data name="Execute `dotnet run --project src/Aiursoft.Apkg/Aiursoft.Apkg.csproj` to run the app." xml:space="preserve">
-    <value>ऐप चला करने के लिए `dotnet run --project src/Aiursoft.Apkg/Aiursoft.Apkg.csproj` निष्पादित करें।</value>
+    <value>ऐप चलाने के लिए `dotnet run --project src/Aiursoft.Apkg/Aiursoft.Apkg.csproj` निष्पादित करें।</value>
   </data>
   <data name="Execute `npm install` at `src/Aiursoft.Apkg/wwwroot` folder to install the dependencies." xml:space="preserve">
     <value>`src/Aiursoft.Apkg/wwwroot` फ़ोल्डर पर `npm install` निष्पादित करें ताकि निर्भरताएँ स्थापित हो सकें।</value>
@@ -106,7 +106,7 @@
     <value>गुण</value>
   </data>
   <data name="Put the site behind your normal TLS and network controls." xml:space="preserve">
-    <value>सайट को अपने सामान्य TLS और नेटवर्क नियंत्रणों के पीछे रखें।</value>
+    <value>साइट को अपने सामान्य TLS और नेटवर्क नियंत्रणों के पीछे रखें।</value>
   </data>
   <data name="Recommended" xml:space="preserve">
     <value>अनुशंसित</value>
@@ -142,7 +142,7 @@
     <value>डॉकर इमेज http://localhost:5000/health की जाँच करता है। एप्लिकेशन शुरू होने के बाद बाहरी अपटाइम मॉनिटरिंग के लिए उसी एंडपॉइंट का उपयोग करें।</value>
   </data>
   <data name="The Docker image installs gnupg and ubuntu-keyring for repository signing and upstream signature verification. Persist /data because it stores appsettings.json, the SQLite database, package objects, avatars, and GPG keyrings." xml:space="preserve">
-    <value>डॉकर इमेज गणप्रणाली हस्ताक्षरण और अपस्ट्रीम हस्ताक्षर सत्यापन के लिए gnupg और ubuntu-keyring स्थापित करती है। /data को बनाए रखें क्योंकि यह appsettings.json, SQLite डेटाबेस, पैकेज ऑब्जेक्ट्स, अवतारों और GPG कीरिंग्स को संग्रहीत करता है।</value>
+    <value>डॉकर इमेज रिपॉजिटरी साइनिंग और अपस्ट्रीम हस्ताक्षर सत्यापन के लिए gnupg और ubuntu-keyring स्थापित करती है। /data को बनाए रखें क्योंकि यह appsettings.json, SQLite डेटाबेस, पैकेज ऑब्जेक्ट्स, अवतारों और GPG कीरिंग्स को संग्रहीत करता है।</value>
   </data>
   <data name="The default username is:" xml:space="preserve">
     <value>डिफ़ॉल्ट उपयोगकर्ता नाम है:</value>

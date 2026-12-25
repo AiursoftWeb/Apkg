@@ -46,7 +46,7 @@
     <value>Διαμόρφωση</value>
   </data>
   <data name="Container Context" xml:space="preserve">
-    <value>Κontexto Konteinotí</value>
+    <value>Πλαίσιο κοντέινερ</value>
   </data>
   <data name="Create repositories for every distro, suite, and architecture that package publishers will target." xml:space="preserve">
     <value>Δημιουργήστε αποθετήρια για κάθε διανομή, σουίτα και αρχιτεκτονική που θα στοχεύουν οι εκδότες πακέτων.</value>
@@ -82,7 +82,7 @@
     <value>Εικόνα</value>
   </data>
   <data name="Local accounts are enabled by default. Set AppSettings:AuthProvider to OIDC and fill the OIDC section when you want to delegate sign-in to an identity provider." xml:space="preserve">
-    <value>Οι τοπικοί λογαριασμοί είναι ενεργοποιημένοι ως προεπιλογή. Ορίστε το AppSettings:AuthProvider σε OIDC και συμπληρώστε την ενότητα OIDC όταν θέλετε να αναθέσετε τη σύνδεση σε einen πάροχο ταυτότητας.</value>
+    <value>Οι τοπικοί λογαριασμοί είναι ενεργοποιημένοι ως προεπιλογή. Ορίστε το AppSettings:AuthProvider σε OIDC και συμπληρώστε την ενότητα OIDC όταν θέλετε να αναθέσετε τη σύνδεση σε έναν πάροχο ταυτότητας.</value>
   </data>
   <data name="Open the `.sln` file in the project path." xml:space="preserve">
     <value>Ανοίξτε το αρχείο `.sln` στην διαδρομή του έργου.</value>
@@ -115,7 +115,7 @@
     <value>Αντικαταστήστε το προκαθορισμένο πιστοποιητικό υπογραφής πριν την εξυπηρέτηση πραγματικών αποθετηρίων.</value>
   </data>
   <data name="Run Manually" xml:space="preserve">
-    <value>Αντίχειρα εκτέλεση</value>
+    <value>Χειροκίνητη εκτέλεση</value>
   </data>
   <data name="Run in Docker" xml:space="preserve">
     <value>Εκτέλεση στο Docker</value>
@@ -127,13 +127,13 @@
     <value>Εκτέλεση στο Visual Studio</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>Αυτό-Χειρισμός</value>
+    <value>Αυτοφιλοξενία</value>
   </data>
   <data name="Storage" xml:space="preserve">
     <value>Αποθήκευση</value>
   </data>
   <data name="Storage:Path keeps package objects, local packages, avatars, and GPG keyrings. Storage:ExportPath keeps exported static repository artifacts. Both paths should be durable on a real server." xml:space="preserve">
-    <value>Το Storage:Path περιέχει αντικείμενα πακέτων, τοπικά πακέτα, εικόνες προφίλ (avatars) και δακτυλίους κλειδιών GPG. Το Storage:ExportPath περιέχει τις εξεγερμένες στατικές δομές αποθετηρίου. Και οι δύο διαδρομές πρέπει να είναι αξιόπιστες σε έναν πραγματικό διακομιστή.</value>
+    <value>Το Storage:Path περιέχει αντικείμενα πακέτων, τοπικά πακέτα, εικόνες προφίλ (avatars) και δακτυλίους κλειδιών GPG. Το Storage:ExportPath περιέχει τις εξαγόμενα στατικά αντικείμενα αποθετηρίου. Και οι δύο διαδρομές πρέπει να είναι αξιόπιστες σε έναν πραγματικό διακομιστή.</value>
   </data>
   <data name="That will start a web server at http://localhost:5000 and you can test the app." xml:space="preserve">
     <value>Αυτό θα ξεκινήσει έναν διακομιστή ιστού στην http://localhost:5000 και μπορείτε να δοκιμάσετε την εφαρμογή.</value>

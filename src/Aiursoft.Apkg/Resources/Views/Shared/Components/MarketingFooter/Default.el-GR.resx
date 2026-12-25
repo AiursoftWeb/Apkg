@@ -49,7 +49,7 @@
     <value>Έργο</value>
   </data>
   <data name="Report an Issue" xml:space="preserve">
-    <value>Αναφορά Προβλήματος</value>
+    <value>Αναφορά προβλήματος</value>
   </data>
   <data name="Resources" xml:space="preserve">
     <value>Πόροι</value>
@@ -58,7 +58,16 @@
     <value>Κοινωνικά</value>
   </data>
   <data name="Source Code" xml:space="preserve">
-    <value>Πηγαίος Κώδικας</value>
+    <value>Πηγαίος κώδικας</value>
   </data>
 
+  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
+    <value>Το Apkg είναι ένας διακομιστής αποθετηρίων APT και μια αλυσίδα εργαλείων πακεταρίσματος για υπογεγραμμένα αποθετήρια Debian, ανάντη καθρέφτες και ροές δημοσίευσης &lt;code&gt;.apkg&lt;/code&gt;.</value>
+  </data>
+  <data name=".aosproj Format" xml:space="preserve">
+    <value>Μορφή .aosproj</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>Άδεια χρήσης</value>
+  </data>
 </root>

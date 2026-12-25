@@ -154,4 +154,7 @@
     <value>项</value>
   </data>
 
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>您确定要删除镜像 &lt;strong&gt;{0}&lt;/strong&gt; 吗？</value>
+  </data>
 </root>

@@ -76,7 +76,7 @@
     <value>Αντιγραφή</value>
   </data>
   <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
-    <value>Η αντιγραφή απέτυχε. Αντιγράψτε τη所选 εντολή χειροκίνητα.</value>
+    <value>Η αντιγραφή απέτυχε. Αντιγράψτε την επιλεγμένη εντολή χειροκίνητα.</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Περιγραφή</value>

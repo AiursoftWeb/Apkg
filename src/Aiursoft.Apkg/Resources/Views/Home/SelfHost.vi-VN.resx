@@ -25,7 +25,7 @@
     <value>Apkg</value>
   </data>
   <data name="Apkg is an APT repository server and Debian package publishing platform. Host it when you need signed repository snapshots, upstream Ubuntu mirror ingestion, API-key package publishing, and browser-based operations for repositories, certificates, users, roles, and jobs." xml:space="preserve">
-    <value>Apkg là một máy chủ kho APT và nền tảng phát hành gói Debian. Hãy tự triển khai nó khi bạn cần các bản chụp kho được ký, nạp镜像 Ubuntu gốc, phát hành gói qua API-key, và thao tác qua trình duyệt cho các kho, chứng chỉ, người dùng, vai trò, và tác vụ.</value>
+    <value>Apkg là một máy chủ kho APT và nền tảng phát hành gói Debian. Hãy tự triển khai nó khi bạn cần các bản chụp kho được ký, nạp bản sao Ubuntu gốc, phát hành gói qua API-key, và thao tác qua trình duyệt cho các kho, chứng chỉ, người dùng, vai trò, và tác vụ.</value>
   </data>
   <data name="Apkg uses SQLite by default. For production MySQL, edit the ConnectionStrings section in appsettings.json and set DbType to MySql with your server connection string." xml:space="preserve">
     <value>Apkg sử dụng SQLite theo mặc định. Để triển khai MySQL trong môi trường sản xuất, hãy chỉnh sửa phần ConnectionStrings trong file appsettings.json và đặt DbType thành MySql kèm theo chuỗi kết nối máy chủ của bạn.</value>

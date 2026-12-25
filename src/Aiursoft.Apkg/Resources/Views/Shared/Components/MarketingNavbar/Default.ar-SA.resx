@@ -31,10 +31,16 @@
     <value>GitHub</value>
   </data>
   <data name="Source Code" xml:space="preserve">
-    <value>الكود المصدري</value>
+    <value>الشيفرة المصدرية</value>
   </data>
   <data name="Try the dashboard" xml:space="preserve">
     <value>جرب لوحة التحكم</value>
   </data>
 
+  <data name="Issues" xml:space="preserve">
+    <value>المشكلات</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>لوحة التحكم</value>
+  </data>
 </root>

@@ -31,10 +31,16 @@
     <value>GitHub</value>
   </data>
   <data name="Source Code" xml:space="preserve">
-    <value>Πηγαίος Κώδικας</value>
+    <value>Πηγαίος κώδικας</value>
   </data>
   <data name="Try the dashboard" xml:space="preserve">
     <value>Δοκιμάστε τον πίνακα ελέγχου</value>
   </data>
 
+  <data name="Issues" xml:space="preserve">
+    <value>Ζητήματα</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Πίνακας ελέγχου</value>
+  </data>
 </root>

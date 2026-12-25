@@ -55,7 +55,7 @@
     <value>इस मिरर के लिए URL पूर्वसूत्र (उदाहरण के लिए &apos;ubuntu&apos;)।</value>
   </data>
   <data name="The base URL of the upstream server (e.g. &apos;https://mirrors.ubuntu.com/&apos;). Distro name will be appended automatically." xml:space="preserve">
-    <value>अपस्ट्रीम सर्वर का बेस URL (उदाहरण के लिए, &apos;https://mirrors.ubuntu.com/&apos;). डistro नाम स्वचालित रूप से जोड़ा जाएगा।</value>
+    <value>अपस्ट्रीम सर्वर का बेस URL (उदाहरण के लिए, &apos;https://mirrors.ubuntu.com/&apos;). डिस्ट्रो नाम स्वचालित रूप से जोड़ा जाएगा।</value>
   </data>
 
 </root>

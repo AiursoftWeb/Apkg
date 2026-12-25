@@ -55,10 +55,10 @@
     <value>Λεπτομέρειες</value>
   </data>
   <data name="Distro" xml:space="preserve">
-    <value>Διστρο</value>
+    <value>Διανομή</value>
   </data>
   <data name="Each repository maps to a suite (e.g. questing). Use &lt;code&gt;apkg add-source&lt;/code&gt; to configure a repo on your machine." xml:space="preserve">
-    <value>Κάθε αποθετήριο αντιστοιχεί σε έναν οικόγρο (π.χ. questing). Χρησιμοποιήστε την εντολή &lt;code&gt;apkg add-source&lt;/code&gt; για να ρυθμίσετε ένα αποθετήριο στο μηχάνημά σας.</value>
+    <value>Κάθε αποθετήριο αντιστοιχεί σε έναν σουίτα (π.χ. questing). Χρησιμοποιήστε την εντολή &lt;code&gt;apkg add-source&lt;/code&gt; για να ρυθμίσετε ένα αποθετήριο στο μηχάνημά σας.</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Επεξεργασία</value>
@@ -109,4 +109,7 @@
     <value>Είτε το αρχείο Release του αποθετηρίου είναι υπογεγραμμένο με GPG. Οι πελάτες apt, που έχουν διαμορφωθεί με την παράμετρο &apos;signed-by=&apos; στο sources.list, θα απορρίπτουν αποθετήρια που δεν είναι υπογεγραμμένα ή υπογράφονται με το λάθος κλειδί.</value>
   </data>
 
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>Είστε βέβαιοι ότι θέλετε να διαγράψετε το αποθετήριο &lt;strong&gt;{0}&lt;/strong&gt;;</value>
+  </data>
 </root>

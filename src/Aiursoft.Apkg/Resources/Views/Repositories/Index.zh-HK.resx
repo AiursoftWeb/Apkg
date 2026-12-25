@@ -58,7 +58,7 @@
     <value>發行版</value>
   </data>
   <data name="Each repository maps to a suite (e.g. questing). Use &lt;code&gt;apkg add-source&lt;/code&gt; to configure a repo on your machine." xml:space="preserve">
-    <value>每個儲存庫對應一個套件（例如 questing）。使用 &lt;code&gt;apkg add-source&lt;/code&gt; 喺你部機上設定一個儲存庫。</value>
+    <value>每個儲存庫對應一個套件（例如 questing）。使用 &lt;code&gt;apkg add-source&lt;/code&gt; 在您的裝置上設定儲存庫。</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>編輯</value>
@@ -109,4 +109,7 @@
     <value>儲存庫的 Release 檔案是否經過 GPG 簽署。在 sources.list 中配置了 &apos;signed-by=&apos; 的 apt 用戶端，會拒絕未簽署或使用錯誤金鑰簽署的儲存庫。</value>
   </data>
 
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>您確定要刪除儲存庫 &lt;strong&gt;{0}&lt;/strong&gt; 嗎？</value>
+  </data>
 </root>

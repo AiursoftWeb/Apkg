@@ -25,7 +25,7 @@
     <value>समुदाय</value>
   </data>
   <data name="Documentation" xml:space="preserve">
-    <value>प्रलेखन</value>
+    <value>दस्तावेज़ीकरण</value>
   </data>
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
@@ -37,4 +37,10 @@
     <value>डैशबोर्ड आज़माएं</value>
   </data>
 
+  <data name="Issues" xml:space="preserve">
+    <value>समस्याएँ</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>डैशबोर्ड</value>
+  </data>
 </root>

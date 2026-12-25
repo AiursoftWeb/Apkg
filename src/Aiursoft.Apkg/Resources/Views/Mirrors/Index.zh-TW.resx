@@ -76,7 +76,7 @@
     <value>最後一次拉取</value>
   </data>
   <data name="Mirrors run on a schedule. Check the &apos;Last Pull&apos; column to see when each mirror was last synchronized." xml:space="preserve">
-    <value>鏡像按排程執行。請查看「Last Pull」欄位以了解每個鏡像上次同步的時間。</value>
+    <value>鏡像按排程執行。請查看「最後一次拉取」欄位以了解每個鏡像上次同步的時間。</value>
   </data>
   <data name="Never Pull" xml:space="preserve">
     <value>從未同步</value>
@@ -154,4 +154,7 @@
     <value>項目</value>
   </data>
 
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>您確定要刪除鏡像 &lt;strong&gt;{0}&lt;/strong&gt; 嗎？</value>
+  </data>
 </root>

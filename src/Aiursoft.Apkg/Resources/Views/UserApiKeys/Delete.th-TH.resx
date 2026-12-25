@@ -55,7 +55,7 @@
     <value>เพิกถอนคีย์</value>
   </data>
   <data name="This action cannot be undone. Clients and pipelines using this key will immediately lose access." xml:space="preserve">
-    <value>การดำเนินการนี้ไม่สามารถย้อนกลับได้ ไคลเอนต์และ管道ที่ใช้คีย์นี้จะสูญเสียการเข้าถึงทันที</value>
+    <value>การดำเนินการนี้ไม่สามารถย้อนกลับได้ ไคลเอนต์และไปป์ไลน์ที่ใช้คีย์นี้จะสูญเสียการเข้าถึงทันที</value>
   </data>
   <data name="Total Calls" xml:space="preserve">
     <value>จำนวนการเรียกทั้งหมด</value>

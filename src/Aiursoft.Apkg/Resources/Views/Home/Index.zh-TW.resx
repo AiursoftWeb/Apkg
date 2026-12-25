@@ -94,7 +94,7 @@
     <value>內建管理後台</value>
   </data>
   <data name="Administrators can manage repositories, upstream mirrors, signing certificates, API keys, package upload history, background jobs, permissions, users, and global settings from the web UI." xml:space="preserve">
-    <value>管理員可透過網頁介面管理儲存庫、上游鏡像、簽署憑證、API 金鑰、套件上傳記錄、背景工作、權限、使用者及全球設定。</value>
+    <value>管理員可透過網頁介面管理儲存庫、上游鏡像、簽署憑證、API 金鑰、套件上傳記錄、背景工作、權限、使用者及全域設定。</value>
   </data>
   <data name="After sync and signing, machines consume the repository with normal APT source files and &lt;code&gt;apt install&lt;/code&gt; commands." xml:space="preserve">
     <value>同步並簽署完成後，機器將使用標準 APT 來源檔案與 &lt;code&gt;apt install&lt;/code&gt; 命令來存取存放庫。</value>
@@ -130,7 +130,7 @@
     <value>Apkg 儀表板顯示套件儲存庫管理</value>
   </data>
   <data name="Apkg sits between upstream archives, package developers, and client machines. It turns mirror metadata and uploaded overrides into signed, stable repository snapshots." xml:space="preserve">
-    <value>Apkg 介於上游套件庫、套件開發人員與客戶端電腦之間，將鏡像金鑰與上傳的覆寫設定轉換為經過簽署且穩定的套件庫快照。</value>
+    <value>Apkg 介於上游套件庫、套件開發人員與客戶端電腦之間，將鏡像中繼資料與上傳的覆寫設定轉換為經過簽署且穩定的套件庫快照。</value>
   </data>
   <data name="Architecture Philosophy" xml:space="preserve">
     <value>架構理念</value>
@@ -202,7 +202,7 @@
     <value>建置與流程</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
-    <value>一次建置，随处執行。完全容器化架構。</value>
+    <value>一次建置，隨處執行。完全容器化架構。</value>
   </data>
   <data name="Build safely." xml:space="preserve">
     <value>安全建置。</value>
@@ -241,7 +241,7 @@
     <value>CI 交叉編譯在 amd64/arm64 上表現優異，但 Debian 的原生 Buildd 能捕捉到交叉工具鏈會遺漏的特定架構未定義行為（UB）。</value>
   </data>
   <data name="CI cross-compilation with per-arch &lt;code&gt;Condition&lt;/code&gt; attributes. Real-time atomic pipeline — sync, sign, swap via &lt;code&gt;rename(2)&lt;/code&gt;. Clients never see half-written metadata." xml:space="preserve">
-    <value>使用依架構而定的 &lt;code&gt;Condition&lt;/code&gt; 屬性的 CI 交叉編譯。即時原子化 pipeline — 透過 &lt;code&gt;rename(2)&lt;/code&gt; 進行同步、簽署與切換。用戶端絕不會看到未寫入完成的元數據。</value>
+    <value>使用依架構而定的 &lt;code&gt;Condition&lt;/code&gt; 屬性的 CI 交叉編譯。即時原子化管線 — 透過 &lt;code&gt;rename(2)&lt;/code&gt; 進行同步、簽署與切換。用戶端絕不會看到未寫入完成的元數據。</value>
   </data>
   <data name="CLI quick start" xml:space="preserve">
     <value>CLI 快速入門</value>
@@ -334,7 +334,7 @@
     <value>預設 SQLite 資料庫，無需設定</value>
   </data>
   <data name="Describe packages once in a declarative &lt;code&gt;.aosproj&lt;/code&gt; file. No fragile post-install scripts, no per-distro boilerplate — just files, folders, dependencies, and services." xml:space="preserve">
-    <value>在單一具宣告性的 &lt;code&gt;.aosproj&lt;/code&gt; 檔案中描述套件。無需脆弱的事後安裝腳本，亦無需各發行版專屬的定型文，僅包含檔案、資料夾、相依性與服務。</value>
+    <value>在單一具宣告性的 &lt;code&gt;.aosproj&lt;/code&gt; 檔案中描述套件。無需脆弱的安裝後指令稿，亦無需各發行版專屬的樣板程式碼，僅包含檔案、資料夾、相依性與服務。</value>
   </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>為所有人設計，從新手到專家皆適用。</value>
@@ -355,13 +355,13 @@
     <value>開發者體驗</value>
   </data>
   <data name="Developers describe package contents once, build Debian artifacts locally or in CI, push a &lt;code&gt;.apkg&lt;/code&gt; bundle, and let the server route packages into the right repositories." xml:space="preserve">
-    <value>開發人員只需一次描述套件內容，即可在當地或 CI 中建構 Debian 產物，上傳 &lt;code&gt;.apkg&lt;/code&gt; 軟體包，並由伺服器自動將套件路由至正確的儲存庫。</value>
+    <value>開發人員只需一次描述套件內容，即可在本機或 CI 中建構 Debian 產物，上傳 &lt;code&gt;.apkg&lt;/code&gt; 軟體包，並由伺服器自動將套件路由至正確的儲存庫。</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
     <value>討論頁面</value>
   </data>
   <data name="Distribution" xml:space="preserve">
-    <value>發行版</value>
+    <value>分發</value>
   </data>
   <data name="Distribution Infrastructure" xml:space="preserve">
     <value>發行基礎架構</value>
@@ -484,7 +484,7 @@
     <value>透過面對面的金鑰簽署派對建立 GPG 信任網。信任機制完全去中心化，沒有任何單一機構能掌控金鑰環。</value>
   </data>
   <data name="Generate &lt;code&gt;.deb&lt;/code&gt; packages with Debian control metadata and maintainer scripts produced from the project file." xml:space="preserve">
-    <value>產生包含由專案檔案生成的 Debian 控制金鑰及維護者指令稿的 &lt;code&gt;.deb&lt;/code&gt; 套件。</value>
+    <value>產生包含由專案檔案生成的 Debian 控制中繼資料及維護者指令稿的 &lt;code&gt;.deb&lt;/code&gt; 套件。</value>
   </data>
   <data name="Generate and manage GPG signing certificates, then expose public keys through repository-friendly artifact routes." xml:space="preserve">
     <value>產生並管理 GPG 簽署憑證，然後透過對套件倉庫友善的物件路徑公開金鑰。</value>
@@ -610,7 +610,7 @@
     <value>Lint Check</value>
   </data>
   <data name="Local package overrides" xml:space="preserve">
-    <value>當地套件覆寫</value>
+    <value>本機套件覆寫</value>
   </data>
   <data name="MIT Licence" xml:space="preserve">
     <value>MIT 授權</value>
@@ -715,7 +715,7 @@
     <value>離線可用</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
-    <value>一键啟動</value>
+    <value>一鍵啟動</value>
   </data>
   <data name="One-Click APT Source Setup" xml:space="preserve">
     <value>一鍵 APT 來源設定</value>
@@ -847,7 +847,7 @@
     <value>安全性與信任</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>自行托管</value>
+    <value>自行託管</value>
   </data>
   <data name="Serve &lt;code&gt;InRelease&lt;/code&gt;, &lt;code&gt;Release&lt;/code&gt;, &lt;code&gt;Packages.gz&lt;/code&gt;, &lt;code&gt;Contents&lt;/code&gt;, certificates, and pool files from Debian-style URLs." xml:space="preserve">
     <value>透過類 Debian 的 URL 提供 &lt;code&gt;InRelease&lt;/code&gt;、&lt;code&gt;Release&lt;/code&gt;、&lt;code&gt;Packages.gz&lt;/code&gt;、&lt;code&gt;Contents&lt;/code&gt;、憑證及套件庫檔案。</value>

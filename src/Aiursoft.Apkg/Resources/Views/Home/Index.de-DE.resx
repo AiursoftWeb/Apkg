@@ -40,7 +40,7 @@
     <value>&lt;code&gt;sudo apkg&lt;/code&gt; funktioniert nicht direkt nach der Installation, da der PATH von root &lt;code&gt;~/.dotnet/tools&lt;/code&gt; nicht enthält. Erstellen Sie einmalig einen symbolischen Link, und es funktioniert dauerhaft:</value>
   </data>
   <data name="&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; is battle-tested infrastructure that has delivered Debian to millions for over two decades. &lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; does not aim to replace it — it trades some of that generality for a modern, CI-native, cloud-deployable APT repository that a small team can operate." xml:space="preserve">
-    <value>&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; ist eine erprobte Infrastruktur, die seit über zwei Jahrzehnten Debian an Millionen von Nutzern liefert. &lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; zielt nicht darauf ab, Dak zu ersetzen — es tauscht einen Teil dieser Allgemeingültigkeit gegen ein modernes, CI-natives, in der Cloud bereitbares APT-Repository ein, das von einem kleinen Team betrieben werden kann.</value>
+    <value>&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; ist eine erprobte Infrastruktur, die seit über zwei Jahrzehnten Debian an Millionen von Nutzern liefert. &lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; zielt nicht darauf ab, Dak zu ersetzen — es tauscht einen Teil dieser Allgemeingültigkeit gegen ein modernes, CI-natives, in der Cloud bereitstellbares APT-Repository ein, das von einem kleinen Team betrieben werden kann.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Ein integriertes rollenbasiertes Zugriffskontrollsystem (RBAC) für eine feingranulare Berechtigungsverwaltung.</value>
@@ -85,7 +85,7 @@
     <value>Erreichen Sie mehr mit Aiursoft Template</value>
   </data>
   <data name="Add a source" xml:space="preserve">
-    <value>Quellcode hinzufügen</value>
+    <value>Paketquelle hinzufügen</value>
   </data>
   <data name="Add a source (requires sudo)" xml:space="preserve">
     <value>Quelle hinzufügen (erfordert sudo)</value>
@@ -130,7 +130,7 @@
     <value>Apkg-Dashboard zur Verwaltung des Paket-Repositories</value>
   </data>
   <data name="Apkg sits between upstream archives, package developers, and client machines. It turns mirror metadata and uploaded overrides into signed, stable repository snapshots." xml:space="preserve">
-    <value>Apkg liegt zwischen Upstream-Archiven, Paketentwicklern und Client-Maschinen. Es verwandelt Spiegelexternenmetadaten und hochgeladene Overrides in signierte, stabile Repository-Snapshots.</value>
+    <value>Apkg liegt zwischen Upstream-Archiven, Paketentwicklern und Client-Maschinen. Es verwandelt Mirror-Metadaten und hochgeladene Overrides in signierte, stabile Repository-Snapshots.</value>
   </data>
   <data name="Architecture Philosophy" xml:space="preserve">
     <value>Architekturphilosophie</value>
@@ -556,10 +556,10 @@
     <value>IDE-Unterstützung</value>
   </data>
   <data name="If you have written a &lt;code&gt;.csproj&lt;/code&gt; you already know &lt;code&gt;.aosproj&lt;/code&gt;. XML-based, toolable, and integrated with the Apkg CLI for linting, building, and publishing." xml:space="preserve">
-    <value>Wenn Sie bereits eine &lt;code&gt;.csproj&lt;/code&gt; erstellt haben, kennen Sie &lt;code&gt;.aosproj&lt;/code&gt; bereits. XML-basiert, toolbar und integriert mit dem Apkg-CLI für Linting, Erstellen und Veröffentlichen.</value>
+    <value>Wenn Sie bereits eine &lt;code&gt;.csproj&lt;/code&gt; erstellt haben, kennen Sie &lt;code&gt;.aosproj&lt;/code&gt; bereits. XML-basiert, werkzeugfreundlich und integriert mit dem Apkg-CLI für Linting, Erstellen und Veröffentlichen.</value>
   </data>
   <data name="Imperative &lt;code&gt;debian/rules&lt;/code&gt; and dh macros. Mastering Debian packaging takes months of learning arcane shell scripts." xml:space="preserve">
-    <value>Imperatives `&lt;code&gt;debian/rules&lt;/code&gt;` und dh-Makros. Die Beherrschung des Debian-Packings erfordert Monate des Lernens esoterischer Shell-Skripte.</value>
+    <value>Imperatives &lt;code&gt;debian/rules&lt;/code&gt; und dh-Makros. Die Beherrschung des Debian-Packings erfordert Monate des Lernens esoterischer Shell-Skripte.</value>
   </data>
   <data name="Included" xml:space="preserve">
     <value>Enthalten</value>
@@ -862,7 +862,7 @@
     <value>Vorläufige Buckets signieren und als primär aktivieren.</value>
   </data>
   <data name="Signed APT hosting" xml:space="preserve">
-    <value>Untergezeichnete APT-Hosting</value>
+    <value>Signiertes APT-Hosting</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Einfach &amp; einfach</value>

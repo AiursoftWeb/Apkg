@@ -61,4 +61,13 @@
     <value>ซอร์สโค้ด</value>
   </data>
 
+  <data name="Apkg is an APT repository server and packaging toolchain for signed Debian repositories, upstream mirrors, and &lt;code&gt;.apkg&lt;/code&gt; publishing workflows." xml:space="preserve">
+    <value>Apkg คือเซิร์ฟเวอร์คลัง APT และชุดเครื่องมือสร้างแพ็กเกจสำหรับคลัง Debian ที่ลงนามแล้ว มิเรอร์ต้นทาง และเวิร์กโฟลว์การเผยแพร่ &lt;code&gt;.apkg&lt;/code&gt;</value>
+  </data>
+  <data name=".aosproj Format" xml:space="preserve">
+    <value>รูปแบบ .aosproj</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>สัญญาอนุญาต</value>
+  </data>
 </root>

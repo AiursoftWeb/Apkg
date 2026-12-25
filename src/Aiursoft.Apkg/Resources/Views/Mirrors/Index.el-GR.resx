@@ -136,7 +136,7 @@
     <value>Απροστάτευτο</value>
   </data>
   <data name="Upstream Mirrors" xml:space="preserve">
-    <value>Κάτοψη Καθρέφτων</value>
+    <value>Ανάντη Καθρέφτες</value>
   </data>
   <data name="Verification Failed" xml:space="preserve">
     <value>Αποτυχία επαλήθευσης</value>
@@ -151,4 +151,7 @@
     <value>αντικείμενα</value>
   </data>
 
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>Είστε βέβαιοι ότι θέλετε να διαγράψετε τον καθρέφτη &lt;strong&gt;{0}&lt;/strong&gt;;</value>
+  </data>
 </root>

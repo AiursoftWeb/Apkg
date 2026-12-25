@@ -22,7 +22,7 @@
     <value>การสนับสนุนแบบ &quot;Fire-and-forget&quot; สำหรับงานที่ใช้เวลานาน (เช่น อีเมลหรือ AI) พร้อมด้วย GUI สำหรับการจัดการคิว การประมวลผลแบบขนาน และการยกเลิก</value>
   </data>
   <data name="&quot;Traditional Debian packaging scatters package definition across half a dozen files — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — each in its own arcane dialect. I designed &lt;code&gt;.aosproj&lt;/code&gt; to replace all of that with a single declarative manifest. Structured XML makes dependency graphs trivially parseable by both humans and CI machines. CI pipelines collapse to &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;. It turns Linux distribution packaging from a black art into standard software engineering.&quot;" xml:space="preserve">
-    <value>การสร้างแพ็กเกจแบบดั้งเดิมของ Debian กระจายนิยามแพ็กเกจข้ามไฟล์กว่าครึ่งโหล — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — ซึ่งแต่ละไฟล์มีภาษาของตนเองที่เข้าใจยาก ฉันออกแบบ &lt;code&gt;.aosproj&lt;/code&gt; เพื่อแทนที่สิ่งทั้งหมดด้วยแมนิเฟสต์แบบ Declarative เพียงไฟล์เดียว โครงสร้าง XML ช่วยให้กราฟการพึ่งพาการพึ่งพาสามารถวิเคราะห์ได้อย่างง่ายดายทั้งโดยมนุษย์และเครื่อง CI ไพรเซิล CI ลดเหลือเพียงคำสั่ง &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt; สิ่งนี้เปลี่ยนการสร้างแพ็กเกจการกระจาย Linux จากศาสตร์มืดให้เป็นวิศวกรรมซอฟต์แวร์มาตรฐาน</value>
+    <value>การสร้างแพ็กเกจแบบดั้งเดิมของ Debian กระจายนิยามแพ็กเกจข้ามไฟล์กว่าครึ่งโหล — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — ซึ่งแต่ละไฟล์มีภาษาของตนเองที่เข้าใจยาก ฉันออกแบบ &lt;code&gt;.aosproj&lt;/code&gt; เพื่อแทนที่สิ่งทั้งหมดด้วยแมนิเฟสต์แบบ Declarative เพียงไฟล์เดียว โครงสร้าง XML ช่วยให้กราฟการพึ่งพาสามารถวิเคราะห์ได้อย่างง่ายดายทั้งโดยมนุษย์และเครื่อง CI ไปป์ไลน์ CI ลดเหลือเพียงคำสั่ง &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt; สิ่งนี้เปลี่ยนการสร้างแพ็กเกจการกระจาย Linux จากศาสตร์มืดให้เป็นวิศวกรรมซอฟต์แวร์มาตรฐาน</value>
   </data>
   <data name=".NET Global Tool" xml:space="preserve">
     <value>เครื่องมือระดับสากล .NET</value>
@@ -40,7 +40,7 @@
     <value>&lt;code&gt;sudo apkg&lt;/code&gt; จะไม่สามารถใช้งานได้ทันที เนื่องจาก PATH ของ root ไม่รวม &lt;code&gt;~/.dotnet/tools&lt;/code&gt; สร้าง symlink เพียงครั้งเดียวก็จะใช้งานได้ตลอดไป:</value>
   </data>
   <data name="&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; is battle-tested infrastructure that has delivered Debian to millions for over two decades. &lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; does not aim to replace it — it trades some of that generality for a modern, CI-native, cloud-deployable APT repository that a small team can operate." xml:space="preserve">
-    <value>&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; คือโครงสร้างพื้นฐานที่ผ่านการพิสูจน์ในสถานการณ์จริงมาแล้ว โดยได้ให้บริการ Debian แก่ผู้ใช้หลายล้านคนมานานกว่าสองทศวรรษ &lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; ไม่ได้มีจุดประสงค์เพื่อแทนที่ระบบดังกล่าว แต่เป็นการแลกเปลี่ยนความหลากหลายในบางด้านไป เพื่อ换取ระบบ APT repository ที่ทันสมัย รองรับ CI โดยกำเนิด และรองรับการปรับใช้ในคลาวด์ ซึ่งทีมงานขนาดเล็กสามารถบริหารจัดการได้อย่างมีประสิทธิภาพ</value>
+    <value>&lt;strong class=&quot;text-white&quot;&gt;Dak&lt;/strong&gt; คือโครงสร้างพื้นฐานที่ผ่านการพิสูจน์ในสถานการณ์จริงมาแล้ว โดยได้ให้บริการ Debian แก่ผู้ใช้หลายล้านคนมานานกว่าสองทศวรรษ &lt;strong class=&quot;text-primary&quot;&gt;Apkg&lt;/strong&gt; ไม่ได้มีจุดประสงค์เพื่อแทนที่ระบบดังกล่าว แต่เป็นการแลกเปลี่ยนความหลากหลายในบางด้านไป เพื่อแลกกับระบบ APT repository ที่ทันสมัย รองรับ CI โดยกำเนิด และรองรับการปรับใช้ในคลาวด์ ซึ่งทีมงานขนาดเล็กสามารถบริหารจัดการได้อย่างมีประสิทธิภาพ</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>ระบบควบคุมการเข้าถึงตามบทบาท (RBAC) ในตัว สำหรับการจัดการสิทธิ์แบบละเอียด</value>
@@ -94,7 +94,7 @@
     <value>รวมเว็บไซต์ผู้ดูแลระบบ</value>
   </data>
   <data name="Administrators can manage repositories, upstream mirrors, signing certificates, API keys, package upload history, background jobs, permissions, users, and global settings from the web UI." xml:space="preserve">
-    <value>ผู้ดูแลระบบสามารถจัดการกับเรโปジトリ, อัปสตรีมมิเรอร์, ใบรับรองลายเซ็น, คีย์ API, ประวัติการอัปโหลดแพ็กเกจ, งานพื้นหลัง, สิทธิ์, ผู้ใช้, และการตั้งค่าทั่วโลกได้ทางเว็บ UI</value>
+    <value>ผู้ดูแลระบบสามารถจัดการกับรีโพสิทอรี, อัปสตรีมมิเรอร์, ใบรับรองลายเซ็น, คีย์ API, ประวัติการอัปโหลดแพ็กเกจ, งานพื้นหลัง, สิทธิ์, ผู้ใช้, และการตั้งค่าทั่วโลกได้ทางเว็บ UI</value>
   </data>
   <data name="After sync and signing, machines consume the repository with normal APT source files and &lt;code&gt;apt install&lt;/code&gt; commands." xml:space="preserve">
     <value>หลังจากซิงค์และเซ็นชื่อ ระบบจะดึงข้อมูลจากแหล่งเก็บแพ็กเกจโดยใช้ไฟล์แหล่งข้อมูล APT ปกติและคำสั่ง &lt;code&gt;apt install&lt;/code&gt;</value>
@@ -130,7 +130,7 @@
     <value>แดชบอร์ด Apkg แสดงการจัดการที่เก็บแพ็กเกจ</value>
   </data>
   <data name="Apkg sits between upstream archives, package developers, and client machines. It turns mirror metadata and uploaded overrides into signed, stable repository snapshots." xml:space="preserve">
-    <value>Apkg ทำหน้าที่เป็นตัวกลางระหว่างอาร์ไคว์ต้นทาง ผู้พัฒนาแพ็กเกจ และเครื่องไคลเอนต์ โดยแปลงข้อมูลเมตาจากมิเรอร์และค่าโอเวอร์ไรด์ที่อัปโหลดให้เป็นสแนปช็อตนคราปพลิเคชันที่ผ่านการเซ็นชื่อและมีความเสถียร</value>
+    <value>Apkg ทำหน้าที่เป็นตัวกลางระหว่างอาร์ไคว์ต้นทาง ผู้พัฒนาแพ็กเกจ และเครื่องไคลเอนต์ โดยแปลงข้อมูลเมตาจากมิเรอร์และค่าโอเวอร์ไรด์ที่อัปโหลดให้เป็นสแนปช็อตของคลังที่ผ่านการเซ็นชื่อและมีความเสถียร</value>
   </data>
   <data name="Architecture Philosophy" xml:space="preserve">
     <value>ปรัชญาสถาปัตยกรรม</value>
@@ -241,7 +241,7 @@
     <value>การคอมไพล์ข้ามสถาปัตยกรรมด้วย CI ทำได้ดีบน amd64/arm64 แต่ระบบ Buildd แบบเนทีฟของ Debian สามารถตรวจจับ UB ที่ขึ้นกับสถาปัตยกรรมซึ่งชุดเครื่องมือคอมไพล์ข้ามสถาปัตยกรรมมักมองข้ามได้</value>
   </data>
   <data name="CI cross-compilation with per-arch &lt;code&gt;Condition&lt;/code&gt; attributes. Real-time atomic pipeline — sync, sign, swap via &lt;code&gt;rename(2)&lt;/code&gt;. Clients never see half-written metadata." xml:space="preserve">
-    <value>การคอมไพล์ข้ามสถาปัตยกรรม (CI cross-compilation) โดยใช้งานลักษณะ &lt;code&gt;Condition&lt;/code&gt; เฉพาะสถาปัตยกรรม ป้ายพาหนะอะตอมมิกแบบเรียลไทม์ — ซิงค์, เซ็นชื่อ, แลกเปลี่ยนผ่าน &lt;code&gt;rename(2)&lt;/code&gt; ไคลเอ็นต์จะไม่เคยเห็นข้อมูลเมตาที่เขียนยังไม่เสร็จสมบูรณ์</value>
+    <value>การคอมไพล์ข้ามสถาปัตยกรรม (CI cross-compilation) โดยใช้งานลักษณะ &lt;code&gt;Condition&lt;/code&gt; เฉพาะสถาปัตยกรรม ไปป์ไลน์แบบอะตอมมิกเรียลไทม์ — ซิงค์, เซ็นชื่อ, แลกเปลี่ยนผ่าน &lt;code&gt;rename(2)&lt;/code&gt; ไคลเอ็นต์จะไม่เคยเห็นข้อมูลเมตาที่เขียนยังไม่เสร็จสมบูรณ์</value>
   </data>
   <data name="CLI quick start" xml:space="preserve">
     <value>เริ่มต้นใช้งาน CLI</value>
@@ -262,7 +262,7 @@
     <value>มาพร้อมการทดสอบหน่วยที่เข้มงวด ทำให้การพัฒนาแบบทดสอบเป็นหลักทำได้ง่าย</value>
   </data>
   <data name="Command line flow" xml:space="preserve">
-    <value>ขั้นตอนการใช้งานทาง命令行</value>
+    <value>เวิร์กโฟลว์ผ่านคอมมานด์ไลน์</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>เอกสารคู่มือที่ครอบคลุม</value>
@@ -319,7 +319,7 @@
     <value>พร้อมใช้งานตั้งแต่วันแรก</value>
   </data>
   <data name="Debian&apos;s &lt;code&gt;Dak&lt;/code&gt; has served the community for decades. Apkg takes a different path — shaped by modern CI/CD, cloud infrastructure, and declarative tooling. Both have strengths. Both have trade-offs." xml:space="preserve">
-    <value>Dak ของ Debian ได้ให้บริการแก่ชุมชนมากว่าหลายทศวรรษ Apkg เลือกเส้นทางที่แตกต่างกัน — ถูกออกแบบมาให้สอดคล้องกับ CI/CD สมัยใหม่ โครงสร้างพื้นฐานบนคลาวด์ และเครื่องมือแบบประกาศนัย (declarative tooling) ทั้งสองระบบมีจุดแข็งด้วยกัน และทั้งสองระบบก็มีข้อแลกเปลี่ยนที่ต่างกัน</value>
+    <value>&lt;code&gt;Dak&lt;/code&gt; ของ Debian ได้ให้บริการแก่ชุมชนมากว่าหลายทศวรรษ Apkg เลือกเส้นทางที่แตกต่างกัน — ถูกออกแบบมาให้สอดคล้องกับ CI/CD สมัยใหม่ โครงสร้างพื้นฐานบนคลาวด์ และเครื่องมือแบบประกาศนัย (declarative tooling) ทั้งสองระบบมีจุดแข็งด้วยกัน และทั้งสองระบบก็มีข้อแลกเปลี่ยนที่ต่างกัน</value>
   </data>
   <data name="Declarative &lt;code&gt;.aosproj&lt;/code&gt; files with MSBuild syntax. Files, deps, and scripts in one manifest — if you know &lt;code&gt;.csproj&lt;/code&gt;, you know packaging." xml:space="preserve">
     <value>ไฟล์ &lt;code&gt;.aosproj&lt;/code&gt; แบบ Declarative พร้อมไวยากรณ์ MSBuild ไฟล์ การพึ่งพา และสคริปต์ทั้งหมดอยู่ใน Manifest เดียว — หากคุณเข้าใจ &lt;code&gt;.csproj&lt;/code&gt; คุณก็เข้าใจการบรรจุแพ็กเกจ</value>
@@ -334,7 +334,7 @@
     <value>ฐานข้อมูล SQLite แบบเริ่มต้น ไม่ต้องตั้งค่า</value>
   </data>
   <data name="Describe packages once in a declarative &lt;code&gt;.aosproj&lt;/code&gt; file. No fragile post-install scripts, no per-distro boilerplate — just files, folders, dependencies, and services." xml:space="preserve">
-    <value>อธิบายแพ็กเกจเพียงครั้งเดียวในไฟล์ &lt;code&gt;.aosproj&lt;/code&gt; แบบ Declarative ไม่ต้องใช้สคริปต์หลังติดตั้งที่บอบบาง ไม่ต้องเขียนโค้ดพื้นฐานซ้ำสำหรับแต่ละระบบแจกจ่าย — มีเพียงไฟล์ โฟลเดอร์ การอ้างอิง 의존성 และบริการ</value>
+    <value>อธิบายแพ็กเกจเพียงครั้งเดียวในไฟล์ &lt;code&gt;.aosproj&lt;/code&gt; แบบ Declarative ไม่ต้องใช้สคริปต์หลังติดตั้งที่บอบบาง ไม่ต้องเขียนโค้ดพื้นฐานซ้ำสำหรับแต่ละระบบแจกจ่าย — มีเพียงไฟล์ โฟลเดอร์ การพึ่งพา และบริการ</value>
   </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>ออกแบบมาเพื่อทุกคน ตั้งแต่มือใหม่จนถึงผู้เชี่ยวชาญ</value>
@@ -355,7 +355,7 @@
     <value>ประสบการณ์ของนักพัฒนา</value>
   </data>
   <data name="Developers describe package contents once, build Debian artifacts locally or in CI, push a &lt;code&gt;.apkg&lt;/code&gt; bundle, and let the server route packages into the right repositories." xml:space="preserve">
-    <value>นักพัฒนาอธิบายเนื้อหาแพ็กเกจเพียงครั้งเดียว สร้างไฟล์ของ Debian ในเครื่องท้องถิ่นหรือใน CI อัปโหลดบандл &lt;code&gt;.apkg&lt;/code&gt; และให้เซิร์ฟเวอร์จัดการเส้นทางแพ็กเกจไปยัง repository ที่ถูกต้อง</value>
+    <value>นักพัฒนาอธิบายเนื้อหาแพ็กเกจเพียงครั้งเดียว สร้างไฟล์ของ Debian ในเครื่องท้องถิ่นหรือใน CI อัปโหลดบันเดิล &lt;code&gt;.apkg&lt;/code&gt; และให้เซิร์ฟเวอร์จัดการเส้นทางแพ็กเกจไปยัง repository ที่ถูกต้อง</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
     <value>หน้าห้องสนทนา</value>
@@ -415,10 +415,10 @@
     <value>รวม Entity Framework Core แล้ว</value>
   </data>
   <data name="Everything needed to publish an APT repository." xml:space="preserve">
-    <value>ทุกสิ่งที่คุณต้องการเพื่อเผยแพร่ repositorium APT</value>
+    <value>ทุกสิ่งที่คุณต้องการเพื่อเผยแพร่ คลัง APT</value>
   </data>
   <data name="Export static artifacts for nginx, caddy, or rsync to edge nodes. APT clients anywhere get &lt;code&gt;apt update &amp;&amp; apt install&lt;/code&gt; — no proprietary agents, no custom tooling." xml:space="preserve">
-    <value>ส่งออกไฟล์สถิตินิพจน์สำหรับ nginx, caddy, หรือ rsync ไปยังโหนดขอบ เครือข่าย APT clients ใดๆ สามารถใช้คำสั่ง &lt;code&gt;apt update &amp;&amp; apt install&lt;/code&gt; — ไม่จำเป็นต้องใช้เอเจนต์เฉพาะหรือเครื่องมือเฉพาะ</value>
+    <value>ส่งออกไฟล์สแตติกสำหรับ nginx, caddy, หรือ rsync ไปยังโหนดขอบ เครือข่าย APT clients ใดๆ สามารถใช้คำสั่ง &lt;code&gt;apt update &amp;&amp; apt install&lt;/code&gt; — ไม่จำเป็นต้องใช้เอเจนต์เฉพาะหรือเครื่องมือเฉพาะ</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>คำถามที่พบบ่อย</value>
@@ -634,10 +634,10 @@
     <value>มาร์กดาวน์เป็นเอชทีเอ็มแอล</value>
   </data>
   <data name="Materialize static artifacts for nginx, caddy, rsync, or edge distribution." xml:space="preserve">
-    <value>สร้างไฟล์สถิตินามธรรมสำหรับ nginx, caddy, rsync หรือการกระจายแบบ Edge</value>
+    <value>สร้างอาร์ติแฟกต์แบบสแตติกสำหรับ nginx, caddy, rsync หรือการกระจายแบบ Edge</value>
   </data>
   <data name="Mirror sync, repository composition, signing, export, and garbage collection are split into independent jobs. Published clients keep reading the last signed primary bucket while new metadata is being prepared." xml:space="preserve">
-    <value>การซิงค์กระจก การประกอบคลังข้อมูล การลงนาม การส่งออก และการจัดเก็บขยะ ถูกแยกออกเป็นงานอิสระ ไคลเอนต์ที่เผยแพร่จะยังคงอ่าน_bucket_หลักที่มีการลงนามล่าสุดขณะเตรียมข้อมูลเมตาดาตาใหม่</value>
+    <value>การซิงค์กระจก การประกอบคลังข้อมูล การลงนาม การส่งออก และการจัดเก็บขยะ ถูกแยกออกเป็นงานอิสระ ไคลเอนต์ที่เผยแพร่จะยังคงอ่านบักเก็ตหลักที่มีการลงนามล่าสุดขณะเตรียมข้อมูลเมตาดาตาใหม่</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>โมเดลจะได้รับการตรวจสอบความถูกต้องทั้งในด้านไคลเอนต์และเซิร์ฟเวอร์โดยอิงจาก annotation ข้อมูล</value>
@@ -886,7 +886,7 @@
     <value>โหมดมืดอัจฉริยะที่ปรับเปลี่ยนอัตโนมัติตามการตั้งค่าระบบของผู้ใช้</value>
   </data>
   <data name="Snapshot Pipeline" xml:space="preserve">
-    <value>Snapshot Pipeline</value>
+    <value>ไปป์ไลน์สแนปช็อต</value>
   </data>
   <data name="Standard Debian repository endpoints for &lt;code&gt;apt update&lt;/code&gt;, &lt;code&gt;apt install&lt;/code&gt;, GPG keys, package indexes, and pool downloads." xml:space="preserve">
     <value>จุดสิ้นสุดมาตรฐานของคลัง Debian สำหรับ &lt;code&gt;apt update&lt;/code&gt;, &lt;code&gt;apt install&lt;/code&gt;, กุญแจ GPG, ดัชนีแพ็กเกจ, และการดาวน์โหลดจาก pool</value>
@@ -907,7 +907,7 @@
     <value>เริ่มต้นโปรเจกต์ใหม่</value>
   </data>
   <data name="Start a package project with &lt;code&gt;.aosproj&lt;/code&gt;, then declare files, folders, scripts, dependencies, services, suites, and architectures." xml:space="preserve">
-    <value>เริ่มต้นโปรเจกต์แพ็คเกจด้วย &lt;code&gt;.aosproj&lt;/code&gt; จากนั้นประกาศไฟล์ โฟลเดอร์ สคริปต์ การพึ่งพา บริการ ซุїต และสถาปัตยกรรม</value>
+    <value>เริ่มต้นโปรเจกต์แพ็คเกจด้วย &lt;code&gt;.aosproj&lt;/code&gt; จากนั้นประกาศไฟล์ โฟลเดอร์ สคริปต์ การพึ่งพา บริการ สวีต และสถาปัตยกรรม</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
     <value>เริ่มต้นด้วยคำสั่ง &apos;docker run&apos; เพียงคำสั่งเดียว</value>
@@ -1003,7 +1003,7 @@
     <value>เอกลักษณ์ที่เป็นหนึ่งเดียว</value>
   </data>
   <data name="Upload &lt;code&gt;.deb&lt;/code&gt; packages that replace upstream entries by package name and architecture in the final published bucket." xml:space="preserve">
-    <value>อัปโหลดแพ็กเกจ `&lt;code&gt;.deb&lt;/code&gt;` ที่แทนที่รายการต้นทางตามชื่อแพ็กเกจและสถาปัตยกรรมในบักเก็ตที่เผยแพร่ขั้นสุดท้าย</value>
+    <value>อัปโหลดแพ็กเกจ &lt;code&gt;.deb&lt;/code&gt; ที่แทนที่รายการต้นทางตามชื่อแพ็กเกจและสถาปัตยกรรมในบักเก็ตที่เผยแพร่ขั้นสุดท้าย</value>
   </data>
   <data name="Upstream mirror ingestion" xml:space="preserve">
     <value>การนำเข้ามิเรอร์ต้นทาง</value>

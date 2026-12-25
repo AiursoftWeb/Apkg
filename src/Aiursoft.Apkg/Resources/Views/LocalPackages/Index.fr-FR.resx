@@ -82,7 +82,7 @@
     <value>Astuce :</value>
   </data>
   <data name="Upload Package" xml:space="preserve">
-    <value>Télécharger le package</value>
+    <value>Téléverser le paquet</value>
   </data>
   <data name="Upload deb package" xml:space="preserve">
     <value>Upload deb package</value>

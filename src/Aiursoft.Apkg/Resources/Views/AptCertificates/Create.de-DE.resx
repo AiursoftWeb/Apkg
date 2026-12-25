@@ -28,7 +28,7 @@
     <value>Neues Zertifikat generieren</value>
   </data>
   <data name="Generating a 4096-bit RSA key pair may take a few seconds. Please be patient." xml:space="preserve">
-    <value>Das Generieren eines 4096-Bit-RSA-Schlüsselpaaars kann einige Sekunden dauern. Bitte haben Sie Geduld.</value>
+    <value>Das Generieren eines 4096-Bit-RSA-Schlüsselpaars kann einige Sekunden dauern. Bitte haben Sie Geduld.</value>
   </data>
   <data name="Start Generation" xml:space="preserve">
     <value>Generierung starten</value>

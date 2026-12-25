@@ -64,7 +64,7 @@
     <value>Modifier</value>
   </data>
   <data name="Live Bucket" xml:space="preserve">
-    <value>Bucket en direct</value>
+    <value>Bucket actif</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Nom</value>
@@ -76,7 +76,7 @@
     <value>Dépôts publics</value>
   </data>
   <data name="Secondary Bucket" xml:space="preserve">
-    <value>Seconde Bucket</value>
+    <value>Bucket secondaire</value>
   </data>
   <data name="Signature" xml:space="preserve">
     <value>Signature</value>
@@ -109,4 +109,7 @@
     <value>Indique si le fichier Release du dépôt est signé par GPG. Les clients apt configurés avec &apos;signed-by=&apos; dans sources.list rejetteront les dépôts non signés ou signés avec la mauvaise clé.</value>
   </data>
 
+  <data name="Are you sure you want to delete repository &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>Êtes-vous sûr de vouloir supprimer le dépôt &lt;strong&gt;{0}&lt;/strong&gt; ?</value>
+  </data>
 </root>

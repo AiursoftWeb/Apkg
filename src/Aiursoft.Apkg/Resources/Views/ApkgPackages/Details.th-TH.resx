@@ -61,7 +61,7 @@
     <value>แพ็กเกจที่มีผล</value>
   </data>
   <data name="Every .apkg has three &lt;strong&gt;dead attributes&lt;/strong&gt; defined at the manifest root that apply to the entire bundle: &lt;strong&gt;Name&lt;/strong&gt;, &lt;strong&gt;Distro&lt;/strong&gt;, and &lt;strong&gt;Component&lt;/strong&gt;. These identify the package family and its target repository. They cannot vary between entries within a single .apkg." xml:space="preserve">
-    <value>ทุกไฟล์ .apkg จะมี &lt;strong&gt;แอตทริบิวต์แบบตายตัว (dead attributes)&lt;/strong&gt; จำนวนสามรายการที่กำหนดไว้ที่ส่วนรากของไฟล์ manifest และใช้กับแพ็กเกจทั้งหมดในบандล์ ได้แก่ &lt;strong&gt;Name&lt;/strong&gt;, &lt;strong&gt;Distro&lt;/strong&gt; และ &lt;strong&gt;Component&lt;/strong&gt; แอตทริบิวต์เหล่านี้ใช้ระบุกลุ่มแพ็กเกจและที่เก็บเป้าหมาย (target repository) โดยค่าเหล่านี้จะต้องไม่เปลี่ยนแปลงระหว่างรายการต่างๆ ภายในไฟล์ .apkg เดียวกัน</value>
+    <value>ทุกไฟล์ .apkg จะมี &lt;strong&gt;แอตทริบิวต์แบบตายตัว (dead attributes)&lt;/strong&gt; จำนวนสามรายการที่กำหนดไว้ที่ส่วนรากของไฟล์ manifest และใช้กับแพ็กเกจทั้งหมดในบันเดิล ได้แก่ &lt;strong&gt;Name&lt;/strong&gt;, &lt;strong&gt;Distro&lt;/strong&gt; และ &lt;strong&gt;Component&lt;/strong&gt; แอตทริบิวต์เหล่านี้ใช้ระบุกลุ่มแพ็กเกจและที่เก็บเป้าหมาย (target repository) โดยค่าเหล่านี้จะต้องไม่เปลี่ยนแปลงระหว่างรายการต่างๆ ภายในไฟล์ .apkg เดียวกัน</value>
   </data>
   <data name="Go to Preview →" xml:space="preserve">
     <value>ไปที่ตัวอย่าง →</value>
@@ -118,7 +118,7 @@
     <value>ที่เก็บ</value>
   </data>
   <data name="Some repositories were skipped during publish" xml:space="preserve">
-    <value>ข้าม了一些存储库在发布期间</value>
+    <value>ข้ามบางรีโพสิทอรีระหว่างการเผยแพร่</value>
   </data>
   <data name="Staged" xml:space="preserve">
     <value>รอดำเนินการ</value>

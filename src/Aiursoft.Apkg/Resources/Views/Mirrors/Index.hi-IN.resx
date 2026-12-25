@@ -70,13 +70,13 @@
     <value>असुरक्षित स्रोत</value>
   </data>
   <data name="Last Pull" xml:space="preserve">
-    <value>अंतिम खींचाई</value>
+    <value>अंतिम पुल</value>
   </data>
   <data name="Mirrors run on a schedule. Check the &apos;Last Pull&apos; column to see when each mirror was last synchronized." xml:space="preserve">
     <value>मिरर एक शेड्यूल पर चलते हैं। यह देखने के लिए कि प्रत्येक मिरर का आखिरी सिंक कब हुआ था, &apos;लास्ट पुल&apos; कॉलम की जांच करें।</value>
   </data>
   <data name="Never Pull" xml:space="preserve">
-    <value>कभी खींचा नहीं</value>
+    <value>कभी पुल नहीं किया</value>
   </data>
   <data name="Never Synced" xml:space="preserve">
     <value>कभी सिंक नहीं हुआ</value>
@@ -151,4 +151,7 @@
     <value>आइटम</value>
   </data>
 
+  <data name="Are you sure you want to delete mirror &lt;strong&gt;{0}&lt;/strong&gt;?" xml:space="preserve">
+    <value>क्या आप वाकई मिरर &lt;strong&gt;{0}&lt;/strong&gt; को हटाना चाहते हैं?</value>
+  </data>
 </root>

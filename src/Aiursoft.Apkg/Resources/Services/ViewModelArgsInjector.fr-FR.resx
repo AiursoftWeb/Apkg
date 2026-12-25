@@ -292,13 +292,13 @@
     <value>Non autorisé</value>
   </data>
   <data name="Upload History" xml:space="preserve">
-    <value>Historique des téléchargements</value>
+    <value>Historique des téléversements</value>
   </data>
   <data name="Upload Package" xml:space="preserve">
-    <value>Télécharger le package</value>
+    <value>Téléverser le paquet</value>
   </data>
   <data name="Upload apkg mixed package" xml:space="preserve">
-    <value>Télécharger le package APKG</value>
+    <value>Téléverser le paquet APKG</value>
   </data>
   <data name="Upload deb package" xml:space="preserve">
     <value>Upload deb package</value>

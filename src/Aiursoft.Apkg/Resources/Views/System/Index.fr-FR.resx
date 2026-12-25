@@ -76,7 +76,7 @@
     <value>Environnement</value>
   </data>
   <data name="Estimated I/O saved per sync" xml:space="preserve">
-    <value>Espace disque estimé économisé par synchronisation</value>
+    <value>E/S estimées économisées par synchronisation</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
     <value>Mémoire GC</value>

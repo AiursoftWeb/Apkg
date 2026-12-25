@@ -49,7 +49,7 @@
     <value>容器上下文</value>
   </data>
   <data name="Create repositories for every distro, suite, and architecture that package publishers will target." xml:space="preserve">
-    <value>为每个包发布商将针对的发行版、组件和架构创建存储库。</value>
+    <value>为软件包发布者面向的每个发行版、套件（suite）和架构创建仓库。</value>
   </data>
   <data name="Dashboard" xml:space="preserve">
     <value>控制面板</value>

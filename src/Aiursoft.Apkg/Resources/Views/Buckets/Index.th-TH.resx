@@ -34,7 +34,7 @@
     <value>กำลังสร้างโดยงาน Sync ที่กำลังทำงานอยู่ จะแทนที่ bucket LIVE เมื่อสำเร็จ</value>
   </data>
   <data name="Bucket Snapshots History" xml:space="preserve">
-    <value>ประวัติการSnapshotของBucket</value>
+    <value>ประวัติสแนปช็อตของบักเก็ต</value>
   </data>
   <data name="Buckets allow atomic updates. New packages are built into a fresh bucket, then the primary pointer switches over seamlessly." xml:space="preserve">
     <value>ระบบ Buckets รองรับการอัปเดตแบบอะตอมมิก แพ็กเกจใหม่จะถูกสร้างใน Bucket ใหม่ จากนั้นตัวชี้หลักจะสลับไปอย่างราบรื่น</value>

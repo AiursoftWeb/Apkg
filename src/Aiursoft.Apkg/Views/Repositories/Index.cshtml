@@ -139,7 +139,7 @@
                                             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                                         </div>
                                         <div class="modal-body text-start">
-                                            @Localizer["Are you sure you want to delete repository"] <strong>@item.Name</strong>?
+                                            @Localizer["Are you sure you want to delete repository <strong>{0}</strong>?", item.Name]
                                         </div>
                                         <div class="modal-footer">
                                             <form asp-action="Delete" asp-route-id="@item.Id" method="post">

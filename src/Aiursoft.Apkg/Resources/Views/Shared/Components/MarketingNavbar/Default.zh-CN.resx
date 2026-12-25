@@ -37,4 +37,10 @@
     <value>前往仪表板</value>
   </data>
 
+  <data name="Issues" xml:space="preserve">
+    <value>问题反馈</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>仪表板</value>
+  </data>
 </root>

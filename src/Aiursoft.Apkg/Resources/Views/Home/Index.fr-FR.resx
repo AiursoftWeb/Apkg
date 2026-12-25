@@ -22,7 +22,7 @@
     <value>Prise en charge « Fire-and-forget » pour les tâches longues (comme les e-mails ou l&apos;IA), avec une interface graphique (GUI) pour la gestion de file d&apos;attente, le traitement parallèle et l&apos;annulation.</value>
   </data>
   <data name="&quot;Traditional Debian packaging scatters package definition across half a dozen files — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — each in its own arcane dialect. I designed &lt;code&gt;.aosproj&lt;/code&gt; to replace all of that with a single declarative manifest. Structured XML makes dependency graphs trivially parseable by both humans and CI machines. CI pipelines collapse to &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;. It turns Linux distribution packaging from a black art into standard software engineering.&quot;" xml:space="preserve">
-    <value>Leempaquetage Debian traditionnel disperse la définition du paquet dans une demi-douzaine de fichiers — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — chacun dans son propre dialecte ésotérique. J&apos;ai conçu &lt;code&gt;.aosproj&lt;/code&gt; pour remplacer tout cela par un manifeste déclaratif unique. Le XML structuré rend les graphes de dépendances trivialement analysables par les humains et les machines CI. Les pipelines CI se résument à &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;. Il transforme le paquetage de distribution Linux, une art obscur, en ingénierie logicielle standard.</value>
+    <value>L'empaquetage Debian traditionnel disperse la définition du paquet dans une demi-douzaine de fichiers — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — chacun dans son propre dialecte ésotérique. J&apos;ai conçu &lt;code&gt;.aosproj&lt;/code&gt; pour remplacer tout cela par un manifeste déclaratif unique. Le XML structuré rend les graphes de dépendances trivialement analysables par les humains et les machines CI. Les pipelines CI se résument à &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;. Il transforme le paquetage de distribution Linux, un art obscur, en ingénierie logicielle standard.</value>
   </data>
   <data name=".NET Global Tool" xml:space="preserve">
     <value>Outil global .NET</value>
@@ -76,7 +76,7 @@
     <value>Dépôt de paquets APT</value>
   </data>
   <data name="APT clients only read primary buckets. Incomplete syncs, unsigned metadata, and staging buckets stay invisible." xml:space="preserve">
-    <value>Les clients APT ne lisent que les compartiments principaux. Les synchronisations incomplètes, les métadonnées non signées et les compartiments de mise en scène restent invisibles.</value>
+    <value>Les clients APT ne lisent que les compartiments principaux. Les synchronisations incomplètes, les métadonnées non signées et les buckets de préproduction restent invisibles.</value>
   </data>
   <data name="APT repository server" xml:space="preserve">
     <value>Serveur de référentiel APT</value>
@@ -538,7 +538,7 @@
     <value>Horizon inclus</value>
   </data>
   <data name="Host signed Debian package repositories, mirror upstream Ubuntu archives, and publish distribution-specific package overrides without asking client machines to run fragile post-install scripts." xml:space="preserve">
-    <value>Hébergez des référentiels de paquets Debian signés, miroirez les archives Ubuntu en amont et publiez des remplacements de paquets spécifiques à la distribution sans demander aux machines clientes d’exécuter des scripts de post-installation fragiles.</value>
+    <value>Hébergez des référentiels de paquets Debian signés, répliquez les archives Ubuntu en amont et publiez des remplacements de paquets spécifiques à la distribution sans demander aux machines clientes d’exécuter des scripts de post-installation fragiles.</value>
   </data>
   <data name="Host, manage, and distribute .deb packages with a modern NuGet-like experience. Powered by APKG." xml:space="preserve">
     <value>Hébergez, gérez et distribuez des paquets .deb avec une expérience moderne semblable à NuGet. Propulsé par APKG.</value>
@@ -556,7 +556,7 @@
     <value>Prise en charge de l&apos;IDE</value>
   </data>
   <data name="If you have written a &lt;code&gt;.csproj&lt;/code&gt; you already know &lt;code&gt;.aosproj&lt;/code&gt;. XML-based, toolable, and integrated with the Apkg CLI for linting, building, and publishing." xml:space="preserve">
-    <value>Si vous avez écrit un fichier &lt;code&gt;.csproj&lt;/code&gt;, vous connaissez déjà &lt;code&gt;.aosproj&lt;/code&gt;. Basé sur XML, compatible avec les outils et intégré à l&apos;CLI Apkg pour la validation syntaxique, la compilation et la publication.</value>
+    <value>Si vous avez écrit un fichier &lt;code&gt;.csproj&lt;/code&gt;, vous connaissez déjà &lt;code&gt;.aosproj&lt;/code&gt;. Basé sur XML, compatible avec les outils et intégré à la CLI Apkg pour la validation syntaxique, la compilation et la publication.</value>
   </data>
   <data name="Imperative &lt;code&gt;debian/rules&lt;/code&gt; and dh macros. Mastering Debian packaging takes months of learning arcane shell scripts." xml:space="preserve">
     <value>Fichiers impératifs &lt;code&gt;debian/rules&lt;/code&gt; et macros dh. Maîtriser la création de paquets Debian prend des mois d&apos;apprentissage de scripts shell arcaniques.</value>
@@ -577,7 +577,7 @@
     <value>Installer le SDK .NET</value>
   </data>
   <data name="Install APKG CLI" xml:space="preserve">
-    <value>Installer l&apos;ICL APKG</value>
+    <value>Installer la CLI APKG</value>
   </data>
   <data name="Install via &lt;code&gt;dotnet tool install -g&lt;/code&gt;. Auto-updates, no native dependencies." xml:space="preserve">
     <value>Installez via &lt;code&gt;dotnet tool install -g&lt;/code&gt;. Mises à jour automatiques, aucune dépendance native.</value>
@@ -766,7 +766,7 @@
     <value>Pipelines préconfigurées pour dev/prod</value>
   </data>
   <data name="Production-hardened on the same infrastructure that powers AnduinOS package delivery. Battle-tested mirror ingestion, signing pipelines, and atomic snapshot promotion." xml:space="preserve">
-    <value>Robust pour la production sur la même infrastructure qui alimente la livraison des paquets AnduinOS. L&apos;ingestion de miroirs, les chaînes de signature et la promotion atomique des instantanés ont été éprouvées en conditions réelles.</value>
+    <value>Robuste pour la production sur la même infrastructure qui alimente la livraison des paquets AnduinOS. L&apos;ingestion de miroirs, les chaînes de signature et la promotion atomique des instantanés ont été éprouvées en conditions réelles.</value>
   </data>
   <data name="Publish atomically." xml:space="preserve">
     <value>Publier de manière atomique.</value>
@@ -1003,7 +1003,7 @@
     <value>Identité unifiée</value>
   </data>
   <data name="Upload &lt;code&gt;.deb&lt;/code&gt; packages that replace upstream entries by package name and architecture in the final published bucket." xml:space="preserve">
-    <value>Téléchargez des packages &lt;code&gt;.deb&lt;/code&gt; qui remplacent les entrées amont par nom de package et architecture dans le bucket publié final.</value>
+    <value>Téléversez des paquets &lt;code&gt;.deb&lt;/code&gt; qui remplacent les entrées amont par nom de package et architecture dans le bucket publié final.</value>
   </data>
   <data name="Upstream mirror ingestion" xml:space="preserve">
     <value>Importation des miroirs en amont</value>
