@@ -79,7 +79,7 @@
     <value>Kiểm tra sức khỏe</value>
   </data>
   <data name="Image" xml:space="preserve">
-    <value>Hình ảnh</value>
+    <value>Image</value>
   </data>
   <data name="Local accounts are enabled by default. Set AppSettings:AuthProvider to OIDC and fill the OIDC section when you want to delegate sign-in to an identity provider." xml:space="preserve">
     <value>Tài khoản cục bộ được kích hoạt theo mặc định. Đặt AppSettings:AuthProvider thành OIDC và điền phần OIDC khi bạn muốn ủy quyền đăng nhập cho nhà cung cấp danh tính.</value>
@@ -127,7 +127,7 @@
     <value>Chạy trong Visual Studio</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>Tự Chủ Đề</value>
+    <value>Tự lưu trữ</value>
   </data>
   <data name="Storage" xml:space="preserve">
     <value>Lưu trữ</value>
@@ -142,7 +142,7 @@
     <value>Tệp ảnh Docker kiểm tra http://localhost:5000/health. Sử dụng cùng điểm cuối này để giám sát thời gian hoạt động bên ngoài sau khi ứng dụng đã khởi động.</value>
   </data>
   <data name="The Docker image installs gnupg and ubuntu-keyring for repository signing and upstream signature verification. Persist /data because it stores appsettings.json, the SQLite database, package objects, avatars, and GPG keyrings." xml:space="preserve">
-    <value>Tạo ảnh Docker cài đặt gnupg và ubuntu-keyring để ký kho lưu trữ và xác minh chữ ký từ nguồn gốc. Lưu trữ /data vì nó chứa appsettings.json, cơ sở dữ liệu SQLite, đối tượng gói, avatar, và khóa GPG.</value>
+    <value>Docker image cài đặt gnupg và ubuntu-keyring để ký kho lưu trữ và xác minh chữ ký từ nguồn gốc. Hãy lưu trữ bền vững /data vì nó chứa appsettings.json, cơ sở dữ liệu SQLite, đối tượng gói, ảnh đại diện và khóa GPG.</value>
   </data>
   <data name="The default username is:" xml:space="preserve">
     <value>Tên người dùng mặc định là:</value>

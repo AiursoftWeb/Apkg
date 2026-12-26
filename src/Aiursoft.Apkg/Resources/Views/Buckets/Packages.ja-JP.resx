@@ -67,7 +67,7 @@
     <value>仮想: ファイルはアップストリームのミラーにホストされ、apt クライアントによってオンデマンドでダウンロードされます。物理: ファイルはこのサーバーにローカルに保存されています。</value>
   </data>
   <data name="of" xml:space="preserve">
-    <value>の</value>
+    <value>/</value>
   </data>
   <data name="packages" xml:space="preserve">
     <value>パッケージ</value>

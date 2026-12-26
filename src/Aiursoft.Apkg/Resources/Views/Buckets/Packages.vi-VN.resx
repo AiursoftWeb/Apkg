@@ -67,7 +67,7 @@
     <value>Virtual: tệp được lưu trữ trên upstream mirror và tải về theo yêu cầu bởi các apt client. Physical: tệp được lưu trữ cục bộ trên máy chủ này.</value>
   </data>
   <data name="of" xml:space="preserve">
-    <value>của</value>
+    <value>trên</value>
   </data>
   <data name="packages" xml:space="preserve">
     <value>gói phần mềm</value>

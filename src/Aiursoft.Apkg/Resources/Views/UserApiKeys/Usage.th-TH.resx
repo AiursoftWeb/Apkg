@@ -178,7 +178,7 @@
     <value>ใช้คำสั่ง curl ต่อไปนี้เพื่ออัปโหลดแพ็กเกจไปยังที่เก็บข้อมูล:</value>
   </data>
   <data name="Use this API key to upload .deb packages programmatically. The base URL is:" xml:space="preserve">
-    <value>ใช้คีย์ API นี้เพื่ออัปโหลดแพ็กเกจ .deb แบบโปรแกรมmatic ที่อยู่ฐานคือ:</value>
+    <value>ใช้คีย์ API นี้เพื่ออัปโหลดแพ็กเกจ .deb ผ่านโปรแกรม ที่อยู่ฐานคือ:</value>
   </data>
   <data name="Use this API key to upload packages programmatically. The base URL is:" xml:space="preserve">
     <value>ใช้คีย์ API นี้เพื่ออัปโหลดแพ็คเกจด้วยโปรแกรม โดย URL ฐานคือ:</value>

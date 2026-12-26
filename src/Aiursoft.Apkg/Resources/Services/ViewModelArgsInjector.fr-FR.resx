@@ -58,7 +58,7 @@
     <value>APKG hybride</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Travaux en arrière-plan</value>
+    <value>Tâches en arrière-plan</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Requête incorrecte</value>
@@ -70,7 +70,7 @@
     <value>Paquets de compartiments</value>
   </data>
   <data name="Buckets" xml:space="preserve">
-    <value>Seaux</value>
+    <value>Buckets</value>
   </data>
   <data name="Certificates" xml:space="preserve">
     <value>Certificats</value>
@@ -196,7 +196,7 @@
     <value>Mes packages (APKG)</value>
   </data>
   <data name="My Upload History" xml:space="preserve">
-    <value>Mon historique de téléchargement</value>
+    <value>Mon historique de téléversement</value>
   </data>
   <data name="New API Key" xml:space="preserve">
     <value>Nouvelle clé d&apos;API</value>

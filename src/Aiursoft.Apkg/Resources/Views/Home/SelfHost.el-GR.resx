@@ -88,7 +88,7 @@
     <value>Ανοίξτε το αρχείο `.sln` στην διαδρομή του έργου.</value>
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
-    <value>Ή με ένα προσαρμοσμένο θύρα:</value>
+    <value>Ή με μια προσαρμοσμένη θύρα:</value>
   </data>
   <data name="Ports" xml:space="preserve">
     <value>Θύρες</value>

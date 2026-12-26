@@ -25,7 +25,7 @@
     <value>Η παραδοσιακή συσκευασία Debian διασκορπίζει τον ορισμό των πακέτων σε μισή ντουζίνα αρχεία — &lt;code&gt;control&lt;/code&gt;, &lt;code&gt;rules&lt;/code&gt;, &lt;code&gt;install&lt;/code&gt;, &lt;code&gt;changelog&lt;/code&gt;, &lt;code&gt;compat&lt;/code&gt; — το καθένα με τη δική του μυστική γλώσσα. Σχεδίασα το &lt;code&gt;.aosproj&lt;/code&gt; για να αντικαταστήσει όλα αυτά με ένα ενιαίο δηλωτικό manifesto. Το δομημένο XML καθιστά τα διαγράμματα εξαρτήσεων ευκολόλυτα για ανθρώπους και μηχανές CI. Οι διαδικασίες CI απλοποιούνται σε &lt;code&gt;apkg publish &amp;amp;&amp;amp; apkg push&lt;/code&gt;. Μετατρέπει τη συσκευασία διανομών Linux από μια μαύρη τέχνη σε τυπική μηχανική λογισμικού.</value>
   </data>
   <data name=".NET Global Tool" xml:space="preserve">
-    <value>Κατασκευή Πακέτων dpkg σε απλοποιημένη μορφή</value>
+    <value>Καθολικό εργαλείο .NET</value>
   </data>
   <data name=".apkg publishing" xml:space="preserve">
     <value>Δημοσίευση .apkg</value>
@@ -277,7 +277,7 @@
     <value>Διαμορφώστε σύνθετες πηγές APT, κλειδιά GPG και σουίτες με μία εντολή.</value>
   </data>
   <data name="Configure sudo apkg (one-time setup)" xml:space="preserve">
-    <value>Ρύθμιση sudo apkg (μονοχρόνια εγκατάσταση)</value>
+    <value>Ρύθμιση sudo apkg (εφάπαξ ρύθμιση)</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Έλεγχος Συνοχής</value>

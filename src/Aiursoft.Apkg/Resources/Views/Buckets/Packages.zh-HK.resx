@@ -67,7 +67,7 @@
     <value>虛擬：檔案託管於上游鏡像，由 apt 客戶端按需下載。實體：檔案儲存在此伺服器上。</value>
   </data>
   <data name="of" xml:space="preserve">
-    <value>的</value>
+    <value>，共</value>
   </data>
   <data name="packages" xml:space="preserve">
     <value>套件</value>

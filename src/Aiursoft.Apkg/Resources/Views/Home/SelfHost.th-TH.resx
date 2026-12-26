@@ -76,7 +76,7 @@
     <value>GitHub</value>
   </data>
   <data name="Health check" xml:space="preserve">
-    <value>การตรวจสอบสถานะสุขภาพ</value>
+    <value>การตรวจสอบสถานะระบบ</value>
   </data>
   <data name="Image" xml:space="preserve">
     <value>อิมเมจ</value>
@@ -100,7 +100,7 @@
     <value>กด `F5` เพื่อเริ่มแอปพลิเคชัน</value>
   </data>
   <data name="Production checklist" xml:space="preserve">
-    <value>รายการตรวจสอบสำหรับระบบผลิตภัณฑ์</value>
+    <value>รายการตรวจสอบสำหรับสภาพแวดล้อมการใช้งานจริง</value>
   </data>
   <data name="Property" xml:space="preserve">
     <value>คุณสมบัติ</value>

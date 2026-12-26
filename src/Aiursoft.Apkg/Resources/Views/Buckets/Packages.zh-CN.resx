@@ -67,7 +67,7 @@
     <value>虚拟：文件托管在上游镜像中，由 apt 客户端按需下载。物理：文件存储在此服务器的本地。</value>
   </data>
   <data name="of" xml:space="preserve">
-    <value>的</value>
+    <value>，共</value>
   </data>
   <data name="packages" xml:space="preserve">
     <value>软件包</value>

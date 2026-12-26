@@ -70,7 +70,7 @@
     <value>ชุดแพ็กเกจของ Bucket</value>
   </data>
   <data name="Buckets" xml:space="preserve">
-    <value>ถัง</value>
+    <value>Bucket</value>
   </data>
   <data name="Certificates" xml:space="preserve">
     <value>ใบรับรอง</value>
@@ -187,7 +187,7 @@
     <value>จัดการ</value>
   </data>
   <data name="Mirrors" xml:space="preserve">
-    <value>กระจก</value>
+    <value>มิเรอร์</value>
   </data>
   <data name="My Packages" xml:space="preserve">
     <value>แพ็กเกจของฉัน</value>
