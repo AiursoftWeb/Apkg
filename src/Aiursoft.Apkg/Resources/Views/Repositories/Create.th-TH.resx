@@ -61,7 +61,7 @@
     <value>หากมีการเชื่อมโยง ไฟล์ดัชนี Packages ของคลังซอฟต์แวร์นี้จะได้รับข้อมูลเริ่มต้นจากมิเรอร์ในแต่ละครั้งที่ดำเนินการซิงค์คลังซอฟต์แวร์ ข้อมูล ApkgDebPackages ที่มีชื่อแพ็กเกจและสถาปัตยกรรมเดียวกันจะครอบคลุมเวอร์ชันจากมิเรอร์</value>
   </data>
   <data name="If linked, this repository&apos;s Packages index is seeded from the mirror during every Repository Sync. LocalPackages for the same package name and architecture override the mirror version." xml:space="preserve">
-    <value>หากมีการเชื่อมต่อกับมirroer ดัชนี Packages ของ repository นี้จะดึงข้อมูลจาก mirror ในระหว่างการซิงค์ repository ทุกครั้ง LocalPackages สำหรับชื่อแพ็กเกจและสถาปัตยกรรมเดียวกันจะแทนที่เวอร์ชันจาก mirror</value>
+    <value>หากมีการเชื่อมต่อกับมิเรอร์ ดัชนี Packages ของรีพอซิทอรีนี้จะดึงข้อมูลเริ่มต้นจากมิเรอร์ในระหว่างการซิงค์รีพอซิทอรีทุกครั้ง โดย LocalPackages ที่มีชื่อแพ็กเกจและสถาปัตยกรรมเดียวกันจะเขียนทับเวอร์ชันจากมิเรอร์</value>
   </data>
   <data name="Mirror" xml:space="preserve">
     <value>มิเรอร์</value>

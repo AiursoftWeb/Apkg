@@ -316,7 +316,7 @@
     <value>Listo desde el Día 1</value>
   </data>
   <data name="Debian&apos;s &lt;code&gt;Dak&lt;/code&gt; has served the community for decades. Apkg takes a different path — shaped by modern CI/CD, cloud infrastructure, and declarative tooling. Both have strengths. Both have trade-offs." xml:space="preserve">
-    <value>Debian&apos;s &lt;code&gt;Dak&lt;/code&gt; ha servido a la comunidad durante décadas. Apkg sigue un camino diferente: moldeado por el CI/CD moderno, la infraestructura en la nube y las herramientas declarativas. Ambos tienen fortalezas. Ambos tienen compensaciones.</value>
+    <value>El &lt;code&gt;Dak&lt;/code&gt; de Debian ha servido a la comunidad durante décadas. Apkg toma un camino diferente — moldeado por CI/CD moderno, infraestructura en la nube y herramientas declarativas. Ambos tienen fortalezas. Ambos tienen compromisos.</value>
   </data>
   <data name="Declarative &lt;code&gt;.aosproj&lt;/code&gt; files with MSBuild syntax. Files, deps, and scripts in one manifest — if you know &lt;code&gt;.csproj&lt;/code&gt;, you know packaging." xml:space="preserve">
     <value>Archivos declarativos &lt;code&gt;.aosproj&lt;/code&gt; con sintaxis de MSBuild. Archivos, dependencias y scripts en un único manifiesto: si conoces &lt;code&gt;.csproj&lt;/code&gt;, conoces el empaquetado.</value>

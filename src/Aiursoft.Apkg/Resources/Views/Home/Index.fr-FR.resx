@@ -340,7 +340,7 @@
     <value>Conçu pour tout le monde, des débutants aux experts.</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>Conçu pour l&apos;ère des conteneurs. Inclut des pipelines CI/CD préconfigurés pour GitLab. Pousser le code, passer strictement les vérifications de linting, tester automatiquement et déployer sur Docker Swarm ou Kubernetes automatiquement.</value>
+    <value>Conçu pour l'ère des conteneurs. Inclut des pipelines CI/CD préconfigurés pour GitLab. Poussez votre code, validez le linting strict, lancez les tests et déployez automatiquement sur Docker Swarm ou Kubernetes.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
@@ -745,7 +745,7 @@
     <value>Regroupez plusieurs fichiers .deb dans un seul bundle .apkg avec un manifeste. Poussez vers n&apos;importe quel serveur APKG.</value>
   </data>
   <data name="Packaging" xml:space="preserve">
-    <value>Emballage</value>
+    <value>Empaquetage</value>
   </data>
   <data name="Permission discovery and sync" xml:space="preserve">
     <value>Découverte et synchronisation des autorisations</value>

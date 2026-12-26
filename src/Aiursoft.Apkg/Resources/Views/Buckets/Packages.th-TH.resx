@@ -67,7 +67,7 @@
     <value>เสมือน: ไฟล์ถูกโฮสต์บนกระจก upstream และดาวน์โหลดตามต้องการโดยไคลเอนต์ apt จริง: ไฟล์ถูกจัดเก็บภายในเซิร์ฟเวอร์นี้</value>
   </data>
   <data name="of" xml:space="preserve">
-    <value>ของ</value>
+    <value>จาก</value>
   </data>
   <data name="packages" xml:space="preserve">
     <value>แพ็กเกจ</value>

@@ -88,7 +88,7 @@
     <value>Zum Anmelden klicken</value>
   </data>
   <data name="Confirm Unlist" xml:space="preserve">
-    <value>Abmeldung bestätigen</value>
+    <value>Auslistung bestätigen</value>
   </data>
   <data name="Create API Key" xml:space="preserve">
     <value>API-Schlüssel erstellen</value>
@@ -274,7 +274,7 @@
     <value>Abmelden</value>
   </data>
   <data name="Signing Certificates" xml:space="preserve">
-    <value>Unterschriftszertifikate</value>
+    <value>Signaturzertifikate</value>
   </data>
   <data name="Snapshots history" xml:space="preserve">
     <value>Verlauf der Snapshots</value>

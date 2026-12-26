@@ -154,7 +154,7 @@
     <value>값</value>
   </data>
   <data name="Visit http://localhost:5000." xml:space="preserve">
-    <value>http://localhost:5000을(를) 방문하세요.</value>
+    <value>http://localhost:5000에 접속하세요.</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
     <value>기본 비밀번호는 다음과 같습니다:</value>

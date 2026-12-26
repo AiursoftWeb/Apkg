@@ -139,7 +139,7 @@
     <value>سيؤدي ذلك إلى تشغيل خادم ويب على http://localhost:5000 ويمكنك اختبار التطبيق.</value>
   </data>
   <data name="The Docker image checks http://localhost:5000/health. Use the same endpoint for external uptime monitoring after the app has started." xml:space="preserve">
-    <value>يتحقق صورة دوكير من http://localhost:5000/health. استخدم نفس النهاية لمراقبة وقت التشغيل الخارجي بعد بدء تشغيل التطبيق.</value>
+    <value>تتحقق صورة Docker من http://localhost:5000/health. استخدم نقطة النهاية نفسها لمراقبة وقت التشغيل الخارجي بعد بدء تشغيل التطبيق.</value>
   </data>
   <data name="The Docker image installs gnupg and ubuntu-keyring for repository signing and upstream signature verification. Persist /data because it stores appsettings.json, the SQLite database, package objects, avatars, and GPG keyrings." xml:space="preserve">
     <value>يقوم صورة Docker بتثبيت gnupg و ubuntu-keyring لتوقيع المستودعات والتحقق من التوقيعات الأصلية. حافظ على /data لأنه يخزن appsettings.json وقاعدة بيانات SQLite و كائنات الحزم والصور الرمزية وحلقات مفاتيح GPG.</value>
