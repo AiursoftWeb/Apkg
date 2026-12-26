@@ -25,7 +25,7 @@
     <value>Apkg</value>
   </data>
   <data name="Apkg is an APT repository server and Debian package publishing platform. Host it when you need signed repository snapshots, upstream Ubuntu mirror ingestion, API-key package publishing, and browser-based operations for repositories, certificates, users, roles, and jobs." xml:space="preserve">
-    <value>Apkg est un serveur de dépôts APT et une plateforme de publication de paquets Debian. Hébergez-le lorsque vous avez besoin d'instantanés de dépôts signés, d'ingestion de miroirs Ubuntu en amont, de publication de paquets par clé API et d'opérations via navigateur pour les dépôts, certificats, utilisateurs, rôles et tâches.</value>
+    <value>Apkg est un serveur de dépôts APT et une plateforme de publication de paquets Debian. Hébergez-le lorsque vous avez besoin d&apos;instantanés de dépôts signés, d&apos;ingestion de miroirs Ubuntu en amont, de publication de paquets par clé API et d&apos;opérations via navigateur pour les dépôts, certificats, utilisateurs, rôles et tâches.</value>
   </data>
   <data name="Apkg uses SQLite by default. For production MySQL, edit the ConnectionStrings section in appsettings.json and set DbType to MySql with your server connection string." xml:space="preserve">
     <value>Apkg utilise SQLite par défaut. Pour MySQL en production, modifiez la section ConnectionStrings dans appsettings.json et définissez DbType sur MySql avec la chaîne de connexion de votre serveur.</value>
