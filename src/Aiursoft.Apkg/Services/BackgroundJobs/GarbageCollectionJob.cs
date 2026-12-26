@@ -1,3 +1,4 @@
+using System.Globalization;
 using Aiursoft.Canon.BackgroundJobs;
 using Aiursoft.Apkg.Entities;
 using Aiursoft.Apkg.Services.FileStorage;
@@ -8,19 +9,27 @@ namespace Aiursoft.Apkg.Services.BackgroundJobs;
 public class GarbageCollectionJob(
     ApkgDbContext db,
     FeatureFoldersProvider folders,
+    DebResolutionService debResolution,
+    IConfiguration configuration,
     ILogger<GarbageCollectionJob> logger) : IBackgroundJob
 {
+    public const int DefaultRetainedVersionsPerSlot = 1;
+
     private string BucketsRoot => folders.GetBucketsFolder();
     private string ObjectsRoot => folders.GetObjectsFolder();
     private string AppStreamObjectsRoot => folders.GetAppStreamObjectsFolder();
 
     public string Name => "APT Garbage Collection";
 
-    public string Description => "Cleans up orphaned buckets, packages, and physical files to free up disk and DB space.";
+    public string Description => "Prunes superseded package versions per slot and cleans up orphaned buckets, packages, and physical files to free up disk and DB space.";
 
     public async Task ExecuteAsync()
     {
         logger.LogInformation("GarbageCollectionJob started.");
+
+        // 0. Prune superseded historical ApkgDebPackages per (RepositoryId, Package, Architecture) slot
+        //    so their unreferenced CAS .deb files can be reclaimed in step 4.
+        await PruneSupersededLocalPackagesAsync();
 
         // 1. Identify active buckets
         var activeMirrorPrimary = await db.AptMirrors
@@ -162,5 +171,71 @@ public class GarbageCollectionJob(
         }
 
         logger.LogInformation("GarbageCollectionJob finished.");
+    }
+
+    private async Task PruneSupersededLocalPackagesAsync()
+    {
+        var configuredValue = configuration["Storage:RetainedVersionsPerSlot"];
+        var retainCount = DefaultRetainedVersionsPerSlot;
+        if (!string.IsNullOrWhiteSpace(configuredValue))
+        {
+            if (!int.TryParse(configuredValue.Trim(), NumberStyles.Integer, CultureInfo.InvariantCulture, out retainCount))
+            {
+                logger.LogWarning(
+                    "Invalid Storage:RetainedVersionsPerSlot value '{ConfiguredValue}'; skipping superseded package pruning.",
+                    configuredValue);
+                return;
+            }
+        }
+
+        if (retainCount < 1)
+        {
+            logger.LogInformation(
+                "Superseded package pruning is disabled (Storage:RetainedVersionsPerSlot={RetainCount}).",
+                retainCount);
+            return;
+        }
+
+        var allLocalPackages = await db.ApkgDebPackages
+            .Include(lp => lp.ApkgRevision)
+            .ToListAsync();
+
+        var superseded = debResolution.ResolveSupersededDebs(allLocalPackages, retainCount);
+        if (superseded.Count == 0)
+        {
+            return;
+        }
+
+        var affectedRevisionIds = superseded
+            .Where(lp => lp.ApkgRevisionId != null)
+            .Select(lp => lp.ApkgRevisionId!.Value)
+            .Distinct()
+            .ToList();
+
+        db.ApkgDebPackages.RemoveRange(superseded);
+        await db.SaveChangesAsync();
+
+        var deletedRevisions = 0;
+        if (affectedRevisionIds.Count > 0)
+        {
+            var emptyRevisions = await db.ApkgRevisions
+                .Where(r => affectedRevisionIds.Contains(r.Id)
+                            && r.TempApkgFileInVaultPath == null
+                            && !r.ApkgDebPackages.Any())
+                .ToListAsync();
+
+            if (emptyRevisions.Count > 0)
+            {
+                db.ApkgRevisions.RemoveRange(emptyRevisions);
+                await db.SaveChangesAsync();
+                deletedRevisions = emptyRevisions.Count;
+            }
+        }
+
+        logger.LogInformation(
+            "Pruned {DebCount} superseded local .deb package(s) and {RevisionCount} empty revision(s) (retaining top {RetainCount} version(s) per slot).",
+            superseded.Count,
+            deletedRevisions,
+            retainCount);
     }
 }
