@@ -142,12 +142,14 @@ public class AppStreamCatalogServiceTests
 
             var files = await service.GenerateAsync(repository, 42, ["amd64", "arm64"], ["main"]);
 
-            Assert.AreEqual(8, files.Count);
+            Assert.AreEqual(10, files.Count);
             var dep11 = Path.Combine(folders.GetBucketsFolder(), "42", "main", "dep11");
             var yaml = await File.ReadAllTextAsync(Path.Combine(dep11, "Components-amd64.yml"));
             StringAssert.Contains(yaml, "ID: com.example.demo");
             StringAssert.Contains(yaml, "Package: demo-app");
             StringAssert.Contains(yaml, "cached:");
+            StringAssert.Contains(yaml, "width: 128");
+            StringAssert.Contains(yaml, "height: 128");
             StringAssert.Contains(yaml, "MediaBaseUrl: https://packages.example.com/artifacts/anduinos/media/resolute");
             StringAssert.Contains(yaml, $"url: {screenshotHash}.png");
             CollectionAssert.AreEquivalent(
@@ -160,7 +162,9 @@ public class AppStreamCatalogServiceTests
                     "main/dep11/icons-48x48.tar",
                     "main/dep11/icons-48x48.tar.gz",
                     "main/dep11/icons-64x64.tar",
-                    "main/dep11/icons-64x64.tar.gz"
+                    "main/dep11/icons-64x64.tar.gz",
+                    "main/dep11/icons-128x128.tar",
+                    "main/dep11/icons-128x128.tar.gz"
                 },
                 files.Select(file => file.RelativePath).ToArray());
 
@@ -171,13 +175,16 @@ public class AppStreamCatalogServiceTests
             using (var reader = new StreamReader(emptyGzip))
                 Assert.AreEqual(string.Empty, await reader.ReadToEndAsync());
 
-            var rawIconPath = Path.Combine(dep11, "icons-64x64.tar");
-            await using var rawIconArchive = File.OpenRead(rawIconPath);
-            await AssertIconArchiveContainsExpectedEntryAsync(rawIconArchive);
+            foreach (var size in new[] { 48, 64, 128 })
+            {
+                var rawIconPath = Path.Combine(dep11, $"icons-{size}x{size}.tar");
+                await using var rawIconArchive = File.OpenRead(rawIconPath);
+                await AssertIconArchiveContainsExpectedEntryAsync(rawIconArchive, size);
 
-            await using var compressedIconArchive = File.OpenRead(rawIconPath + ".gz");
-            await using var iconGzip = new GZipStream(compressedIconArchive, CompressionMode.Decompress);
-            await AssertIconArchiveContainsExpectedEntryAsync(iconGzip);
+                await using var compressedIconArchive = File.OpenRead(rawIconPath + ".gz");
+                await using var iconGzip = new GZipStream(compressedIconArchive, CompressionMode.Decompress);
+                await AssertIconArchiveContainsExpectedEntryAsync(iconGzip, size);
+            }
         }
         finally
         {
@@ -185,12 +192,16 @@ public class AppStreamCatalogServiceTests
         }
     }
 
-    private static async Task AssertIconArchiveContainsExpectedEntryAsync(Stream stream)
+    private static async Task AssertIconArchiveContainsExpectedEntryAsync(Stream stream, int expectedSize)
     {
         using var iconTar = new TarReader(stream, leaveOpen: true);
         var iconEntry = await iconTar.GetNextEntryAsync();
         Assert.IsNotNull(iconEntry);
         Assert.AreEqual("demo-app_com.example.demo.png", iconEntry.Name);
+        using var bitmap = SKBitmap.Decode(iconEntry.DataStream);
+        Assert.IsNotNull(bitmap);
+        Assert.AreEqual(expectedSize, bitmap.Width);
+        Assert.AreEqual(expectedSize, bitmap.Height);
     }
 
     private static async Task<string> BuildTestDebAsync(string root)
