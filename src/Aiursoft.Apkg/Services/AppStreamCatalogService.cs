@@ -66,6 +66,7 @@ public sealed class AppStreamCatalogService(
             {
                 var icon48 = new Dictionary<string, string>(StringComparer.Ordinal);
                 var icon64 = new Dictionary<string, string>(StringComparer.Ordinal);
+                var icon128 = new Dictionary<string, string>(StringComparer.Ordinal);
                 foreach (var architecture in architectures)
                 {
                     var catalog = CreateCatalogRoot(repository, component);
@@ -86,7 +87,7 @@ public sealed class AppStreamCatalogService(
                             AddRepositoryData(componentElement, package, application, mediaBaseUrl);
                             await AddCachedIconsAsync(
                                 componentElement, extractedRoot, package.Package,
-                                application, tempRoot, icon48, icon64);
+                                application, tempRoot, icon48, icon64, icon128);
                             catalog.Root!.Add(componentElement);
                         }
                     }
@@ -97,6 +98,7 @@ public sealed class AppStreamCatalogService(
 
                 generated.AddRange(await WriteIconArchivesAsync(bucketRoot, component, 48, icon48));
                 generated.AddRange(await WriteIconArchivesAsync(bucketRoot, component, 64, icon64));
+                generated.AddRange(await WriteIconArchivesAsync(bucketRoot, component, 128, icon128));
             }
         }
         finally
@@ -212,7 +214,8 @@ public sealed class AppStreamCatalogService(
         ApkgAppStreamApplication application,
         string tempRoot,
         Dictionary<string, string> icon48,
-        Dictionary<string, string> icon64)
+        Dictionary<string, string> icon64,
+        Dictionary<string, string> icon128)
     {
         var desktopPath = Path.Combine(extractedRoot, "usr", "share", "applications", application.DesktopId);
         if (!File.Exists(desktopPath))
@@ -230,17 +233,21 @@ public sealed class AppStreamCatalogService(
 
         var output48 = Path.Combine(tempRoot, "icons", "48", catalogName);
         var output64 = Path.Combine(tempRoot, "icons", "64", catalogName);
+        var output128 = Path.Combine(tempRoot, "icons", "128", catalogName);
         await RenderIconAsync(source, output48, 48);
         await RenderIconAsync(source, output64, 64);
+        await RenderIconAsync(source, output128, 128);
         icon48[catalogName] = output48;
         icon64[catalogName] = output64;
+        icon128[catalogName] = output128;
 
         component.Elements()
             .Where(element => element.Name.LocalName == "icon" && (string?)element.Attribute("type") == "cached")
             .Remove();
         component.Add(
             new XElement("icon", new XAttribute("type", "cached"), new XAttribute("width", 48), new XAttribute("height", 48), catalogName),
-            new XElement("icon", new XAttribute("type", "cached"), new XAttribute("width", 64), new XAttribute("height", 64), catalogName));
+            new XElement("icon", new XAttribute("type", "cached"), new XAttribute("width", 64), new XAttribute("height", 64), catalogName),
+            new XElement("icon", new XAttribute("type", "cached"), new XAttribute("width", 128), new XAttribute("height", 128), catalogName));
     }
 
     private static string? FindIconSource(string extractedRoot, string iconName)
