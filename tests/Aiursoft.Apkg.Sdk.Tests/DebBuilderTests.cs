@@ -584,7 +584,9 @@ public class DebBuilderTests
             var match = System.Text.RegularExpressions.Regex.Match(control, @"Installed-Size: (\d+)");
             Assert.IsTrue(match.Success);
             var size = int.Parse(match.Groups[1].Value);
-            Assert.AreEqual(5, size, "Installed-Size should count each installed directory and file in 1 KiB units.");
+            // 4 directories (/usr, /usr/share, /usr/share/doc, /usr/share/doc/size-pkg) + readme.txt (1 KiB)
+            // + auto-generated DEP-5 MIT copyright file (2 KiB) = 7 KiB.
+            Assert.AreEqual(7, size, "Installed-Size should count each installed directory and file in 1 KiB units.");
         }
         finally
         {
