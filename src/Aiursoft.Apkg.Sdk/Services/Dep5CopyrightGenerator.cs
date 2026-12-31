@@ -96,7 +96,20 @@ public static class Dep5CopyrightGenerator
                 $"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n" +
                 $"SOFTWARE.",
 
-            "GPL-3.0" or "GPL-3.0-ONLY" or "GPL-3.0-OR-LATER" or "GPL-3" or "GPL-3+" =>
+            "GPL-3.0-ONLY" or "GPL-3.0" or "GPL-3" =>
+                "This program is free software: you can redistribute it and/or modify\n" +
+                "it under the terms of the GNU General Public License, version 3,\n" +
+                "as published by the Free Software Foundation.\n" +
+                "\n" +
+                "This program is distributed in the hope that it will be useful,\n" +
+                "but WITHOUT ANY WARRANTY; without even the implied warranty of\n" +
+                "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the\n" +
+                "GNU General Public License for more details.\n" +
+                "\n" +
+                "On Debian systems, the complete text of the GNU General Public\n" +
+                "License version 3 can be found in \"/usr/share/common-licenses/GPL-3\".",
+
+            "GPL-3.0-OR-LATER" or "GPL-3+" =>
                 "This program is free software: you can redistribute it and/or modify\n" +
                 "it under the terms of the GNU General Public License as published by\n" +
                 "the Free Software Foundation, either version 3 of the License, or\n" +
@@ -110,7 +123,15 @@ public static class Dep5CopyrightGenerator
                 "On Debian systems, the complete text of the GNU General Public\n" +
                 "License version 3 can be found in \"/usr/share/common-licenses/GPL-3\".",
 
-            "GPL-2.0" or "GPL-2.0-ONLY" or "GPL-2.0-OR-LATER" or "GPL-2" or "GPL-2+" =>
+            "GPL-2.0-ONLY" or "GPL-2.0" or "GPL-2" =>
+                "This program is free software; you can redistribute it and/or modify\n" +
+                "it under the terms of the GNU General Public License, version 2,\n" +
+                "as published by the Free Software Foundation.\n" +
+                "\n" +
+                "On Debian systems, the complete text of the GNU General Public\n" +
+                "License version 2 can be found in \"/usr/share/common-licenses/GPL-2\".",
+
+            "GPL-2.0-OR-LATER" or "GPL-2+" =>
                 "This program is free software; you can redistribute it and/or modify\n" +
                 "it under the terms of the GNU General Public License as published by\n" +
                 "the Free Software Foundation; either version 2 of the License, or\n" +
@@ -119,16 +140,32 @@ public static class Dep5CopyrightGenerator
                 "On Debian systems, the complete text of the GNU General Public\n" +
                 "License version 2 can be found in \"/usr/share/common-licenses/GPL-2\".",
 
-            "LGPL-3.0" or "LGPL-3.0-ONLY" or "LGPL-3.0-OR-LATER" or "LGPL-3" or "LGPL-3+" =>
+            "LGPL-3.0-ONLY" or "LGPL-3.0" or "LGPL-3" =>
+                "This library is free software; you can redistribute it and/or modify\n" +
+                "it under the terms of the GNU Lesser General Public License, version 3,\n" +
+                "as published by the Free Software Foundation.\n" +
+                "\n" +
+                "On Debian systems, the complete text of the GNU Lesser General Public\n" +
+                "License version 3 can be found in \"/usr/share/common-licenses/LGPL-3\".",
+
+            "LGPL-3.0-OR-LATER" or "LGPL-3+" =>
                 "This library is free software; you can redistribute it and/or modify\n" +
                 "it under the terms of the GNU Lesser General Public License as published\n" +
-                "by the Free Software Foundation, either version 3 of the License, or\n" +
+                "by the Free Software Foundation; either version 3 of the License, or\n" +
                 "(at your option) any later version.\n" +
                 "\n" +
                 "On Debian systems, the complete text of the GNU Lesser General Public\n" +
                 "License version 3 can be found in \"/usr/share/common-licenses/LGPL-3\".",
 
-            "LGPL-2.1" or "LGPL-2.1-ONLY" or "LGPL-2.1-OR-LATER" or "LGPL-2.1+" =>
+            "LGPL-2.1-ONLY" or "LGPL-2.1" =>
+                "This library is free software; you can redistribute it and/or modify\n" +
+                "it under the terms of the GNU Lesser General Public License, version 2.1,\n" +
+                "as published by the Free Software Foundation.\n" +
+                "\n" +
+                "On Debian systems, the complete text of the GNU Lesser General Public\n" +
+                "License version 2.1 can be found in \"/usr/share/common-licenses/LGPL-2.1\".",
+
+            "LGPL-2.1-OR-LATER" or "LGPL-2.1+" =>
                 "This library is free software; you can redistribute it and/or modify\n" +
                 "it under the terms of the GNU Lesser General Public License as published\n" +
                 "by the Free Software Foundation; either version 2.1 of the License, or\n" +

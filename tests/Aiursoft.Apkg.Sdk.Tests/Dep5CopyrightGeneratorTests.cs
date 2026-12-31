@@ -64,6 +64,66 @@ public sealed class Dep5CopyrightGeneratorTests
     }
 
     [TestMethod]
+    [DataRow("GPL-2.0-only")]
+    [DataRow("GPL-3.0-only")]
+    [DataRow("LGPL-2.1-only")]
+    [DataRow("LGPL-3.0-only")]
+    public void Generate_OnlyLicenses_DoNotGrantAnyLaterVersion(string licenseType)
+    {
+        var project = new AosprojProject
+        {
+            PackageName = "only-license-pkg",
+            Maintainer = "Team <team@example.com>",
+            LicenseType = licenseType
+        };
+
+        var result = Dep5CopyrightGenerator.Generate(project, year: 2026);
+
+        StringAssert.Contains(result, $"License: {licenseType}\n");
+        Assert.IsFalse(result.Contains("any later version", StringComparison.OrdinalIgnoreCase),
+            $"'{licenseType}' must not contain 'any later version' wording.");
+    }
+
+    [TestMethod]
+    public async Task BuildAsync_PreservesDanglingDocDirectorySymlinkWithoutThrowing()
+    {
+        var tempDir = Directory.CreateTempSubdirectory("apkg-deb-dangling-doc-").FullName;
+        var outputDir = Path.Combine(tempDir, "out");
+        var extractDir = Path.Combine(tempDir, "extracted");
+        try
+        {
+            var project = new AosprojProject
+            {
+                PackageName = "symlink-doc-pkg",
+                PackageVersion = "1.0.0",
+                PackageDescription = "Dangling doc symlink test",
+                Maintainer = "Tester <tester@example.com>",
+                LicenseType = "MIT",
+                PrebuildCommands =
+                [
+                    new PrebuildCommandItem
+                    {
+                        Run = "mkdir -p \"$APKG_STAGE_DIR/usr/share/doc\" && ln -s other-pkg \"$APKG_STAGE_DIR/usr/share/doc/symlink-doc-pkg\""
+                    }
+                ]
+            };
+
+            var builder = new DebBuilder(new ConditionEvaluator(), NullLogger<DebBuilder>.Instance);
+            var buildResult = await builder.BuildAsync(tempDir, project, "ubuntu", "noble", "all", outputDir);
+
+            ExtractDeb(buildResult.DebPath, extractDir);
+
+            var docPath = Path.Combine(extractDir, "usr", "share", "doc", "symlink-doc-pkg");
+            Assert.AreEqual("other-pkg", new DirectoryInfo(docPath).LinkTarget,
+                "Expected dangling /usr/share/doc/<pkg> symlink to be preserved untouched.");
+        }
+        finally
+        {
+            Directory.Delete(tempDir, recursive: true);
+        }
+    }
+
+    [TestMethod]
     public void Generate_MissingMetadataFields_FallsBackCleanly()
     {
         var project = new AosprojProject

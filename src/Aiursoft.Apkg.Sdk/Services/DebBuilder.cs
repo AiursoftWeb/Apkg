@@ -657,9 +657,9 @@ public class DebBuilder
             return;
 
         var docDir = Path.Combine(stagingRoot, "usr", "share", "doc", project.PackageName);
-        if (Directory.Exists(docDir) && new DirectoryInfo(docDir).LinkTarget != null)
+        if (new DirectoryInfo(docDir).LinkTarget != null || File.Exists(docDir))
         {
-            _logger.LogDebug("Preserving symlinked doc directory /usr/share/doc/{Package}", project.PackageName);
+            _logger.LogDebug("Preserving existing non-directory or symlinked doc path /usr/share/doc/{Package}", project.PackageName);
             return;
         }
 
