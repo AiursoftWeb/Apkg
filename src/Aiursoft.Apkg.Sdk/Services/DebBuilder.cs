@@ -621,6 +621,9 @@ public class DebBuilder
             SetFileMode(postrmPath, ExecutableMode);
         }
 
+        // ── Ensure Debian Policy §12.5 DEP-5 copyright file ──────────────────
+        await EnsureCopyrightFileAsync(stagingRoot, projectDir, project);
+
         // ── Compute installed-size (kibibytes) ────────────────────────────────
         var installedSizeKb = await ComputeDirectorySizeKbAsync(stagingRoot);
         // Patch control with Installed-Size
@@ -647,6 +650,32 @@ public class DebBuilder
     }
 
     // ── Helpers ───────────────────────────────────────────────────────────────
+
+    private async Task EnsureCopyrightFileAsync(string stagingRoot, string projectDir, AosprojProject project)
+    {
+        if (string.IsNullOrWhiteSpace(project.PackageName))
+            return;
+
+        var docDir = Path.Combine(stagingRoot, "usr", "share", "doc", project.PackageName);
+        if (Directory.Exists(docDir) && new DirectoryInfo(docDir).LinkTarget != null)
+        {
+            _logger.LogDebug("Preserving symlinked doc directory /usr/share/doc/{Package}", project.PackageName);
+            return;
+        }
+
+        var copyrightPath = Path.Combine(docDir, "copyright");
+        if (File.Exists(copyrightPath) || Directory.Exists(copyrightPath) || new FileInfo(copyrightPath).LinkTarget != null)
+        {
+            _logger.LogDebug("Preserving existing /usr/share/doc/{Package}/copyright", project.PackageName);
+            return;
+        }
+
+        Directory.CreateDirectory(docDir);
+        var content = Dep5CopyrightGenerator.Generate(project, projectDir);
+        await File.WriteAllTextAsync(copyrightPath, content, new UTF8Encoding(encoderShouldEmitUTF8Identifier: false));
+        SetFileMode(copyrightPath, DefaultFileMode);
+        _logger.LogDebug("  + /usr/share/doc/{Package}/copyright [auto-generated DEP-5]", project.PackageName);
+    }
 
     private sealed record ResolvedUpstreamPackageMetadata(
         DebianPackage Package,
