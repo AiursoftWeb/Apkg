@@ -151,7 +151,7 @@
                             <form method="post" asp-action="DeletePackage" asp-route-id="@pkg.Id">
                                 @Html.AntiForgeryToken()
                                 <button type="submit" class="btn btn-danger"
-                                        onclick="return confirm('@Localizer["Permanently delete the entire package family"] @pkg.Name @Localizer["and ALL its revisions? This cannot be undone."]')">
+                                        data-confirm="@Localizer["Permanently delete the entire package family"] @pkg.Name @Localizer["and ALL its revisions? This cannot be undone."]">
                                     <i class="align-middle me-1" data-lucide="folder-x"></i> @Localizer["Delete Package"]
                                 </button>
                             </form>
@@ -554,3 +554,8 @@
         </div>
     </div>
 </div>
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/scripts/confirm.js" asp-append-version="true"></script>
+}

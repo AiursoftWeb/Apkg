@@ -1893,4 +1893,39 @@ public class ApkgPackagesControllerTests : TestBase
         Assert.IsTrue(historyHtml.Contains("noble-addon"));
         Assert.IsTrue(historyHtml.Contains("resolute-addon"));
     }
+
+    /// <summary>
+    /// Regression test for P0-071 (#3048): package names with single quotes / JS syntax
+    /// and locales with apostrophes (e.g. fr-FR) must render via data-confirm and /scripts/confirm.js
+    /// instead of inline onclick confirm() string interpolation.
+    /// </summary>
+    [TestMethod]
+    public async Task Details_DeletePackageButton_UsesDataConfirmAndEscapesMaliciousNameAndApostrophe()
+    {
+        var maliciousName = $"evil-l'ensemble-{Guid.NewGuid():N}');alert('xss');//";
+        var package = new ApkgPackage
+        {
+            Name = maliciousName,
+            Distro = "anduinos",
+            Component = "main",
+            OwnerUserId = _adminUserId
+        };
+        _db.ApkgPackages.Add(package);
+        _db.SaveChanges();
+
+        var response = await Http.GetAsync($"/ApkgPackages/Details/{package.Id}");
+        var html = await response.Content.ReadAsStringAsync();
+
+        Assert.AreEqual(HttpStatusCode.OK, response.StatusCode);
+        Assert.IsFalse(html.Contains("onclick=\"return confirm(", StringComparison.OrdinalIgnoreCase),
+            "Delete button must not use an inline onclick confirm() handler.");
+        Assert.IsTrue(html.Contains("data-confirm=\"", StringComparison.Ordinal),
+            "Delete button must use data-confirm attribute.");
+        Assert.IsTrue(html.Contains("/scripts/confirm.js", StringComparison.Ordinal),
+            "Details view must load externalized /scripts/confirm.js.");
+        Assert.IsTrue(html.Contains("evil-l&#x27;ensemble-", StringComparison.Ordinal),
+            "Apostrophes inside data-confirm must remain safely HTML-encoded.");
+        Assert.IsTrue(html.Contains("&#x27;);alert(&#x27;xss&#x27;);//", StringComparison.Ordinal),
+            "Malicious package name must remain safely HTML-encoded inside data-confirm.");
+    }
 }

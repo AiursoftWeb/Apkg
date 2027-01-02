@@ -268,14 +268,14 @@ apkg fetch grub-common --sources ./ubuntu.sources \
 | `Priority` | — | deb `Priority` 字段（如 `optional`, `required`, `important`）。三级回退：本地 → 上游 → Debian 标准默认 `"optional"`。通常保持默认即可 |
 | `DependencyCheckSource` | — | ItemGroup 元素，声明一个用于验证依赖是否存在的 APT 仓库源。支持配置多个源，任一源命中即通过（union 语义）。属性：`Url`（必填，APT 服务器 base URL）、`SuiteMap`（可选，目标 suite → 检查 suite 映射）、`Condition`（可选，MSBuild 风格条件过滤）。**不配置任何源则跳过依赖检查**。详见 [§依赖验证](#依赖验证) |
 | `SuiteShortNameMap` | — | 将目标 suite 名映射为短名，供版本号和构建原料声明中的 `$(SuiteShortName)` 使用。格式与 `UpstreamSuiteMapping` 相同：空格/逗号分隔的 `target=short` 对（如 `noble-addon=noble questing-addon=questing`）。若留空或目标未匹配则 `$(SuiteShortName)` 回退为完整 suite 名 |
-| `UpstreamUrl` | ⚠️ | 上游 APT 仓库的 base URL（如 `http://archive.ubuntu.com/ubuntu`）。设置 `UpstreamPackage` 时必填。**支持多条声明**，通过 `Condition` 属性区分架构，实现多架构上游源路由（如 amd64 → archive.ubuntu.com，arm64 → ports.ubuntu.com）。也支持 `$(Arch)` 等变量解析 |
+| `UpstreamUrl` | ⚠️ | 上游 APT 仓库的 base URL（如 `https://mirror.aiursoft.com/ubuntu`）。设置 `UpstreamPackage` 时必填。**支持多条声明**，通过 `Condition` 属性区分架构，实现多架构上游源路由（如 amd64 → archive，arm64 → ports）。也支持 `$(Arch)` 等变量解析 |
 | `UpstreamDistro` | ⚠️ | 上游仓库的发行版标识（如 `ubuntu`）。设置 `UpstreamPackage` 时必填 |
 | `UpstreamPackage` | — | 上游 .deb 的包名（如 `base-files`）。一旦设置，触发上游派生模式 |
 | `UpstreamSuite` | ⚠️ | 上游 suite（如 `$(Suite)` 表示与构建 suite 同名）。设置 `UpstreamPackage` 时必填 |
 | `UpstreamSuiteMapping` | — | 输出 suite → 上游 suite 的映射表。格式：`out1=up1, out2=up2`。当 `UpstreamSuite` 解析后的值命中了映射的 key，则替换为对应的上游 suite |
 | `UpstreamComponent` | — | 上游 APT 组件，默认为 `main`。支持 `$(Suite)` 等变量 |
 | `UpstreamArch` | — | 上游包架构，默认为 `all`。支持 `$(Arch)` 等变量，构建时自动替换为当前目标架构（如 `amd64`、`arm64`），实现多架构上游派生 |
-| `UpstreamSignedBy` | — | 上游 APT 仓库的 GPG 公钥文件路径（相对于 .aosproj 所在目录）。设置后，`apt-get update` 会通过 `[signed-by=…]` 选项用该公钥验证上游仓库签名；未设置时 `file://` URL 自动使用 `[trusted=yes]`，其他 URL 使用系统信任库。详见 [§上游派生-GPG 签名验证](#上游派生gpg-签名验证) |
+| `UpstreamSignedBy` | — | 上游 APT 仓库的 GPG 公钥文件路径（相对于 .aosproj 所在目录，支持 `.gpg` 二进制与 `.asc` ASCII-armored 格式）。设置后，`Aiursoft.AptClient` 调用 `gpgv` 用该公钥校验上游 `InRelease` 签名并提取已签名明文；未设置时 `file://` 本地目录跳过签名验证，远程 HTTP/HTTPS URL 使用系统 APT 信任库（`/etc/apt/trusted.gpg` 与 `/etc/apt/trusted.gpg.d/`）严格验签，若无匹配信任密钥或验签失败则直接报错中止（fail-closed）。详见 [§上游派生-GPG 签名验证](#上游派生gpg-签名验证) |
 | `SuppressUpstreamScripts` | — | 设为 `true` 时，不继承上游包的 maintainer scripts（preinst/postinst/prerm/postrm），仅继承其数据载荷。适用于仅需上游文件但需完全自控安装脚本的场景。默认为 `false` |
 | `SuppressUpstreamDependencies` | — | 空格/逗号分隔的上游包名列表，在合并本地依赖前从上游继承的 `Depends` 中移除。例如 `"ubuntu-pro-client ubuntu-advantage-desktop-daemon"`。移除时仅匹配基础包名（忽略版本约束），大小写不敏感 |
 | `AutoConvertUpstreamExactVersions` | — | 设为 `true`（默认值）时，自动将从上游继承的严格版本锁定（`= version`）转换为大于等于（`>= version`）。适用于 `Depends`、`Recommends` 和 `Suggests` 字段。这能解决因为上游包安全更新导致严格版本锁定的包阻断系统级更新的问题。设为 `false` 可保留上游的严格绑定 |
@@ -284,7 +284,7 @@ apkg fetch grub-common --sources ./ubuntu.sources \
 
 当 `.aosproj` 设置了 `<UpstreamPackage>` 时，`apkg build` 进入**上游派生模式**——不从零构建，而是从一个已存在的 `.deb` 派生：
 
-1. **下载**：通过隔离的 `apt-get` 从 `UpstreamUrl` 的 `UpstreamSuite` 下载 `UpstreamPackage`
+1. **下载与验签**：通过内置 `Aiursoft.AptClient` 从 `UpstreamUrl` 的 `UpstreamSuite` 拉取并经 `gpgv` 验签 `InRelease`、校验哈希后下载 `UpstreamPackage`
 2. **解包**：用 `dpkg-deb -x` 提取上游数据到暂存区，用 `dpkg-deb -e` 提取控制文件
 3. **PrebuildCommand**：执行预构建命令（此时可对上游文件执行 `sed` 等操作）
 4. **合并**：本地条目（`IncludeFile`、`IncludeScript`、`IncludeFolder`）覆盖到暂存区
@@ -312,10 +312,10 @@ apkg fetch grub-common --sources ./ubuntu.sources \
     <TargetSuites>resolute questing</TargetSuites>
     <TargetArchitectures>amd64 arm64</TargetArchitectures>
 
-    <!-- 上游派生：从 Ubuntu 下载 base-files .deb 并在此基础上叠加本地文件 -->
-    <!-- 多架构上游源路由：amd64 → archive，arm64 → ports -->
-    <UpstreamUrl Condition="'$(Arch)' == 'amd64'">http://archive.ubuntu.com/ubuntu</UpstreamUrl>
-    <UpstreamUrl Condition="'$(Arch)' == 'arm64'">http://ports.ubuntu.com</UpstreamUrl>
+    <!-- 上游派生：从上游 Ubuntu 镜像下载 base-files .deb 并在此基础上叠加本地文件 -->
+    <!-- 如需固定第三方/非系统信任库公钥，请补充 <UpstreamSignedBy>keys/upstream-keyring.gpg</UpstreamSignedBy> -->
+    <UpstreamUrl Condition="'$(Arch)' == 'amd64'">https://archive.ubuntu.com/ubuntu</UpstreamUrl>
+    <UpstreamUrl Condition="'$(Arch)' == 'arm64'">https://ports.ubuntu.com</UpstreamUrl>
     <UpstreamDistro>ubuntu</UpstreamDistro>
     <UpstreamPackage>base-files</UpstreamPackage>
     <UpstreamSuite>$(Suite)</UpstreamSuite>
@@ -364,22 +364,22 @@ Apkg **自动**在临时 apt source 上附加 `[arch=<构建目标架构>]` 限�
 
 #### GPG 签名验证
 
-从 HTTPS 上游 APT 仓库下载包时，APT 默认依赖系统的信任库验证仓库签名。在某些环境中（如容器构建、未导入上游公钥的系统），签名验证会失败。Apkg 通过 `UpstreamSignedBy` 提供显式的公钥管理：
+从远程 HTTP/HTTPS 上游 APT 仓库下载包时，`DebBuilder` 会通过 `Aiursoft.AptClient` 调用 `gpgv` 对上游 `InRelease` 进行强制签名验证，并仅从 `gpgv --output` 提取的已验签名明文中解析文件哈希（绝不静默跳过验签）。对于第三方仓库或在未预装目标公钥的构建容器中，应通过 `UpstreamSignedBy` 显式提供项目自带公钥：
 
 ```xml
 <PropertyGroup>
-  <!-- 指向项目仓库中的 GPG 公钥文件，相对于 .aosproj 所在目录 -->
+  <!-- 指向项目仓库中的 GPG 公钥文件（支持 .gpg 与 .asc），相对于 .aosproj 所在目录 -->
   <UpstreamSignedBy>keys/anduinos-archive-keyring.gpg</UpstreamSignedBy>
 </PropertyGroup>
 ```
 
-**优先级**（从高到低）：
+**优先级与 fail-closed 行为**（从高到低）：
 
-| 配置 | apt 选项 | 说明 |
+| 配置 | 校验机制 | 说明 |
 |------|---------|------|
-| `UpstreamSignedBy` 已设置 | `[signed-by=/path/to/keyring.gpg]` | 用项目指定的公钥验证上游签名。公钥文件在构建时自动复制到隔离的 apt 临时目录，构建结束后自动清理 |
-| `UpstreamSignedBy` 未设置，`UpstreamUrl` 为 `file://` | `[trusted=yes]` | 本地文件仓库，跳过签名验证 |
-| `UpstreamSignedBy` 未设置，`UpstreamUrl` 为远程 URL | 无选项 | 使用系统信任库（如 `/etc/apt/trusted.gpg.d/`）验证 |
+| `UpstreamSignedBy` 已设置 | `gpgv --keyring <project-keyring>` | 仅信任项目指定的公钥（`.asc` 自动 dearmor），校验上游 `InRelease` 签名并提取已签名明文；文件不存在或验签失败时直接报错中止 |
+| `UpstreamSignedBy` 未设置，`UpstreamUrl` 为 `file://` | 本地目录读取 | 本地文件仓库，跳过 GPG 签名验证 |
+| `UpstreamSignedBy` 未设置，`UpstreamUrl` 为远程 URL | `gpgv` + 系统 APT 信任库 | 使用宿主机的 `/etc/apt/trusted.gpg` 与 `/etc/apt/trusted.gpg.d/*.gpg\|*.asc` 验证 `InRelease`；若系统信任库为空或签名不匹配则**立即失败（fail-closed）**，绝不回退为不安全模式 |
 
 **文件要求**：
 - 公钥文件必须是有效的 GPG keyring 格式（可用 `gpg --export --armor` 导出）

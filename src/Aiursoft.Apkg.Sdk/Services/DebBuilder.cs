@@ -29,6 +29,12 @@ public class DebBuilder
     internal int? UpstreamMaxAttempts { get; set; }
     internal TimeSpan? UpstreamRetryBaseDelay { get; set; }
 
+    /// <summary>
+    /// Optional provider for system trusted APT keyrings when UpstreamSignedBy is omitted.
+    /// Defaults to /etc/apt/trusted.gpg and /etc/apt/trusted.gpg.d/*.gpg|*.asc.
+    /// </summary>
+    internal Func<IReadOnlyList<string>> SystemKeyringProvider { get; set; } = () => AptGpgVerifier.GetSystemTrustedKeyrings();
+
     public DebBuilder(ConditionEvaluator evaluator, ILogger<DebBuilder> logger)
         : this(evaluator, logger, new AppStreamMetadataService(NullLogger<AppStreamMetadataService>.Instance))
     {
@@ -831,13 +837,23 @@ public class DebBuilder
 
     private UpstreamAptSource GetOrCreateHttpRepo(string repoUrl, string suite, string? keyringPath)
     {
-        var key = (repoUrl.TrimEnd('/'), suite, keyringPath ?? string.Empty);
+        var keyrings = !string.IsNullOrWhiteSpace(keyringPath)
+            ? [keyringPath]
+            : SystemKeyringProvider();
+        if (keyrings.Count == 0)
+        {
+            throw new InvalidOperationException(
+                $"No GPG keyring is available to verify upstream APT repository '{repoUrl}' (suite '{suite}'). " +
+                "Specify <UpstreamSignedBy> in the .aosproj file or install trusted keys under /etc/apt/trusted.gpg.d/.");
+        }
+
+        var key = (repoUrl.TrimEnd('/'), suite, string.Join(";", keyrings));
         var now = DateTimeOffset.UtcNow;
         if (_httpRepoCache.TryGetValue(key, out var cached) && now - cached.CachedAt < UpstreamCacheTtl)
             return cached.Repo;
 
         var repo = new UpstreamAptSource(
-            repoUrl, suite, signedBy: keyringPath, allowInsecure: keyringPath == null,
+            repoUrl, suite, signedByKeyrings: keyrings, allowInsecure: false,
             httpClientFactory: HttpClientFactory);
         if (UpstreamMaxAttempts.HasValue)
             repo.MaxAttempts = UpstreamMaxAttempts.Value;

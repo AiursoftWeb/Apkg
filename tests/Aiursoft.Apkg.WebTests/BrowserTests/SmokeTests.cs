@@ -1,4 +1,6 @@
 using System.Text.RegularExpressions;
+using Aiursoft.Apkg.Entities;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.Playwright;
 using SkiaSharp;
 using static Microsoft.Playwright.Assertions;
@@ -45,6 +47,86 @@ public class SmokeTests : BrowserTestBase
         await UploadAndSaveAvatarAsync("replacement-avatar.png", SKColors.Red);
         await changeAvatar.ClickAsync();
         await ExpectCurrentAvatarAsync("replacement-avatar.png");
+    }
+
+    [TestMethod]
+    public async Task ApkgPackageDetailsDeleteConfirmPreventsXssAndSupportsApostrophes()
+    {
+        var maliciousName = $"p071-l'ensemble-{Guid.NewGuid():N}');window.__p071Xss=true;//";
+        int packageId;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<ApkgDbContext>();
+            var userManager = scope.ServiceProvider.GetRequiredService<UserManager<User>>();
+            var admin = await userManager.FindByEmailAsync("admin@default.com");
+            Assert.IsNotNull(admin);
+
+            var package = new ApkgPackage
+            {
+                Name = maliciousName,
+                Distro = "anduinos",
+                Component = "main",
+                OwnerUserId = admin.Id
+            };
+            db.ApkgPackages.Add(package);
+            await db.SaveChangesAsync();
+            packageId = package.Id;
+        }
+
+        await SignInThroughBrowserAsync();
+
+        var confirmScript = Page.WaitForResponseAsync(r => new Uri(r.Url).AbsolutePath == "/scripts/confirm.js");
+        await NavigateAsync($"/ApkgPackages/Details/{packageId}");
+        var scriptResp = await confirmScript;
+        Assert.IsTrue(scriptResp.Ok || scriptResp.Status == 304, $"{scriptResp.Url}: HTTP {scriptResp.Status}");
+
+        var deleteButton = Page.Locator($"form[action='/ApkgPackages/DeletePackage/{packageId}'] button[type='submit'][data-confirm]");
+        await Expect(deleteButton).ToBeVisibleAsync();
+
+        var seenMessages = new List<string>();
+        var acceptQueue = new Queue<bool>();
+        Page.Dialog += async (_, dialog) =>
+        {
+            seenMessages.Add(dialog.Message);
+            if (acceptQueue.Dequeue())
+            {
+                await dialog.AcceptAsync();
+            }
+            else
+            {
+                await dialog.DismissAsync();
+            }
+        };
+
+        // Dismiss must keep the package intact and never execute the injected payload.
+        acceptQueue.Enqueue(false);
+        await deleteButton.ClickAsync();
+        Assert.AreEqual(1, seenMessages.Count);
+        StringAssert.Contains(seenMessages[0], maliciousName);
+        Assert.IsTrue(await Page.EvaluateAsync<bool>("() => typeof window.__p071Xss === 'undefined'"));
+        await Expect(Page).ToHaveURLAsync(new Regex($"/ApkgPackages/Details/{packageId}(?:\\?.*)?$", RegexOptions.IgnoreCase));
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<ApkgDbContext>();
+            Assert.IsTrue(db.ApkgPackages.Any(p => p.Id == packageId),
+                "Dismissing the confirmation dialog must not delete the package.");
+        }
+
+        // Accept must submit once, delete the package, and still never execute any XSS.
+        acceptQueue.Enqueue(true);
+        await Page.RunAndWaitForResponseAsync(
+            () => deleteButton.ClickAsync(),
+            response => response.Request.Method == "POST" && new Uri(response.Url).AbsolutePath == $"/ApkgPackages/DeletePackage/{packageId}");
+        Assert.AreEqual(2, seenMessages.Count);
+        Assert.IsTrue(await Page.EvaluateAsync<bool>("() => typeof window.__p071Xss === 'undefined'"));
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<ApkgDbContext>();
+            Assert.IsFalse(db.ApkgPackages.Any(p => p.Id == packageId),
+                "Accepting the confirmation dialog must delete the package.");
+        }
     }
 
     private async Task SignInThroughBrowserAsync()

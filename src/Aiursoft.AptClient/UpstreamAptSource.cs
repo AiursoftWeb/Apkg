@@ -9,6 +9,7 @@ public class UpstreamAptSource
     public string BaseUrl { get; }
     public string Suite { get; }
     public string? SignedBy { get; }
+    public IReadOnlyList<string> SignedByKeyrings { get; }
     public bool AllowInsecure { get; }
 
     /// <summary>
@@ -30,11 +31,20 @@ public class UpstreamAptSource
     public string? ContentHash { get; private set; }
 
     public UpstreamAptSource(string baseUrl, string suite, string? signedBy, bool allowInsecure = false, Func<HttpClient>? httpClientFactory = null)
+        : this(baseUrl, suite, string.IsNullOrWhiteSpace(signedBy) ? [] : [signedBy], allowInsecure, httpClientFactory)
+    {
+    }
+
+    public UpstreamAptSource(string baseUrl, string suite, IEnumerable<string>? signedByKeyrings, bool allowInsecure = false, Func<HttpClient>? httpClientFactory = null)
     {
         // Ensure BaseUrl ends with /
         BaseUrl = baseUrl.EndsWith("/") ? baseUrl : baseUrl + "/";
         Suite = suite;
-        SignedBy = signedBy;
+        SignedByKeyrings = (signedByKeyrings ?? [])
+            .Where(path => !string.IsNullOrWhiteSpace(path))
+            .Distinct(StringComparer.Ordinal)
+            .ToArray();
+        SignedBy = SignedByKeyrings.FirstOrDefault();
         AllowInsecure = allowInsecure;
         _httpClientFactory = httpClientFactory ?? (() => new HttpClient());
     }
@@ -86,14 +96,14 @@ public class UpstreamAptSource
                 throw new Exception($"Failed to download InRelease or Release for {Suite}", ex);
             }
 
-            // 2. Verify Signature
-            var newContentHash = BitConverter.ToString(SHA256.HashData(releaseBytes)).Replace("-", "").ToLowerInvariant();
-
+            // 2. Verify Signature and extract verified plaintext
+            byte[] trustedReleaseBytes;
             if (AllowInsecure)
             {
                 VerificationLog = "Verification skipped: AllowInsecure is true.";
+                trustedReleaseBytes = releaseBytes;
             }
-            else if (string.IsNullOrWhiteSpace(SignedBy))
+            else if (SignedByKeyrings.Count == 0)
             {
                 throw new InvalidOperationException(
                     $"Mirror '{Suite}' requires a GPG key (SignedBy) because AllowInsecure is false. " +
@@ -101,17 +111,19 @@ public class UpstreamAptSource
             }
             else
             {
-                var (isValid, log) = await AptGpgVerifier.VerifyInReleaseAsync(releaseBytes, SignedBy);
+                var (isValid, log, verifiedContent) = await AptGpgVerifier.VerifyInReleaseWithContentAsync(releaseBytes, SignedByKeyrings);
                 VerificationLog = log;
-                if (!isValid)
+                if (!isValid || verifiedContent == null)
                 {
-                    throw new Exception($"GPG Verification failed for {Suite} using key {SignedBy}");
+                    throw new Exception($"GPG Verification failed for {Suite} using key {string.Join(", ", SignedByKeyrings)}");
                 }
+
+                trustedReleaseBytes = verifiedContent;
             }
 
-            // 3. Parse Hashes
-            // InRelease is UTF8 text signed.
-            var content = System.Text.Encoding.UTF8.GetString(releaseBytes);
+            // 3. Parse Hashes strictly from gpgv-verified plaintext (or raw bytes only when AllowInsecure is explicitly true).
+            var newContentHash = BitConverter.ToString(SHA256.HashData(trustedReleaseBytes)).Replace("-", "").ToLowerInvariant();
+            var content = System.Text.Encoding.UTF8.GetString(trustedReleaseBytes);
             _trustedHashes = DebianPackageParser.ParseInRelease(content);
             ContentHash = newContentHash;
             _isVerified = true;
