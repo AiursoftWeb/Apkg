@@ -473,7 +473,10 @@ public class ApkgPackagesController(
 
         var distro = manifest.Distro.Trim().ToLowerInvariant();
         var component = manifest.Component.Trim().ToLowerInvariant();
-        if (string.IsNullOrWhiteSpace(distro) || string.IsNullOrWhiteSpace(component) || manifest.Entries.Count == 0)
+        if (string.IsNullOrWhiteSpace(distro) ||
+            !DebUploadService.IsValidComponent(component) ||
+            !DebUploadService.IsValidPackageName(manifest.Name) ||
+            manifest.Entries.Count == 0)
             return BadRequest();
 
         var userId = userManager.GetUserId(User)!;
@@ -485,8 +488,8 @@ public class ApkgPackagesController(
         // Update package metadata from manifest
         package.Description = NullIfEmpty(manifest.Description) ?? package.Description;
         package.Maintainer = NullIfEmpty(manifest.Maintainer) ?? package.Maintainer;
-        package.Homepage = NullIfEmpty(manifest.Homepage) ?? package.Homepage;
-        package.RepositoryUrl = NullIfEmpty(manifest.RepositoryUrl) ?? package.RepositoryUrl;
+        package.Homepage = SafeUrlHelper.TryGetSafeHttpUrl(NullIfEmpty(manifest.Homepage)) ?? package.Homepage;
+        package.RepositoryUrl = SafeUrlHelper.TryGetSafeHttpUrl(NullIfEmpty(manifest.RepositoryUrl)) ?? package.RepositoryUrl;
 
         var revision = await db.ApkgRevisions
             .Include(r => r.ApkgDebPackages)
@@ -570,7 +573,14 @@ public class ApkgPackagesController(
                         await using (var destination = System.IO.File.Create(uploadTempPath))
                             await source.CopyToAsync(destination);
 
-                        var result = await debUploadService.UploadDebToRepositoryAsync(repo, component, uploadTempPath, userId, revision.Id);
+                        var result = await debUploadService.UploadDebToRepositoryAsync(
+                            repo,
+                            component,
+                            uploadTempPath,
+                            userId,
+                            revision.Id,
+                            expectedPackageName: manifest.Name,
+                            allowUpstreamOverride: isAdmin || canUploadRestricted);
                         if (result.Package != null)
                             continue;
 
@@ -610,12 +620,16 @@ public class ApkgPackagesController(
     public async Task<IActionResult> Details(int id, string? tab = null, string? versionsFilter = null)
     {
         var package = await db.ApkgPackages
+            .AsNoTracking()
             .Include(p => p.OwnerUser)
             .Include(p => p.Revisions).ThenInclude(r => r.UploadedByUser)
             .Include(p => p.Revisions).ThenInclude(r => r.ApkgDebPackages).ThenInclude(lp => lp.Repository)
             .FirstOrDefaultAsync(p => p.Id == id);
         if (package == null)
             return NotFound();
+
+        package.Homepage = SafeUrlHelper.TryGetSafeHttpUrl(package.Homepage);
+        package.RepositoryUrl = SafeUrlHelper.TryGetSafeHttpUrl(package.RepositoryUrl);
 
         var userId = userManager.GetUserId(User)!;
         var isAdmin = User.HasClaim(AppPermissions.Type, AppPermissionNames.CanManageRepositories);

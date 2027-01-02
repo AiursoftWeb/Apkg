@@ -1,4 +1,5 @@
 using System.Security.Cryptography;
+using System.Text.RegularExpressions;
 using Aiursoft.Apkg.Entities;
 using Aiursoft.AptClient;
 using Aiursoft.Apkg.Services.FileStorage;
@@ -14,7 +15,7 @@ public sealed class DebUploadResult
     public ApkgDebPackage? Package { get; init; }
 }
 
-public class DebUploadService(
+public partial class DebUploadService(
     ApkgDbContext db,
     DebPackageParserService debParser,
     FeatureFoldersProvider folders,
@@ -22,6 +23,36 @@ public class DebUploadService(
     DebContentsService contentsCache,
     ILogger<DebUploadService> logger)
 {
+    [GeneratedRegex("^[a-z0-9][a-z0-9+\\-.]*$", RegexOptions.CultureInvariant)]
+    private static partial Regex ValidPackageNameRegex();
+
+    [GeneratedRegex("^[0-9A-Za-z.+\\-:~]+$", RegexOptions.CultureInvariant)]
+    private static partial Regex ValidPackageVersionRegex();
+
+    [GeneratedRegex("^[a-z0-9][a-z0-9\\-]*$", RegexOptions.CultureInvariant)]
+    private static partial Regex ValidArchitectureRegex();
+
+    [GeneratedRegex("^[a-z0-9][a-z0-9\\-_.+]*$", RegexOptions.CultureInvariant)]
+    private static partial Regex ValidComponentRegex();
+
+    public static bool IsValidPackageName(string? name)
+        => !string.IsNullOrWhiteSpace(name) &&
+           !name.Contains("..", StringComparison.Ordinal) &&
+           ValidPackageNameRegex().IsMatch(name);
+
+    public static bool IsValidPackageVersion(string? version)
+        => !string.IsNullOrWhiteSpace(version) &&
+           !version.Contains("..", StringComparison.Ordinal) &&
+           ValidPackageVersionRegex().IsMatch(version);
+
+    public static bool IsValidArchitecture(string? architecture)
+        => !string.IsNullOrWhiteSpace(architecture) &&
+           ValidArchitectureRegex().IsMatch(architecture);
+
+    public static bool IsValidComponent(string? component)
+        => !string.IsNullOrWhiteSpace(component) &&
+           !component.Contains("..", StringComparison.Ordinal) &&
+           ValidComponentRegex().IsMatch(component);
     private static readonly HashSet<string> KnownControlKeys = new(StringComparer.OrdinalIgnoreCase)
     {
         "Package", "Version", "Architecture", "Maintainer", "Description", "Description-md5",
@@ -39,7 +70,9 @@ public class DebUploadService(
         string tempDebPath,
         string uploadedByUserId,
         int? apkgRevisionId = null,
-        bool allowDowngrade = false)
+        bool allowDowngrade = false,
+        string? expectedPackageName = null,
+        bool allowUpstreamOverride = true)
     {
         if (string.IsNullOrWhiteSpace(component))
         {
@@ -120,6 +153,82 @@ public class DebUploadService(
             };
         }
 
+        pkgName = pkgName.Trim();
+        pkgVersion = pkgVersion.Trim();
+        pkgArch = pkgArch.Trim();
+        component = component.Trim().ToLowerInvariant();
+
+        if (!IsValidPackageName(pkgName) ||
+            !IsValidPackageVersion(pkgVersion) ||
+            !IsValidArchitecture(pkgArch) ||
+            !IsValidComponent(component))
+        {
+            return new DebUploadResult
+            {
+                StatusCode = StatusCodes.Status400BadRequest,
+                Error = $"Invalid Debian package metadata (Package='{pkgName}', Version='{pkgVersion}', Architecture='{pkgArch}', Component='{component}')."
+            };
+        }
+
+        if (!string.IsNullOrWhiteSpace(expectedPackageName) &&
+            !string.Equals(pkgName, expectedPackageName.Trim(), StringComparison.Ordinal))
+        {
+            return new DebUploadResult
+            {
+                StatusCode = StatusCodes.Status403Forbidden,
+                Error = $"Package name mismatch: .deb control declares Package '{pkgName}', which does not match manifest <Name> '{expectedPackageName}'."
+            };
+        }
+
+        var foreignOwnerExists = await db.ApkgPackages
+            .AnyAsync(p => p.Name == pkgName
+                           && p.Distro == repo.Distro
+                           && p.Component == component
+                           && p.OwnerUserId != uploadedByUserId);
+        if (foreignOwnerExists)
+        {
+            return new DebUploadResult
+            {
+                StatusCode = StatusCodes.Status403Forbidden,
+                Error = $"Package '{pkgName}' for distro '{repo.Distro}' component '{component}' is already owned by another user."
+            };
+        }
+
+        if (!allowUpstreamOverride && repo.MirrorId != null)
+        {
+            var mirrorPrimaryBucketId = await db.AptMirrors
+                .Where(m => m.Id == repo.MirrorId)
+                .Select(m => m.PrimaryBucketId)
+                .FirstOrDefaultAsync();
+
+            var upstreamBucketIds = new List<int>();
+            if (repo.PrimaryBucketId.HasValue)
+                upstreamBucketIds.Add(repo.PrimaryBucketId.Value);
+            if (mirrorPrimaryBucketId.HasValue && !upstreamBucketIds.Contains(mirrorPrimaryBucketId.Value))
+                upstreamBucketIds.Add(mirrorPrimaryBucketId.Value);
+
+            if (upstreamBucketIds.Count > 0)
+            {
+                var existsInUpstream = await db.AptPackages
+                    .AnyAsync(p => upstreamBucketIds.Contains(p.BucketId) && p.Package == pkgName);
+                if (existsInUpstream)
+                {
+                    var ownedLocally = await db.ApkgDebPackages
+                        .AnyAsync(lp => lp.RepositoryId == repo.Id
+                                        && lp.Package == pkgName
+                                        && lp.UploadedByUserId == uploadedByUserId);
+                    if (!ownedLocally)
+                    {
+                        return new DebUploadResult
+                        {
+                            StatusCode = StatusCodes.Status403Forbidden,
+                            Error = $"Package '{pkgName}' is provided by the upstream mirror for repository {GetRepositoryDisplayName(repo)}. Only repository administrators may override upstream packages."
+                        };
+                    }
+                }
+            }
+        }
+
         var slotConflict = await db.ApkgDebPackages
             .AnyAsync(lp => lp.RepositoryId == repo.Id
                             && lp.Package == pkgName
@@ -192,7 +301,7 @@ public class DebUploadService(
             Description = control.GetValueOrDefault("Description"),
             Section = control.GetValueOrDefault("Section"),
             Priority = control.GetValueOrDefault("Priority"),
-            Homepage = control.GetValueOrDefault("Homepage"),
+            Homepage = SafeUrlHelper.TryGetSafeHttpUrl(control.GetValueOrDefault("Homepage")),
             InstalledSize = control.GetValueOrDefault("Installed-Size"),
             Depends = control.GetValueOrDefault("Depends"),
             Recommends = control.GetValueOrDefault("Recommends"),

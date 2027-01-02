@@ -121,9 +121,14 @@ public class ApkgUploadProcessor(
                 summary.Errors.Add("manifest.xml: <Component> is required.");
                 return new ApkgProcessingResult { StatusCode = StatusCodes.Status400BadRequest, Summary = summary };
             }
-            if (string.IsNullOrWhiteSpace(manifest.Name))
+            if (!DebUploadService.IsValidPackageName(manifest.Name))
             {
-                summary.Errors.Add("manifest.xml: <Name> is required.");
+                summary.Errors.Add($"manifest.xml: <Name> '{manifest.Name}' is not a valid Debian package name.");
+                return new ApkgProcessingResult { StatusCode = StatusCodes.Status400BadRequest, Summary = summary };
+            }
+            if (!DebUploadService.IsValidComponent(component))
+            {
+                summary.Errors.Add($"manifest.xml: <Component> '{component}' is not a valid component name.");
                 return new ApkgProcessingResult { StatusCode = StatusCodes.Status400BadRequest, Summary = summary };
             }
             if (manifest.Entries.Count == 0)
@@ -173,7 +178,7 @@ public class ApkgUploadProcessor(
                     Component = component,
                     Description = NullIfEmpty(manifest.Description),
                     Maintainer = NullIfEmpty(manifest.Maintainer),
-                    Homepage = NullIfEmpty(manifest.Homepage),
+                    Homepage = SafeUrlHelper.TryGetSafeHttpUrl(NullIfEmpty(manifest.Homepage)),
                     License = NullIfEmpty(manifest.License),
                     OwnerUserId = userId
                 };
@@ -226,8 +231,18 @@ public class ApkgUploadProcessor(
                         await using (var destination = File.Create(uploadTempPath))
                             await source.CopyToAsync(destination);
 
-                        var result = await debUploadService.UploadDebToRepositoryAsync(repo, component, uploadTempPath, userId, revisionRecord.Id,
-                            allowDowngrade: allowDowngrade);
+                        var allowUpstreamOverride =
+                            user.HasClaim(Authorization.AppPermissions.Type, Authorization.AppPermissionNames.CanManageRepositories) ||
+                            user.HasClaim(Authorization.AppPermissions.Type, Authorization.AppPermissionNames.CanUploadToRestrictedRepositories);
+                        var result = await debUploadService.UploadDebToRepositoryAsync(
+                            repo,
+                            component,
+                            uploadTempPath,
+                            userId,
+                            revisionRecord.Id,
+                            allowDowngrade: allowDowngrade,
+                            expectedPackageName: manifest.Name,
+                            allowUpstreamOverride: allowUpstreamOverride);
                         if (result.Package != null)
                         {
                             summary.Uploaded.Add(new UploadedPackageSummary

@@ -3,6 +3,7 @@ using System.Formats.Tar;
 using System.IO.Compression;
 using System.Security.Cryptography;
 using System.Text;
+using System.Xml;
 using System.Xml.Linq;
 using Aiursoft.Apkg.Entities;
 using Aiursoft.Apkg.Services.FileStorage;
@@ -26,6 +27,9 @@ public sealed class AppStreamCatalogService(
     GlobalSettingsService globalSettings,
     ILogger<AppStreamCatalogService> logger)
 {
+    private const long MaxIconFileBytes = 10 * 1024 * 1024;
+    private const int MaxIconDimension = 4096;
+
     public async Task<IReadOnlyList<GeneratedRepositoryFile>> GenerateAsync(
         AptRepository repository,
         int bucketId,
@@ -79,16 +83,44 @@ public sealed class AppStreamCatalogService(
 
                     foreach (var package in packages)
                     {
-                        var extractedRoot = await GetExtractedRootAsync(package, tempRoot, extractedRoots);
+                        string extractedRoot;
+                        try
+                        {
+                            extractedRoot = await GetExtractedRootAsync(package, tempRoot, extractedRoots);
+                        }
+                        catch (Exception ex) when (ex is InvalidDataException or IOException or InvalidOperationException)
+                        {
+                            logger.LogWarning(
+                                ex,
+                                "Skipping AppStream extraction for package {Package} (revision {RevisionId}) in repository {Repository}.",
+                                package.Package,
+                                package.ApkgRevisionId,
+                                repository.Name);
+                            continue;
+                        }
+
                         foreach (var application in package.ApkgRevision!.AppStreamApplications
                                      .OrderBy(application => application.ComponentId, StringComparer.Ordinal))
                         {
-                            var componentElement = await LoadComponentAsync(extractedRoot, package, application);
-                            AddRepositoryData(componentElement, package, application, mediaBaseUrl);
-                            await AddCachedIconsAsync(
-                                componentElement, extractedRoot, package.Package,
-                                application, tempRoot, icon48, icon64, icon128);
-                            catalog.Root!.Add(componentElement);
+                            try
+                            {
+                                var componentElement = await LoadComponentAsync(extractedRoot, package, application);
+                                AddRepositoryData(componentElement, package, application, mediaBaseUrl);
+                                await AddCachedIconsAsync(
+                                    componentElement, extractedRoot, package.Package,
+                                    application, tempRoot, icon48, icon64, icon128);
+                                catalog.Root!.Add(componentElement);
+                            }
+                            catch (Exception ex) when (ex is InvalidDataException or IOException or XmlException or InvalidOperationException)
+                            {
+                                logger.LogWarning(
+                                    ex,
+                                    "Skipping invalid AppStream component {ComponentId} for package {Package} (revision {RevisionId}) in repository {Repository}.",
+                                    application.ComponentId,
+                                    package.Package,
+                                    package.ApkgRevisionId,
+                                    repository.Name);
+                            }
                         }
                     }
 
@@ -147,15 +179,20 @@ public sealed class AppStreamCatalogService(
         ApkgDebPackage package,
         ApkgAppStreamApplication application)
     {
-        var path = Path.Combine(
+        var relativePath = application.MetainfoPath.TrimStart('/').Replace('/', Path.DirectorySeparatorChar);
+        var path = ResolveContainedRegularFile(
             extractedRoot,
-            application.MetainfoPath.TrimStart('/').Replace('/', Path.DirectorySeparatorChar));
-        if (!File.Exists(path))
-            throw new InvalidDataException(
-                $"Package '{package.Package}' declares AppStream component '{application.ComponentId}', " +
-                $"but '{application.MetainfoPath}' is missing from the .deb.");
+            Path.Combine(extractedRoot, relativePath),
+            $"Package '{package.Package}' declares AppStream component '{application.ComponentId}', but '{application.MetainfoPath}' is missing or unsafe in the .deb.");
         await using var stream = File.OpenRead(path);
-        var document = await XDocument.LoadAsync(stream, LoadOptions.None, CancellationToken.None);
+        var xmlSettings = new XmlReaderSettings
+        {
+            DtdProcessing = DtdProcessing.Prohibit,
+            XmlResolver = null,
+            Async = true
+        };
+        using var reader = XmlReader.Create(stream, xmlSettings);
+        var document = await XDocument.LoadAsync(reader, LoadOptions.None, CancellationToken.None);
         var component = document.Root;
         if (component?.Name.LocalName != "component")
             throw new InvalidDataException($"AppStream metainfo '{path}' has no <component> root.");
@@ -217,10 +254,18 @@ public sealed class AppStreamCatalogService(
         Dictionary<string, string> icon64,
         Dictionary<string, string> icon128)
     {
-        var desktopPath = Path.Combine(extractedRoot, "usr", "share", "applications", application.DesktopId);
-        if (!File.Exists(desktopPath))
-            throw new InvalidDataException(
-                $"AppStream desktop entry '{application.DesktopId}' is missing from the .deb.");
+        if (string.IsNullOrWhiteSpace(application.DesktopId) ||
+            application.DesktopId.Contains('/') ||
+            application.DesktopId.Contains('\\') ||
+            application.DesktopId.Contains("..", StringComparison.Ordinal))
+        {
+            throw new InvalidDataException($"AppStream desktop entry '{application.DesktopId}' has an invalid filename.");
+        }
+
+        var desktopPath = ResolveContainedRegularFile(
+            extractedRoot,
+            Path.Combine(extractedRoot, "usr", "share", "applications", application.DesktopId),
+            $"AppStream desktop entry '{application.DesktopId}' is missing or unsafe in the .deb.");
         var desktop = await AppStreamMetadataService.ReadDesktopEntryAsync(desktopPath);
         if (!desktop.TryGetValue("Icon", out var iconName) || string.IsNullOrWhiteSpace(iconName))
             throw new InvalidDataException(
@@ -229,6 +274,10 @@ public sealed class AppStreamCatalogService(
         var source = FindIconSource(extractedRoot, iconName)
             ?? throw new InvalidDataException(
                 $"Icon '{iconName}' for AppStream component '{application.ComponentId}' is missing from the .deb.");
+        source = ResolveContainedRegularFile(
+            extractedRoot,
+            source,
+            $"Icon '{iconName}' for AppStream component '{application.ComponentId}' is unsafe.");
         var catalogName = $"{packageName}_{iconName}.png";
 
         var output48 = Path.Combine(tempRoot, "icons", "48", catalogName);
@@ -253,14 +302,64 @@ public sealed class AppStreamCatalogService(
     private static string? FindIconSource(string extractedRoot, string iconName)
     {
         var iconRoot = Path.Combine(extractedRoot, "usr", "share", "icons", "hicolor");
-        if (!Directory.Exists(iconRoot))
+        if (!Directory.Exists(iconRoot) || !IsContainedNonSymlinkPath(extractedRoot, iconRoot))
             return null;
-        var candidates = Directory.GetFiles(iconRoot, "*", SearchOption.AllDirectories)
+        var options = new EnumerationOptions
+        {
+            RecurseSubdirectories = true,
+            AttributesToSkip = FileAttributes.ReparsePoint
+        };
+        var candidates = Directory.EnumerateFiles(iconRoot, "*", options)
             .Where(path => string.Equals(Path.GetFileNameWithoutExtension(path), iconName, StringComparison.Ordinal))
             .Where(path => Path.GetExtension(path) is ".svg" or ".png" or ".jpg" or ".jpeg" or ".webp")
+            .Where(path => IsContainedRegularFile(extractedRoot, path))
             .ToList();
         return candidates.FirstOrDefault(path => path.EndsWith(".svg", StringComparison.OrdinalIgnoreCase))
                ?? candidates.OrderByDescending(path => new FileInfo(path).Length).FirstOrDefault();
+    }
+
+    internal static bool IsContainedNonSymlinkPath(string root, string candidatePath)
+    {
+        var fullRoot = Path.GetFullPath(root).TrimEnd(Path.DirectorySeparatorChar);
+        var fullRootWithSep = fullRoot + Path.DirectorySeparatorChar;
+        var fullCandidate = Path.GetFullPath(candidatePath);
+        if (!fullCandidate.StartsWith(fullRootWithSep, StringComparison.Ordinal))
+            return false;
+
+        var relative = Path.GetRelativePath(fullRoot, fullCandidate);
+        var current = fullRoot;
+        foreach (var segment in relative.Split(Path.DirectorySeparatorChar, StringSplitOptions.RemoveEmptyEntries))
+        {
+            if (segment is "." or "..")
+                return false;
+
+            current = Path.Combine(current, segment);
+            if (!File.Exists(current) && !Directory.Exists(current))
+                return false;
+
+            var attributes = File.GetAttributes(current);
+            if ((attributes & FileAttributes.ReparsePoint) != 0)
+                return false;
+
+            FileSystemInfo info = Directory.Exists(current)
+                ? new DirectoryInfo(current)
+                : new FileInfo(current);
+            if (info.LinkTarget != null)
+                return false;
+        }
+
+        return true;
+    }
+
+    internal static bool IsContainedRegularFile(string root, string candidatePath)
+        => File.Exists(candidatePath) && IsContainedNonSymlinkPath(root, candidatePath);
+
+    private static string ResolveContainedRegularFile(string root, string candidatePath, string errorMessage)
+    {
+        var fullPath = Path.GetFullPath(candidatePath);
+        if (!IsContainedRegularFile(root, fullPath))
+            throw new InvalidDataException(errorMessage);
+        return fullPath;
     }
 
     private static string NormalizeIconName(string value)
@@ -274,11 +373,27 @@ public sealed class AppStreamCatalogService(
 
     private static async Task RenderIconAsync(string source, string destination, int size)
     {
+        var fileInfo = new FileInfo(source);
+        if (!fileInfo.Exists || fileInfo.Length <= 0 || fileInfo.Length > MaxIconFileBytes)
+            throw new InvalidDataException($"Icon '{source}' exceeds maximum allowed size ({MaxIconFileBytes} bytes) or is empty.");
+
         Directory.CreateDirectory(Path.GetDirectoryName(destination)!);
         if (source.EndsWith(".svg", StringComparison.OrdinalIgnoreCase))
         {
             await RunProcessAsync("rsvg-convert", ["-w", size.ToString(), "-h", size.ToString(), "-o", destination, source]);
             return;
+        }
+
+        using (var codec = SKCodec.Create(source))
+        {
+            if (codec == null)
+                throw new InvalidDataException($"Icon '{source}' could not be decoded.");
+            if (codec.Info.Width <= 0 || codec.Info.Height <= 0 ||
+                codec.Info.Width > MaxIconDimension || codec.Info.Height > MaxIconDimension)
+            {
+                throw new InvalidDataException(
+                    $"Icon '{source}' dimensions {codec.Info.Width}x{codec.Info.Height} exceed maximum allowed {MaxIconDimension}x{MaxIconDimension}.");
+            }
         }
 
         using var bitmap = SKBitmap.Decode(source)

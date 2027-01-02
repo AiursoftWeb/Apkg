@@ -69,13 +69,31 @@
                     @if (!string.IsNullOrWhiteSpace(pkg.Bugs))
                     {
                         <dt class="col-sm-3">@Localizer["Bugs"]</dt>
-                        <dd class="col-sm-9"><a href="@pkg.Bugs" target="_blank">@pkg.Bugs</a></dd>
+                        <dd class="col-sm-9">
+                            @if (Aiursoft.Apkg.Services.SafeUrlHelper.TryGetSafeHttpUrl(pkg.Bugs) is { } safeBugs)
+                            {
+                                <a href="@safeBugs" target="_blank" rel="noopener noreferrer">@pkg.Bugs</a>
+                            }
+                            else
+                            {
+                                <span>@pkg.Bugs</span>
+                            }
+                        </dd>
                     }
 
                     @if (!string.IsNullOrWhiteSpace(pkg.Homepage))
                     {
                         <dt class="col-sm-3">@Localizer["Homepage"]</dt>
-                        <dd class="col-sm-9"><a href="@pkg.Homepage" target="_blank">@pkg.Homepage</a></dd>
+                        <dd class="col-sm-9">
+                            @if (Aiursoft.Apkg.Services.SafeUrlHelper.TryGetSafeHttpUrl(pkg.Homepage) is { } safeHomepage)
+                            {
+                                <a href="@safeHomepage" target="_blank" rel="noopener noreferrer">@pkg.Homepage</a>
+                            }
+                            else
+                            {
+                                <span>@pkg.Homepage</span>
+                            }
+                        </dd>
                     }
 
                     <dt class="col-sm-3">@Localizer["Description"]</dt>
@@ -148,7 +166,11 @@
                     <span class="spinner-border spinner-border-sm me-1" role="status"></span>
                     <span class="text-muted">@Localizer["Loading…"]</span>
                 </div>
-                <div id="rev-deps-content" style="display:none"></div>
+                <div id="rev-deps-content"
+                     style="display:none"
+                     data-empty-text="@Localizer["No packages depend on this package."]"
+                     data-count-suffix="@Localizer["package(s)"]"
+                     data-error-text="@Localizer["Failed to load reverse dependencies."]"></div>
             </div>
         </div>
     </div>
@@ -191,9 +213,9 @@
                 <a href="/artifacts/@pkg.Filename" class="btn btn-primary">
                     <i class="align-middle me-1" data-lucide="download"></i> @Localizer["Download .deb"]
                 </a>
-                @if (!string.IsNullOrWhiteSpace(pkg.RemoteUrl))
+                @if (Aiursoft.Apkg.Services.SafeUrlHelper.TryGetSafeHttpUrl(pkg.RemoteUrl) is { } safeRemoteUrl)
                 {
-                    <a href="@pkg.RemoteUrl" target="_blank" class="btn btn-outline-secondary">
+                    <a href="@safeRemoteUrl" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary">
                         <i class="align-middle me-1" data-lucide="external-link"></i> @Localizer["Upstream URL"]
                     </a>
                 }
@@ -222,32 +244,45 @@
 @section scripts {
 <script>
 (function () {
+    var loading = document.getElementById('rev-deps-loading');
+    var content = document.getElementById('rev-deps-content');
     fetch('@Url.Action("ReverseDepends", "Mirrors", new { id = pkg.Id })')
         .then(function (r) { return r.json(); })
         .then(function (data) {
-            var loading = document.getElementById('rev-deps-loading');
-            var content = document.getElementById('rev-deps-content');
             loading.style.display = 'none';
+            content.replaceChildren();
             if (!data || data.length === 0) {
-                content.innerHTML = '<p class="text-muted mb-0">@Localizer["No packages depend on this package."]</p>';
+                var emptyP = document.createElement('p');
+                emptyP.className = 'text-muted mb-0';
+                emptyP.textContent = content.dataset.emptyText || '';
+                content.appendChild(emptyP);
             } else {
-                var html = '<div class="d-flex flex-wrap gap-1">';
+                var wrap = document.createElement('div');
+                wrap.className = 'd-flex flex-wrap gap-1';
                 data.forEach(function (p) {
-                    var types = (p.relTypes || []).join(', ');
-                    html += '<a href="/Mirrors/PackageDetails/' + p.id + '" '
-                          + 'class="badge badge-subtle-primary text-decoration-none" '
-                          + 'title="' + p.version + ' [' + types + ']">'
-                          + p.package + '</a>';
+                    var types = Array.isArray(p.relTypes) ? p.relTypes.join(', ') : '';
+                    var link = document.createElement('a');
+                    link.href = '/Mirrors/PackageDetails/' + encodeURIComponent(String(p.id));
+                    link.className = 'badge badge-subtle-primary text-decoration-none';
+                    link.title = String(p.version || '') + ' [' + types + ']';
+                    link.textContent = String(p.package || '');
+                    wrap.appendChild(link);
                 });
-                html += '</div>';
-                html += '<p class="text-muted small mt-2 mb-0">' + data.length + ' @Localizer["package(s)"]</p>';
-                content.innerHTML = html;
+                content.appendChild(wrap);
+
+                var summary = document.createElement('p');
+                summary.className = 'text-muted small mt-2 mb-0';
+                summary.textContent = String(data.length) + ' ' + (content.dataset.countSuffix || '');
+                content.appendChild(summary);
             }
             content.style.display = '';
         })
         .catch(function () {
-            document.getElementById('rev-deps-loading').innerHTML =
-                '<p class="text-danger mb-0">@Localizer["Failed to load reverse dependencies."]</p>';
+            loading.replaceChildren();
+            var errP = document.createElement('p');
+            errP.className = 'text-danger mb-0';
+            errP.textContent = content.dataset.errorText || '';
+            loading.appendChild(errP);
         });
 })();
 </script>

@@ -330,20 +330,67 @@ public class RepositoryExportJob(
             var hashPrefix = hash[..2];
             var casPath = Path.Combine(objectsRoot, hashPrefix, $"{hash}.deb");
 
-            // The Filename field stored in DB is: pool/{component}/{firstLetter}/{pkg}/{...}.deb
-            // (no suite prefix — the suite prefix is only injected into Packages.gz output).
-            // APT clients read the rewritten Filename from Packages.gz and request URLs of the
-            // form artifacts/{distro}/pool/{suite}/..., so we only need suite-scoped paths.
-            var filename = pkg.Filename.TrimStart('/');
-
-            // Strip "pool/" prefix, then place suite under pool:
-            //   DB: pool/{component}/{letter}/{pkg}/...
-            //   FS: artifacts/{distro}/pool/{suite}/{component}/{letter}/{pkg}/...
-            var relativePath = filename.StartsWith("pool/") ? filename.Substring(5) : filename;
-            var suitePoolPath = Path.Combine(stageDir, "artifacts", repo.Distro, "pool", repo.Suite, relativePath);
+            if (!TryResolveContainedPoolPath(stageDir, repo.Distro, repo.Suite, pkg.Filename, out var suitePoolPath))
+            {
+                logger.LogWarning(
+                    "Skipping package with unsafe pool path '{Filename}' for repository {Distro}/{Suite}.",
+                    pkg.Filename,
+                    repo.Distro,
+                    repo.Suite);
+                continue;
+            }
             LinkDebFile(casPath, suitePoolPath);
         }
     }
+
+    internal static bool TryResolveContainedPoolPath(
+        string stageDir,
+        string distro,
+        string suite,
+        string dbFilename,
+        out string resolvedPath)
+    {
+        resolvedPath = string.Empty;
+        if (string.IsNullOrWhiteSpace(stageDir) ||
+            string.IsNullOrWhiteSpace(distro) ||
+            string.IsNullOrWhiteSpace(suite) ||
+            string.IsNullOrWhiteSpace(dbFilename))
+        {
+            return false;
+        }
+
+        if (HasUnsafePathSegment(distro) || HasUnsafePathSegment(suite))
+            return false;
+
+        if (dbFilename.Contains('\\') || dbFilename.Any(char.IsControl))
+            return false;
+
+        var filename = dbFilename.TrimStart('/');
+        var relativePath = filename.StartsWith("pool/", StringComparison.Ordinal) ? filename[5..] : filename;
+        var segments = relativePath.Split('/', StringSplitOptions.RemoveEmptyEntries);
+        if (segments.Length == 0 || segments.Any(segment => segment is "." or ".." || segment.Contains('\\')))
+            return false;
+
+        var fullStageRoot = Path.GetFullPath(stageDir).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar;
+        var poolRoot = Path.GetFullPath(Path.Combine(stageDir, "artifacts", distro, "pool", suite));
+        if (!poolRoot.StartsWith(fullStageRoot, StringComparison.Ordinal))
+            return false;
+
+        var poolRootWithSep = poolRoot.TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar;
+        var candidate = Path.GetFullPath(Path.Combine(poolRoot, Path.Combine(segments)));
+        if (!candidate.StartsWith(poolRootWithSep, StringComparison.Ordinal))
+            return false;
+
+        resolvedPath = candidate;
+        return true;
+    }
+
+    private static bool HasUnsafePathSegment(string segment)
+        => segment.Contains('/') ||
+           segment.Contains('\\') ||
+           segment is "." or ".." ||
+           segment.Contains("..", StringComparison.Ordinal) ||
+           segment.Any(char.IsControl);
 
     // ═══════════════════════════════════════════════════════════════════════
     // Helpers

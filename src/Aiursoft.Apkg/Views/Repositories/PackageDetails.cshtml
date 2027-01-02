@@ -89,13 +89,31 @@
                     @if (!string.IsNullOrWhiteSpace(pkg.Bugs))
                     {
                         <dt class="col-sm-3">@Localizer["Bugs"]</dt>
-                        <dd class="col-sm-9"><a href="@pkg.Bugs" target="_blank">@pkg.Bugs</a></dd>
+                        <dd class="col-sm-9">
+                            @if (Aiursoft.Apkg.Services.SafeUrlHelper.TryGetSafeHttpUrl(pkg.Bugs) is { } safeBugs)
+                            {
+                                <a href="@safeBugs" target="_blank" rel="noopener noreferrer">@pkg.Bugs</a>
+                            }
+                            else
+                            {
+                                <span>@pkg.Bugs</span>
+                            }
+                        </dd>
                     }
 
                     @if (!string.IsNullOrWhiteSpace(pkg.Homepage))
                     {
                         <dt class="col-sm-3">@Localizer["Homepage"]</dt>
-                        <dd class="col-sm-9"><a href="@pkg.Homepage" target="_blank">@pkg.Homepage</a></dd>
+                        <dd class="col-sm-9">
+                            @if (Aiursoft.Apkg.Services.SafeUrlHelper.TryGetSafeHttpUrl(pkg.Homepage) is { } safeHomepage)
+                            {
+                                <a href="@safeHomepage" target="_blank" rel="noopener noreferrer">@pkg.Homepage</a>
+                            }
+                            else
+                            {
+                                <span>@pkg.Homepage</span>
+                            }
+                        </dd>
                     }
 
                     <dt class="col-sm-3">@Localizer["Description"]</dt>
@@ -168,7 +186,14 @@
                     <span class="spinner-border spinner-border-sm me-1" role="status"></span>
                     <span class="text-muted">@Localizer["Loading…"]</span>
                 </div>
-                <div id="rev-deps-content" style="display:none"></div>
+                <div id="rev-deps-content"
+                     style="display:none"
+                     data-empty-text="@Localizer["No packages depend on this package."]"
+                     data-depends-title="@Localizer["Reverse Depends"]"
+                     data-recommends-title="@Localizer["Reverse Recommends"]"
+                     data-suggests-title="@Localizer["Reverse Suggests"]"
+                     data-count-suffix="@Localizer["package(s)"]"
+                     data-error-text="@Localizer["Failed to load reverse dependencies."]"></div>
             </div>
         </div>
     </div>
@@ -220,9 +245,9 @@ sudo apt update</code></pre>
                 <a href="/artifacts/@pkg.Filename" class="btn btn-primary">
                     <i class="align-middle me-1" data-lucide="download"></i> @Localizer["Download .deb"]
                 </a>
-                @if (!string.IsNullOrWhiteSpace(pkg.RemoteUrl))
+                @if (Aiursoft.Apkg.Services.SafeUrlHelper.TryGetSafeHttpUrl(pkg.RemoteUrl) is { } safeRemoteUrl)
                 {
-                    <a href="@pkg.RemoteUrl" target="_blank" class="btn btn-outline-secondary">
+                    <a href="@safeRemoteUrl" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary">
                         <i class="align-middle me-1" data-lucide="external-link"></i> @Localizer["Upstream URL"]
                     </a>
                 }
@@ -279,53 +304,67 @@ sudo apt update</code></pre>
 @section scripts {
 <script>
 (function () {
+    var loading = document.getElementById('rev-deps-loading');
+    var content = document.getElementById('rev-deps-content');
     fetch('@Url.Action("ReverseDepends", "Repositories", new { id = pkg.Id })')
         .then(function (r) { return r.json(); })
         .then(function (data) {
-            var loading = document.getElementById('rev-deps-loading');
-            var content = document.getElementById('rev-deps-content');
             loading.style.display = 'none';
+            content.replaceChildren();
             if (!data || data.length === 0) {
-                content.innerHTML = '<p class="text-muted mb-0">@Localizer["No packages depend on this package."]</p>';
+                var emptyP = document.createElement('p');
+                emptyP.className = 'text-muted mb-0';
+                emptyP.textContent = content.dataset.emptyText || '';
+                content.appendChild(emptyP);
             } else {
                 var depends = [];
                 var recommends = [];
                 var suggests = [];
-                
+
                 data.forEach(function (p) {
-                    if (p.relTypes.indexOf('Depends') !== -1) depends.push(p);
-                    if (p.relTypes.indexOf('Recommends') !== -1) recommends.push(p);
-                    if (p.relTypes.indexOf('Suggests') !== -1) suggests.push(p);
+                    var rels = Array.isArray(p.relTypes) ? p.relTypes : [];
+                    if (rels.indexOf('Depends') !== -1) depends.push(p);
+                    if (rels.indexOf('Recommends') !== -1) recommends.push(p);
+                    if (rels.indexOf('Suggests') !== -1) suggests.push(p);
                 });
 
-                var html = '';
-                
-                function renderSection(title, list, cssClass) {
-                    if (list.length === 0) return '';
-                    var sectionHtml = '<h6 class="mt-3 mb-2">' + title + '</h6>';
-                    sectionHtml += '<div class="d-flex flex-wrap gap-1">';
+                function appendSection(title, list, cssClass) {
+                    if (list.length === 0) return;
+                    var heading = document.createElement('h6');
+                    heading.className = 'mt-3 mb-2';
+                    heading.textContent = title;
+                    content.appendChild(heading);
+
+                    var wrap = document.createElement('div');
+                    wrap.className = 'd-flex flex-wrap gap-1';
                     list.forEach(function (p) {
-                        sectionHtml += '<a href="/Repositories/PackageDetails/' + p.id + '" '
-                              + 'class="badge ' + cssClass + ' text-decoration-none" '
-                              + 'title="' + p.version + '">'
-                              + p.package + '</a>';
+                        var link = document.createElement('a');
+                        link.href = '/Repositories/PackageDetails/' + encodeURIComponent(String(p.id));
+                        link.className = 'badge ' + cssClass + ' text-decoration-none';
+                        link.title = String(p.version || '');
+                        link.textContent = String(p.package || '');
+                        wrap.appendChild(link);
                     });
-                    sectionHtml += '</div>';
-                    return sectionHtml;
+                    content.appendChild(wrap);
                 }
 
-                html += renderSection('@Localizer["Reverse Depends"]', depends, 'badge-subtle-primary');
-                html += renderSection('@Localizer["Reverse Recommends"]', recommends, 'badge-subtle-info');
-                html += renderSection('@Localizer["Reverse Suggests"]', suggests, 'badge-subtle-secondary');
-                
-                html += '<p class="text-muted small mt-3 mb-0">' + data.length + ' @Localizer["package(s)"]</p>';
-                content.innerHTML = html;
+                appendSection(content.dataset.dependsTitle || '', depends, 'badge-subtle-primary');
+                appendSection(content.dataset.recommendsTitle || '', recommends, 'badge-subtle-info');
+                appendSection(content.dataset.suggestsTitle || '', suggests, 'badge-subtle-secondary');
+
+                var summary = document.createElement('p');
+                summary.className = 'text-muted small mt-3 mb-0';
+                summary.textContent = String(data.length) + ' ' + (content.dataset.countSuffix || '');
+                content.appendChild(summary);
             }
             content.style.display = '';
         })
         .catch(function () {
-            document.getElementById('rev-deps-loading').innerHTML =
-                '<p class="text-danger mb-0">@Localizer["Failed to load reverse dependencies."]</p>';
+            loading.replaceChildren();
+            var errP = document.createElement('p');
+            errP.className = 'text-danger mb-0';
+            errP.textContent = content.dataset.errorText || '';
+            loading.appendChild(errP);
         });
 })();
 </script>

@@ -65,9 +65,13 @@ else if (Model.HasWarnings)
                     {
                         <span>@Localizer["—"]</span>
                     }
+                    else if (Aiursoft.Apkg.Services.SafeUrlHelper.TryGetSafeHttpUrl(Model.Manifest.Homepage) is { } safeHomepage)
+                    {
+                        <a href="@safeHomepage" target="_blank" rel="noopener noreferrer">@Model.Manifest.Homepage</a>
+                    }
                     else
                     {
-                        <a href="@Model.Manifest.Homepage" target="_blank" rel="noopener noreferrer">@Model.Manifest.Homepage</a>
+                        <span>@Model.Manifest.Homepage</span>
                     }
                 </div>
             </div>
